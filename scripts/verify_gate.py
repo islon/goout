@@ -34,6 +34,8 @@ from datetime import datetime, timedelta
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
+from generate_city_venues import load_city_venues, write_venue_file
+
 PROJECT_ROOT = Path(__file__).parent.parent
 OUTPUT_DIR = PROJECT_ROOT / 'output'
 CACHE_FILE = OUTPUT_DIR / '.verify_cache.json'
@@ -60,8 +62,8 @@ from verify_activities import (
 )
 
 # 场馆核实的缓存键（与活动区分）
-def venue_key(v):
-    return f"VENUE|{v.get('city','')}|{v.get('name','')}"
+def venue_key(v, url):
+    return f"VENUE|{v.get('city','')}|{v.get('name','')}|{url}"
 
 
 def load_json(path):
@@ -82,12 +84,12 @@ def venue_links(v):
 
 def verify_one_venue(v, cache, today_str):
     """核实单个场馆：有官方链接则实测可达性，无链接的精选场馆视为可信。"""
-    key = venue_key(v)
+    links = venue_links(v)
+    key = venue_key(v, links[0] if links else '')
     cached = cache.get(key)
     if cached and (datetime.now() - datetime.strptime(cached['verified_at'], '%Y-%m-%d')).days < VERIFY_TTL_DAYS:
         return cached
 
-    links = venue_links(v)
     if not links:
         # 无官方链接：精选/自动普查场馆，来源可信，记 auto_checked
         result = {
@@ -180,28 +182,29 @@ def verify_activities(input_file, gate, today_str, cache, workers=24):
 
 
 def verify_venues(gate, today_str, cache):
-    print('[gate] 核实场馆: output/venue_info.json')
-    data = load_json(OUTPUT_DIR / 'venue_info.json')
-    if not isinstance(data, list) or not data:
-        print('[gate]   场馆文件为空，跳过')
-        return [], [], 0
-
-    total = len(data)
+    print('[gate] 核实分城市场馆')
+    per_city = load_city_venues(OUTPUT_DIR)
     kept, quarantined = [], []
-    for v in data:
-        verification = verify_one_venue(v, cache, today_str)
-        normalize_status(verification)
-        v['verification'] = verification
-        v['verified'] = (verification['status'] == 'auto_checked')
-        if gate and verification['status'] == 'suspicious':
-            quarantined.append(v)
-        else:
-            kept.append(v)
+    updated = {}
+    for path, records in per_city.items():
+        city_kept = []
+        for venue in records:
+            verification = verify_one_venue(venue, cache, today_str)
+            normalize_status(verification)
+            venue['verification'] = verification
+            venue['verified'] = verification['status'] == 'auto_checked'
+            if gate and verification['status'] == 'suspicious':
+                quarantined.append(venue)
+            else:
+                city_kept.append(venue)
+        updated[path] = city_kept
+        kept.extend(city_kept)
 
-    Path(OUTPUT_DIR / 'venue_info.json').write_text(
-        json.dumps(kept if gate else data, ensure_ascii=False, indent=2), encoding='utf-8')
+    if not kept:
+        raise ValueError('场馆核实后无可发布记录，请检查核实结果')
+    total = len(kept) + len(quarantined)
     print(f'[gate]   场馆 {total} 个，保留 {len(kept)}，隔离 {len(quarantined)}')
-    return kept, quarantined, total
+    return kept, quarantined, total, updated
 
 
 def sync_city_activity_files(quarantined_keys):
@@ -299,8 +302,9 @@ def main():
 
     # 2) 场馆核实
     ven_kept, ven_q, ven_total = [], [], 0
+    venue_updates = {}
     if not args.no_venue:
-        ven_kept, ven_q, ven_total = verify_venues(args.gate, today_str, cache)
+        ven_kept, ven_q, ven_total, venue_updates = verify_venues(args.gate, today_str, cache)
 
     # 3) 同步分城市活动文件（剔除死链）
     if args.gate and act_q:
@@ -309,6 +313,10 @@ def main():
     # 4) 隔离区 + 报告
     if args.gate:
         write_quarantine(act_q, ven_q)
+    for path, records in venue_updates.items():
+        write_venue_file(path, records)
+    if venue_updates:
+        write_venue_file(OUTPUT_DIR / 'venue_info.json', ven_kept)
     write_report(act_total, act_kept, act_q, ven_total, ven_kept, ven_q, args.gate)
 
     save_cache(cache)
@@ -319,5 +327,5 @@ if __name__ == '__main__':
     try:
         main()
     except Exception as e:
-        print(f'[gate] 核实异常（已跳过，不影响数据更新）: {e}')
-        sys.exit(0)
+        print(f'[gate] 核实失败: {e}', file=sys.stderr)
+        sys.exit(1)

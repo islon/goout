@@ -205,12 +205,17 @@ function getDuration(startDate, endDate) {
   return days + '天';
 }
 
+function formatLocalDate(date) {
+  return date.getFullYear() + '-' + String(date.getMonth() + 1).padStart(2, '0') +
+    '-' + String(date.getDate()).padStart(2, '0');
+}
+
 function getDateBadge(startDate) {
   const now = new Date();
-  const today = now.toISOString().split('T')[0];
+  const today = formatLocalDate(now);
   const tomorrow = new Date(now);
   tomorrow.setDate(now.getDate() + 1);
-  const tomorrowStr = tomorrow.toISOString().split('T')[0];
+  const tomorrowStr = formatLocalDate(tomorrow);
 
   if (startDate === today) return 'today';
   if (startDate === tomorrowStr) return 'tomorrow';
@@ -225,7 +230,7 @@ function getFilteredExhibitions(allExhibitions, filters) {
   const now = new Date();
   const currentYear = now.getFullYear();
   const currentMonth = now.getMonth();
-  const today = now.toISOString().split('T')[0];
+  const today = formatLocalDate(now);
 
   let filtered = allExhibitions.filter(function(e) {
     return (e._cityKey || normalizeCity(e.city)) === filters.city;
@@ -284,30 +289,28 @@ function getFilteredExhibitions(allExhibitions, filters) {
     case 'tomorrow':
       var tomorrow2 = new Date(now);
       tomorrow2.setDate(now.getDate() + 1);
-      var tomorrowStr2 = tomorrow2.toISOString().split('T')[0];
+      var tomorrowStr2 = formatLocalDate(tomorrow2);
       return filtered.filter(function(e) {
         return e.start_date === tomorrowStr2 || (e.start_date <= tomorrowStr2 && e.end_date >= tomorrowStr2);
       });
     case 'week':
       var weekLater = new Date(now);
       weekLater.setDate(now.getDate() + 7);
-      var weekLaterStr = weekLater.toISOString().split('T')[0];
+      var weekLaterStr = formatLocalDate(weekLater);
       return filtered.filter(function(e) { return e.start_date <= weekLaterStr && e.end_date >= today; });
+    case 'threedays': {
+      const lastDay = formatLocalDate(new Date(currentYear, currentMonth, now.getDate() + 3));
+      return filtered.filter(function(e) { return e.start_date <= lastDay && e.end_date >= today; });
+    }
     case 'upcoming':
       return filtered.filter(function(e) { return e.start_date >= today; });
     case 'month':
-      return filtered.filter(function(e) {
-        var date = new Date(e.start_date);
-        return date.getFullYear() === currentYear && date.getMonth() === currentMonth;
-      });
-    case 'next_month':
-      var nextMonth = currentMonth + 1;
-      var nextYear = currentYear;
-      if (nextMonth > 11) { nextMonth = 0; nextYear++; }
-      return filtered.filter(function(e) {
-        var date = new Date(e.start_date);
-        return date.getFullYear() === nextYear && date.getMonth() === nextMonth;
-      });
+    case 'next_month': {
+      const month = currentMonth + (filters.time === 'next_month' ? 1 : 0);
+      const start = formatLocalDate(new Date(currentYear, month, 1));
+      const end = formatLocalDate(new Date(currentYear, month + 1, 0));
+      return filtered.filter(function(e) { return e.start_date <= end && e.end_date >= start; });
+    }
     case 'all':
     default:
       return filtered;

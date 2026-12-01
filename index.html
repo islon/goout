@@ -2075,12 +2075,17 @@
             return type || '其他';
         }
 
+        function formatLocalDate(date) {
+            return date.getFullYear() + '-' + String(date.getMonth() + 1).padStart(2, '0') +
+                '-' + String(date.getDate()).padStart(2, '0');
+        }
+
         function getFilteredExhibitions() {
             const now = new Date();
             const currentYear = now.getFullYear();
             const currentMonth = now.getMonth();
             const currentDay = now.getDate();
-            const today = now.toISOString().split('T')[0];
+            const today = formatLocalDate(now);
 
             let filtered = allExhibitions;
 
@@ -2137,20 +2142,20 @@
                 case 'tomorrow':
                     const tomorrow = new Date(now);
                     tomorrow.setDate(currentDay + 1);
-                    const tomorrowStr = tomorrow.toISOString().split('T')[0];
+                    const tomorrowStr = formatLocalDate(tomorrow);
                     return filtered.filter(e => e.start_date === tomorrowStr ||
                         (e.start_date <= tomorrowStr && e.end_date >= tomorrowStr));
 
                 case 'week':
                     const weekLater = new Date(now);
                     weekLater.setDate(currentDay + 7);
-                    const weekLaterStr = weekLater.toISOString().split('T')[0];
+                    const weekLaterStr = formatLocalDate(weekLater);
                     return filtered.filter(e => e.start_date <= weekLaterStr && e.end_date >= today);
 
                 case 'threedays': {
                     const d3 = new Date(now);
                     d3.setDate(currentDay + 3);
-                    const d3Str = d3.toISOString().split('T')[0];
+                    const d3Str = formatLocalDate(d3);
                     return filtered.filter(e => e.start_date <= d3Str && e.end_date >= today);
                 }
 
@@ -2200,10 +2205,10 @@
 
         function getDateBadge(startDate) {
             const now = new Date();
-            const today = now.toISOString().split('T')[0];
+            const today = formatLocalDate(now);
             const tomorrow = new Date(now);
             tomorrow.setDate(now.getDate() + 1);
-            const tomorrowStr = tomorrow.toISOString().split('T')[0];
+            const tomorrowStr = formatLocalDate(tomorrow);
 
             if (startDate === today) return '<div class="date-badge today">今天</div>';
             if (startDate === tomorrowStr) return '<div class="date-badge tomorrow">明天</div>';

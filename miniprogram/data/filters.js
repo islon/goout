@@ -55,6 +55,7 @@ const timeFilters = [
   { key: 'upcoming', name: '最近活动' },
   { key: 'today', name: '今天' },
   { key: 'tomorrow', name: '明天' },
+  { key: 'threedays', name: '近三天' },
   { key: 'week', name: '本周' },
   { key: 'month', name: '本月' },
   { key: 'next_month', name: '下月' },

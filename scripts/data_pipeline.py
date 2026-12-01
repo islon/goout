@@ -23,6 +23,7 @@ sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from config import OUTPUT_DIR, JSON_FILE, ICS_FILE
 from ics_generator import create_ics
 from rss_generator import generate_rss
+from generate_city_venues import main as generate_city_venues
 
 # 城市反查：优先用场馆注册表精确匹配，兜底用城市关键词启发式。
 # 这是分城市文件(output/exhibitions_{city}.json)正确生成的前提，
@@ -77,6 +78,7 @@ def _get_district_from_registry(text):
         pass
     return None
 from rss_generator import generate_rss
+from generate_city_venues import main as generate_city_venues
 
 WECHAT_ACCOUNTS_FILE = os.path.join(os.path.dirname(__file__), 'wechat_accounts.json')
 
@@ -489,6 +491,7 @@ def collect_all_activities():
 
 
 def main():
+    generate_city_venues()
     activities = collect_all_activities()
 
     os.makedirs(OUTPUT_DIR, exist_ok=True)

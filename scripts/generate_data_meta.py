@@ -20,6 +20,8 @@ import json
 import glob
 import os
 
+from generate_city_venues import load_city_venues
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUTPUT = os.path.join(ROOT, 'output')
 
@@ -38,7 +40,12 @@ def main():
         if stem in ('recent', 'past'):
             continue
         city_files.append(p)
-    venue_files = sorted(glob.glob(os.path.join(OUTPUT, 'venue_info_*.json')))
+    per_city = load_city_venues(OUTPUT)
+    merged = [record for records in per_city.values() for record in records]
+    fallback = json.loads(_read_text(os.path.join(OUTPUT, 'venue_info.json')))
+    if fallback != merged:
+        raise ValueError('场馆兜底与分城市场馆合集不一致，请先运行 generate_city_venues.py')
+    venue_files = [str(path) for path in per_city]
 
     all_files = sorted(city_files) + sorted(venue_files)
 

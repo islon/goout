@@ -275,6 +275,7 @@ def render_filters_js(cities, mappings):
     lines.append("  { key: 'upcoming', name: '最近活动' },")
     lines.append("  { key: 'today', name: '今天' },")
     lines.append("  { key: 'tomorrow', name: '明天' },")
+    lines.append("  { key: 'threedays', name: '近三天' },")
     lines.append("  { key: 'week', name: '本周' },")
     lines.append("  { key: 'month', name: '本月' },")
     lines.append("  { key: 'next_month', name: '下月' },")
