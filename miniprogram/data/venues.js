@@ -1,880 +1,7 @@
 // 童行小程序 - 场馆信息本地兜底（离线兜底·裁剪快照）
-// 共 870 条（来源：islon/goout/output/venue_info.json）
+// 共 869 条（来源：islon/goout/output/venue_info.json）
 // 注：线上数据走 GitHub raw/jsDelivr 实时拉取（分城市文件），本文件仅断网兜底。
 module.exports = [
-  {
-    "name": "深圳图书馆",
-    "source": "szlib",
-    "city": "shenzhen",
-    "district": "福田区",
-    "type": "图书馆",
-    "address": "福田区福中一路2001号",
-    "transport": "地铁3/4号线少年宫站",
-    "fee": "免费",
-    "description": "深圳中心图书馆，含中心馆和北馆，常设阅览、展览、讲座等活动。",
-    "official_url": "https://www.szlib.org.cn",
-    "links": [
-      {
-        "url": "https://www.szlib.org.cn",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "阅读推广",
-      "讲座展览",
-      "暑期缤纷季"
-    ],
-    "status": "curated",
-    "id": "深圳图书馆"
-  },
-  {
-    "name": "深圳少年儿童图书馆",
-    "source": "sz_children_lib",
-    "city": "shenzhen",
-    "district": "福田区",
-    "type": "图书馆",
-    "address": "福田区红荔路1011号",
-    "transport": "地铁3号线通新岭站",
-    "fee": "免费",
-    "description": "专为少年儿童服务的公共图书馆，定期举办绘本故事会、阅读推广等活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "儿童阅读",
-      "绘本故事",
-      "暑期活动"
-    ],
-    "status": "curated",
-    "id": "深圳少年儿童图书馆"
-  },
-  {
-    "name": "深圳博物馆",
-    "source": "szmuseum",
-    "city": "shenzhen",
-    "district": "福田区",
-    "type": "博物馆",
-    "address": "福田区福中路市民中心A区",
-    "transport": "地铁2/4号线市民中心站",
-    "fee": "免费",
-    "description": "深圳综合性博物馆，常设古代深圳、近代深圳、深圳民俗等展览。",
-    "official_url": "https://www.shenzhenmuseum.com",
-    "links": [
-      {
-        "url": "https://www.shenzhenmuseum.com",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "深圳历史",
-      "古代深圳",
-      "民俗文化"
-    ],
-    "status": "curated",
-    "id": "深圳博物馆"
-  },
-  {
-    "name": "深圳科学技术馆",
-    "source": "szstm",
-    "city": "shenzhen",
-    "district": "光明区",
-    "type": "科技馆",
-    "address": "光明区光明街道",
-    "transport": "地铁6号线光明站",
-    "fee": "免费",
-    "description": "深圳新建科技馆，含互动体验展区、科学实验区等。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "科学实验",
-      "互动体验",
-      "科普教育"
-    ],
-    "status": "curated",
-    "id": "深圳科学技术馆"
-  },
-  {
-    "name": "深圳滨海艺术中心",
-    "source": "szbo",
-    "city": "shenzhen",
-    "district": "宝安区",
-    "type": "演出场馆",
-    "address": "宝安区宝兴路8号",
-    "transport": "地铁5号线宝华站",
-    "fee": "收费",
-    "description": "宝安滨海文化公园内的大型演艺中心，定期举办音乐会、音乐剧等演出。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "滨海演艺",
-      "音乐剧",
-      "交响乐"
-    ],
-    "status": "curated",
-    "id": "深圳滨海艺术中心"
-  },
-  {
-    "name": "深圳音乐厅",
-    "source": "szconcert",
-    "city": "shenzhen",
-    "district": "福田区",
-    "type": "演出场馆",
-    "address": "福田区福中一路2016号",
-    "transport": "地铁3/4号线少年宫站",
-    "fee": "收费",
-    "description": "深圳专业音乐演出场馆，定期举办交响乐、室内乐等音乐会。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "古典音乐",
-      "交响乐"
-    ],
-    "status": "curated",
-    "id": "深圳音乐厅"
-  },
-  {
-    "name": "南山图书馆",
-    "source": "nslib",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "图书馆",
-    "address": "南山区常兴路176号",
-    "transport": "地铁1号线桃园站",
-    "fee": "免费",
-    "description": "南山区公共图书馆，定期举办阅读推广、讲座等活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "阅读推广",
-      "社区文化"
-    ],
-    "status": "curated",
-    "id": "南山图书馆"
-  },
-  {
-    "name": "南山博物馆",
-    "source": "nsmuseum",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "博物馆",
-    "address": "南山区南山大道2093号",
-    "transport": "地铁12号线南头古城站",
-    "fee": "免费",
-    "description": "南山区综合性博物馆，常设古代南山、近代南山展览，定期举办特展。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "南山历史",
-      "特色特展"
-    ],
-    "status": "curated",
-    "id": "南山博物馆"
-  },
-  {
-    "name": "南山区文化馆",
-    "source": "nswhg",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "文化馆",
-    "address": "南山区",
-    "transport": "",
-    "fee": "免费",
-    "description": "南山区文化馆，举办公益文化培训、演出等活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "公益培训",
-      "群众文化"
-    ],
-    "status": "curated",
-    "id": "南山区文化馆"
-  },
-  {
-    "name": "南山文体中心",
-    "source": "nswtzx",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "文化中心",
-    "address": "南山区南山大道",
-    "transport": "地铁1号线桃园站",
-    "fee": "收费",
-    "description": "南山文体中心，含大剧院、聚橙剧院等演出场馆。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "演出",
-      "体育"
-    ],
-    "status": "curated",
-    "id": "南山文体中心"
-  },
-  {
-    "name": "深圳湾体育中心",
-    "source": "szwty",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "体育中心",
-    "address": "南山区滨海大道",
-    "transport": "地铁2号线后海站",
-    "fee": "收费",
-    "description": "深圳湾体育中心（春茧），含体育馆、游泳馆等。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "体育赛事",
-      "运动培训"
-    ],
-    "status": "curated",
-    "id": "深圳湾体育中心"
-  },
-  {
-    "name": "福田区图书馆",
-    "source": "ftlib",
-    "city": "shenzhen",
-    "district": "福田区",
-    "type": "图书馆",
-    "address": "福田区景田路70号",
-    "transport": "地铁2号线景田站",
-    "fee": "免费",
-    "description": "福田区公共图书馆，定期举办阅读推广活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "阅读推广",
-      "社区文化"
-    ],
-    "status": "curated",
-    "id": "福田区图书馆"
-  },
-  {
-    "name": "罗湖区图书馆",
-    "source": "lhlib",
-    "city": "shenzhen",
-    "district": "罗湖区",
-    "type": "图书馆",
-    "address": "罗湖区怡景路1014号",
-    "transport": "地铁5号线怡景站",
-    "fee": "免费",
-    "description": "罗湖区公共图书馆，定期举办阅读推广活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "阅读推广",
-      "社区文化"
-    ],
-    "status": "curated",
-    "id": "罗湖区图书馆"
-  },
-  {
-    "name": "宝安图书馆",
-    "source": "balib",
-    "city": "shenzhen",
-    "district": "宝安区",
-    "type": "图书馆",
-    "address": "宝安区宝兴路1号",
-    "transport": "地铁5号线宝华站",
-    "fee": "免费",
-    "description": "宝安区公共图书馆，含总馆和多个街道分馆。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "阅读推广",
-      "社区文化"
-    ],
-    "status": "curated",
-    "id": "宝安图书馆"
-  },
-  {
-    "name": "宝安区青少年宫",
-    "source": "baoan_qsng",
-    "city": "shenzhen",
-    "district": "宝安区",
-    "type": "青少年宫",
-    "address": "宝安区",
-    "transport": "",
-    "fee": "免费",
-    "description": "宝安区青少年宫是位于深圳的青少年宫，主打青少年培训、兴趣课程等活动。场馆免费开放（部分特展可能另行收费），地址位于宝安区；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "青少年培训",
-      "兴趣课程"
-    ],
-    "status": "curated",
-    "id": "宝安区青少年宫"
-  },
-  {
-    "name": "湾区之眼",
-    "source": "bayarea_eye",
-    "city": "shenzhen",
-    "district": "宝安区",
-    "type": "文化中心",
-    "address": "宝安区",
-    "transport": "",
-    "fee": "免费",
-    "description": "湾区文化综合体，含图书馆、展览等。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "文化综合体",
-      "阅读空间"
-    ],
-    "status": "curated",
-    "id": "湾区之眼"
-  },
-  {
-    "name": "龙岗区博物馆",
-    "source": "lgmuseum",
-    "city": "shenzhen",
-    "district": "龙岗区",
-    "type": "博物馆",
-    "address": "龙岗区",
-    "transport": "",
-    "fee": "免费",
-    "description": "龙岗区博物馆，展示龙岗历史文化。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "龙岗历史",
-      "地方文化"
-    ],
-    "status": "curated",
-    "id": "龙岗区博物馆"
-  },
-  {
-    "name": "龙华区图书馆",
-    "source": "lhxqlib",
-    "city": "shenzhen",
-    "district": "龙华区",
-    "type": "图书馆",
-    "address": "龙华区",
-    "transport": "地铁4号线",
-    "fee": "免费",
-    "description": "龙华区公共图书馆，定期举办阅读推广活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "阅读推广",
-      "社区文化"
-    ],
-    "status": "curated",
-    "id": "龙华区图书馆"
-  },
-  {
-    "name": "龙华区青少年宫",
-    "source": "lhqsng",
-    "city": "shenzhen",
-    "district": "龙华区",
-    "type": "青少年宫",
-    "address": "龙华区",
-    "transport": "",
-    "fee": "免费",
-    "description": "龙华区青少年宫是位于深圳的青少年宫，主打青少年培训、兴趣课程等活动。场馆免费开放（部分特展可能另行收费），地址位于龙华区；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "青少年培训",
-      "兴趣课程"
-    ],
-    "status": "curated",
-    "id": "龙华区青少年宫"
-  },
-  {
-    "name": "光明区图书馆",
-    "source": "gmlib",
-    "city": "shenzhen",
-    "district": "光明区",
-    "type": "图书馆",
-    "address": "光明区",
-    "transport": "地铁6号线",
-    "fee": "免费",
-    "description": "光明区公共图书馆，定期举办阅读推广活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "阅读推广",
-      "社区文化"
-    ],
-    "status": "curated",
-    "id": "光明区图书馆"
-  },
-  {
-    "name": "光明区文化馆",
-    "source": "gmwhg",
-    "city": "shenzhen",
-    "district": "光明区",
-    "type": "文化馆",
-    "address": "光明区",
-    "transport": "",
-    "fee": "免费",
-    "description": "光明区文化馆是位于深圳的文化馆，主打公益培训、群众文化等活动。场馆免费开放（部分特展可能另行收费），地址位于光明区；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "公益培训",
-      "群众文化"
-    ],
-    "status": "curated",
-    "id": "光明区文化馆"
-  },
-  {
-    "name": "光明文化艺术中心",
-    "source": "gmarts",
-    "city": "shenzhen",
-    "district": "光明区",
-    "type": "文化中心",
-    "address": "光明区",
-    "transport": "地铁6号线",
-    "fee": "收费",
-    "description": "光明文化艺术中心，含大剧场、音乐厅、美术馆。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "演出",
-      "展览",
-      "艺术"
-    ],
-    "status": "curated",
-    "id": "光明文化艺术中心"
-  },
-  {
-    "name": "盐田区图书馆",
-    "source": "ytlib",
-    "city": "shenzhen",
-    "district": "盐田区",
-    "type": "图书馆",
-    "address": "盐田区",
-    "transport": "地铁8号线",
-    "fee": "免费",
-    "description": "盐田区公共图书馆，定期举办海洋主题阅读推广活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "阅读推广",
-      "海洋主题"
-    ],
-    "status": "curated",
-    "id": "盐田区图书馆"
-  },
-  {
-    "name": "中英街历史博物馆",
-    "source": "yt_history",
-    "city": "shenzhen",
-    "district": "盐田区",
-    "type": "博物馆",
-    "address": "盐田区沙头角中英街",
-    "transport": "地铁8号线沙头角站",
-    "fee": "免费",
-    "description": "展示中英街百年沧桑历史和深港边境文化。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "中英街历史",
-      "深港文化"
-    ],
-    "status": "curated",
-    "id": "中英街历史博物馆"
-  },
-  {
-    "name": "广东省博物馆",
-    "source": "gdmuseum",
-    "city": "guangzhou",
-    "district": "天河区",
-    "type": "博物馆",
-    "address": "天河区珠江东路2号",
-    "transport": "地铁3/APM线大剧院站",
-    "fee": "免费",
-    "description": "广东省博物馆是位于广州的博物馆，主打广东历史、自然资源等活动。场馆免费开放（部分特展可能另行收费），地址位于天河区珠江东路2号；交通：地铁3/APM线大剧院站。建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "广东历史",
-      "自然资源"
-    ],
-    "status": "curated",
-    "id": "广东省博物馆"
-  },
-  {
-    "name": "广州博物馆",
-    "source": "gzmuseum",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "博物馆",
-    "address": "越秀区镇海路",
-    "transport": "地铁2号线越秀公园站",
-    "fee": "收费",
-    "description": "广州博物馆是位于广州的博物馆，主打广州历史等活动。门票收费，地址位于越秀区镇海路；交通：地铁2号线越秀公园站。建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "广州历史"
-    ],
-    "status": "curated",
-    "id": "广州博物馆"
-  },
-  {
-    "name": "广州图书馆",
-    "source": "gzlib",
-    "city": "guangzhou",
-    "district": "天河区",
-    "type": "图书馆",
-    "address": "天河区珠江东路4号",
-    "transport": "地铁3/APM线大剧院站",
-    "fee": "免费",
-    "description": "广州图书馆是位于广州的图书馆，主打阅读推广等活动。场馆免费开放（部分特展可能另行收费），地址位于天河区珠江东路4号；交通：地铁3/APM线大剧院站。建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "阅读推广"
-    ],
-    "status": "curated",
-    "id": "广州图书馆"
-  },
-  {
-    "name": "上海博物馆",
-    "source": "shanghaimuseum",
-    "city": "shanghai",
-    "district": "黄浦区",
-    "type": "博物馆",
-    "address": "黄浦区人民大道201号",
-    "transport": "地铁1/2/8号线人民广场站",
-    "fee": "免费",
-    "description": "上海博物馆是享誉世界的顶级中国古代艺术博物馆，创建于1952年，首批中央与地方共建国家级重点博物馆、国家一级博物馆，馆藏文物逾102万件。当前形成东馆（浦东新区世纪大道1952号，以“世界顶级的中国古代艺术博物馆”为定位）与人民广场馆（黄浦区人民大道201号，以“世界文明馆”为定位）“两馆并进”格局，常设青铜、书法、绘画、玉器、陶瓷等中国古代艺术通史陈列，并常年举办高质量特别展览。",
-    "official_url": "https://www.shanghaimuseum.net",
-    "links": [
-      {
-        "url": "https://www.shanghaimuseum.net",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "顶级中国古代艺术博物馆",
-      "东馆+人民广场馆",
-      "青铜书画陶瓷通史陈列",
-      "常办重磅特展",
-      "国家一级博物馆"
-    ],
-    "status": "curated",
-    "id": "上海博物馆"
-  },
-  {
-    "name": "上海科技馆",
-    "source": "shstm",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "科技馆",
-    "address": "浦东新区世纪大道2000号",
-    "transport": "地铁2号线上海科技馆站",
-    "fee": "收费",
-    "description": "上海科技馆是上海市政府投资兴建的重大公益性科普文化项目，由世纪大道2000号的科技馆主馆、北京西路510号的上海自然博物馆（分馆）和临港的上海天文馆（分馆）组成，形成“三馆合一”。以“自然·人·科技”为主题，设生物万象、智慧之光、设计师摇篮、机器人世界、宇航天地等常设展区与四大特种影院，是国家AAAAA级科普旅游景点，深受青少年欢迎。",
-    "official_url": "https://www.sstm.org.cn",
-    "links": [
-      {
-        "url": "https://www.sstm.org.cn",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "三馆合一（科技馆+自然博物馆+天文馆）",
-      "常设互动展区",
-      "四大特种影院",
-      "国家AAAAA级科普基地",
-      "亲子科普首选"
-    ],
-    "status": "curated",
-    "id": "上海科技馆"
-  },
-  {
-    "name": "中国国家博物馆",
-    "source": "chnmuseum",
-    "city": "beijing",
-    "district": "东城区",
-    "type": "博物馆",
-    "address": "东城区东长安街16号",
-    "transport": "地铁1号线天安门东站",
-    "fee": "免费",
-    "description": "中国国家博物馆（简称国博）是代表国家收藏、研究、展示、阐释中华优秀传统文化、革命文化和社会主义先进文化代表性物证的最高历史文化艺术殿堂，位于北京天安门广场东侧。建筑面积近20万平方米，藏品涵盖古代中国、复兴之路等常设陈列，以及青铜器、陶瓷、书画、玉器、钱币、服饰等专题展览，是亲子了解中华文明与历史的重要窗口。",
-    "official_url": "https://www.chnmuseum.cn",
-    "links": [
-      {
-        "url": "https://www.chnmuseum.cn",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "国家最高历史文化艺术殿堂",
-      "古代中国基本陈列",
-      "复兴之路",
-      "青铜器书画陶瓷珍宝",
-      "天安门广场东侧"
-    ],
-    "status": "curated",
-    "id": "中国国家博物馆"
-  },
-  {
-    "name": "故宫博物院",
-    "source": "gugong",
-    "city": "beijing",
-    "district": "东城区",
-    "type": "博物馆",
-    "address": "东城区景山前街4号",
-    "transport": "地铁1号线天安门东站",
-    "fee": "收费",
-    "description": "故宫博物院是位于北京的博物馆，主打明清宫廷、古代文物等活动。门票收费，地址位于东城区景山前街4号；交通：地铁1号线天安门东站。建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "明清宫廷",
-      "古代文物"
-    ],
-    "status": "curated",
-    "id": "故宫博物院"
-  },
-  {
-    "name": "关山月美术馆",
-    "source": "gsyart",
-    "city": "shenzhen",
-    "district": "福田区",
-    "type": "美术馆",
-    "address": "福田区红荔路6026号",
-    "transport": "地铁3/4号线少年宫站",
-    "fee": "免费",
-    "description": "关山月美术馆，展示关山月画作及当代美术。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "关山月画作",
-      "当代美术"
-    ],
-    "status": "curated",
-    "id": "关山月美术馆"
-  },
-  {
-    "name": "深圳美术馆",
-    "source": "szartm",
-    "city": "shenzhen",
-    "district": "罗湖区",
-    "type": "美术馆",
-    "address": "罗湖区爱国路东湖公园内",
-    "transport": "地铁5号线太安站",
-    "fee": "免费",
-    "description": "深圳美术馆，展示当代艺术和本土艺术家作品。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "当代艺术",
-      "本土艺术"
-    ],
-    "status": "curated",
-    "id": "深圳美术馆"
-  },
-  {
-    "name": "深圳市少年宫",
-    "source": "szcp",
-    "city": "shenzhen",
-    "district": "福田区",
-    "type": "青少年宫",
-    "address": "福田区福中一路2006号",
-    "transport": "地铁3/4号线少年宫站",
-    "fee": "免费",
-    "description": "深圳市少年宫，含科技展馆和培训课程。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "科技展馆",
-      "青少年培训"
-    ],
-    "status": "curated",
-    "id": "深圳市少年宫"
-  },
-  {
-    "name": "深圳市青少年活动中心",
-    "source": "szaac",
-    "city": "shenzhen",
-    "district": "福田区",
-    "type": "青少年宫",
-    "address": "福田区红荔路",
-    "transport": "地铁3号线通新岭站",
-    "fee": "免费",
-    "description": "深圳市青少年活动中心是位于深圳的青少年宫，主打青少年培训、兴趣课程等活动。场馆免费开放（部分特展可能另行收费），地址位于福田区红荔路；交通：地铁3号线通新岭站。建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "青少年培训",
-      "兴趣课程"
-    ],
-    "status": "curated",
-    "id": "深圳市青少年活动中心"
-  },
-  {
-    "name": "深圳湾公园",
-    "source": "szhbgy",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "公园",
-    "address": "南山区滨海大道",
-    "transport": "地铁2号线湾厦站",
-    "fee": "免费",
-    "description": "深圳湾滨海休闲带，适合散步骑行。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "滨海休闲",
-      "骑行"
-    ],
-    "status": "curated",
-    "id": "深圳湾公园"
-  },
-  {
-    "name": "深圳世界之窗",
-    "source": "szworld",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "公园",
-    "address": "南山区深南大道9003号",
-    "transport": "地铁1/2号线世界之窗站",
-    "fee": "收费",
-    "description": "深圳世界之窗是位于深圳的公园，主打微缩景观、世界文化等活动。门票收费，地址位于南山区深南大道9003号；交通：地铁1/2号线世界之窗站。建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "微缩景观",
-      "世界文化"
-    ],
-    "status": "curated",
-    "id": "深圳世界之窗"
-  },
-  {
-    "name": "洪湖公园",
-    "source": "hhgy",
-    "city": "shenzhen",
-    "district": "罗湖区",
-    "type": "公园",
-    "address": "罗湖区文锦北路",
-    "transport": "地铁3号线草埔站",
-    "fee": "免费",
-    "description": "洪湖公园是位于深圳的公园，主打荷花、观鸟等活动。场馆免费开放（部分特展可能另行收费），地址位于罗湖区文锦北路；交通：地铁3号线草埔站。建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "荷花",
-      "观鸟"
-    ],
-    "status": "curated",
-    "id": "洪湖公园"
-  },
-  {
-    "name": "大沙河生态长廊",
-    "source": "dshslc",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "公园",
-    "address": "南山区大沙河",
-    "transport": "",
-    "fee": "免费",
-    "description": "大沙河生态长廊是位于深圳的公园，主打生态绿道、骑行等活动。场馆免费开放（部分特展可能另行收费），地址位于南山区大沙河；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "生态绿道",
-      "骑行"
-    ],
-    "status": "curated",
-    "id": "大沙河生态长廊"
-  },
-  {
-    "name": "淘金山绿道",
-    "source": "tjsgd",
-    "city": "shenzhen",
-    "district": "罗湖区",
-    "type": "公园",
-    "address": "罗湖区淘金山",
-    "transport": "",
-    "fee": "免费",
-    "description": "淘金山绿道是位于深圳的公园，主打徒步、山林等活动。场馆免费开放（部分特展可能另行收费），地址位于罗湖区淘金山；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "徒步",
-      "山林"
-    ],
-    "status": "curated",
-    "id": "淘金山绿道"
-  },
-  {
-    "name": "园岭街道综合性文化服务中心",
-    "source": "ylwh",
-    "city": "shenzhen",
-    "district": "福田区",
-    "type": "文化馆",
-    "address": "福田区园岭街道",
-    "transport": "",
-    "fee": "免费",
-    "description": "福田区园岭街道综合性文化服务中心。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "社区文化"
-    ],
-    "status": "curated",
-    "id": "园岭街道综合性文化服务中心"
-  },
-  {
-    "name": "迳口社区综合性文化服务中心",
-    "source": "jkwh",
-    "city": "shenzhen",
-    "district": "光明区",
-    "type": "文化馆",
-    "address": "光明区迳口社区",
-    "transport": "",
-    "fee": "免费",
-    "description": "光明区迳口社区综合性文化服务中心。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "社区文化"
-    ],
-    "status": "curated",
-    "id": "迳口社区综合性文化服务中心"
-  },
-  {
-    "name": "浙江省博物馆",
-    "source": "zjam",
-    "city": "hangzhou",
-    "district": "西湖区",
-    "type": "博物馆",
-    "address": "西湖区孤山路",
-    "transport": "",
-    "fee": "免费",
-    "description": "浙江省博物馆是位于杭州的博物馆，主打浙江历史等活动。场馆免费开放（部分特展可能另行收费），地址位于西湖区孤山路；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "浙江历史"
-    ],
-    "status": "curated",
-    "id": "浙江省博物馆"
-  },
-  {
-    "name": "中国科学技术馆",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "朝阳区",
-    "type": "科技馆",
-    "address": "朝阳区北辰东路5号",
-    "transport": "地铁8号线奥林匹克公园站",
-    "fee": "收费",
-    "description": "中国唯一的国家级综合性科技馆，设有儿童科学乐园、华夏之光、探索与发现等五大主题展厅，以及球幕、巨幕等特效影院。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "儿童科学乐园",
-      "球幕影院",
-      "互动体验",
-      "科普教育"
-    ],
-    "status": "auto",
-    "id": "中国科学技术馆"
-  },
   {
     "name": "北京天文馆",
     "source": "北京本地宝",
@@ -897,132 +24,6 @@ module.exports = [
     "id": "北京天文馆"
   },
   {
-    "name": "国家自然博物馆",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "东城区",
-    "type": "博物馆",
-    "address": "东城区天桥南大街126号",
-    "transport": "地铁8号线天桥站",
-    "fee": "免费",
-    "description": "国内自然类博物馆的天花板，拥有37.2万件珍稀标本，恐龙化石是招牌，还有古生物、动物、植物、人类进化等展陈。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "恐龙化石",
-      "古生物",
-      "动物标本",
-      "自然教育"
-    ],
-    "status": "auto",
-    "id": "国家自然博物馆"
-  },
-  {
-    "name": "中国消防博物馆",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "西城区",
-    "type": "科普馆",
-    "address": "西城区广安门南街70号",
-    "transport": "地铁7号线广安门内站",
-    "fee": "免费",
-    "description": "互动体验超强！可以学习消防知识，体验地震、地铁火灾疏散，还有模拟灭火。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "消防知识",
-      "互动体验",
-      "模拟灭火",
-      "安全教育"
-    ],
-    "status": "auto",
-    "id": "中国消防博物馆"
-  },
-  {
-    "name": "北京动物园",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "西城区",
-    "type": "公园",
-    "address": "西城区西直门外大街137号",
-    "transport": "地铁4号线动物园站",
-    "fee": "收费",
-    "description": "老牌经典动物园，看大熊猫、长颈鹿、大象等，海洋馆就在园内，有白鲸、鲨鱼、海豚表演。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "大熊猫",
-      "海洋馆",
-      "动物表演",
-      "亲子游玩"
-    ],
-    "status": "auto",
-    "id": "北京动物园"
-  },
-  {
-    "name": "北京海洋馆",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "西城区",
-    "type": "科普馆",
-    "address": "西城区西直门外大街137号北京动物园内",
-    "transport": "地铁4号线动物园站",
-    "fee": "收费",
-    "description": "北京动物园内的大型海洋馆，有雨林奇观、鲨鱼小镇、海底环游等展区，还有海豚、海狮表演。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "海底隧道",
-      "海豚表演",
-      "海洋生物",
-      "亲子科普"
-    ],
-    "status": "auto",
-    "id": "北京海洋馆"
-  },
-  {
-    "name": "北京欢乐谷",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "朝阳区",
-    "type": "公园",
-    "address": "朝阳区东四环小武基北路",
-    "transport": "地铁7号线欢乐谷景区站",
-    "fee": "收费",
-    "description": "大型主题乐园，刺激项目与儿童区（甜品王国、爱琴港区域）兼备，夏天有夜场和水花派对等活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "主题乐园",
-      "儿童区",
-      "夜场",
-      "水花派对"
-    ],
-    "status": "auto",
-    "id": "北京欢乐谷"
-  },
-  {
-    "name": "北京科学中心",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "西城区",
-    "type": "科技馆",
-    "address": "西城区北辰路9号院",
-    "transport": "地铁8号线安华桥站",
-    "fee": "免费",
-    "description": "国家级科普圣地，有黑科技展馆、球幕影院，还有免费的超大儿童乐园，各种玩法都有。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "儿童乐园",
-      "球幕影院",
-      "黑科技",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "北京科学中心"
-  },
-  {
     "name": "中国园林博物馆",
     "source": "北京本地宝",
     "city": "beijing",
@@ -1042,126 +43,6 @@ module.exports = [
     ],
     "status": "auto",
     "id": "中国园林博物馆"
-  },
-  {
-    "name": "首都图书馆",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "朝阳区",
-    "type": "图书馆",
-    "address": "朝阳区东三环南路88号",
-    "transport": "地铁10号线十里河站",
-    "fee": "免费",
-    "description": "北京市大型公共图书馆，有丰富的馆藏资源，定期举办阅读推广、讲座等活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "阅读推广",
-      "讲座活动",
-      "儿童阅读区"
-    ],
-    "status": "auto",
-    "id": "首都图书馆"
-  },
-  {
-    "name": "国家图书馆",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "海淀区",
-    "type": "图书馆",
-    "address": "海淀区中关村南大街33号",
-    "transport": "地铁4号线国家图书馆站",
-    "fee": "免费",
-    "description": "中国国家图书馆，馆藏丰富，有专门的少年儿童馆，适合亲子阅读学习。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "国家藏书",
-      "少年儿童馆",
-      "阅读学习"
-    ],
-    "status": "auto",
-    "id": "国家图书馆"
-  },
-  {
-    "name": "中国妇女儿童博物馆",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "东城区",
-    "type": "博物馆",
-    "address": "东城区北极阁路9号",
-    "transport": "地铁5号线灯市口站",
-    "fee": "免费",
-    "description": "中国第一家以妇女儿童为主题的国家级博物馆，展示妇女儿童相关的历史文化和艺术。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "妇女儿童",
-      "历史文化",
-      "亲子教育"
-    ],
-    "status": "auto",
-    "id": "中国妇女儿童博物馆"
-  },
-  {
-    "name": "中国古动物馆",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "西城区",
-    "type": "博物馆",
-    "address": "西城区西直门外大街142号",
-    "transport": "地铁4号线动物园站",
-    "fee": "收费",
-    "description": "展示古生物化石，有恐龙、猛犸象等古动物标本，适合对古生物感兴趣的孩子。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "恐龙化石",
-      "古动物",
-      "古生物"
-    ],
-    "status": "auto",
-    "id": "中国古动物馆"
-  },
-  {
-    "name": "颐和园",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "海淀区",
-    "type": "公园",
-    "address": "海淀区新建宫门路19号",
-    "transport": "地铁4号线北宫门站",
-    "fee": "收费",
-    "description": "中国现存规模最大、保存最完整的皇家园林，昆明湖、长廊、佛香阁等景点闻名。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "皇家园林",
-      "昆明湖",
-      "长廊"
-    ],
-    "status": "auto",
-    "id": "颐和园"
-  },
-  {
-    "name": "天坛公园",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "东城区",
-    "type": "公园",
-    "address": "东城区天坛东路甲1号",
-    "transport": "地铁5号线天坛东门站",
-    "fee": "收费",
-    "description": "明清两代皇帝祭天祈谷的场所，祈年殿、皇穹宇、圜丘等建筑宏伟壮观。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "祈年殿",
-      "祭天",
-      "古建筑"
-    ],
-    "status": "auto",
-    "id": "天坛公园"
   },
   {
     "name": "景山公园",
@@ -1242,62 +123,6 @@ module.exports = [
     "id": "北京天文馆天象厅"
   },
   {
-    "name": "中国科学技术馆儿童科学乐园",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "朝阳区",
-    "type": "科技馆",
-    "address": "朝阳区北辰东路5号",
-    "transport": "地铁8号线奥林匹克公园站",
-    "fee": "收费",
-    "description": "专为3-8岁儿童设计的科学乐园，互动性强，寓教于乐。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "3-8岁",
-      "互动体验",
-      "科学启蒙"
-    ],
-    "status": "auto",
-    "id": "中国科学技术馆儿童科学乐园"
-  },
-  {
-    "name": "北京环球度假区",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "通州区",
-    "type": "公园",
-    "address": "通州区环球大道",
-    "transport": "地铁7号线环球度假区站",
-    "fee": "收费",
-    "description": "大型主题度假区，有哈利波特、变形金刚、小黄人等主题园区。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "哈利波特",
-      "变形金刚",
-      "主题乐园"
-    ],
-    "status": "auto",
-    "id": "北京环球度假区"
-  },
-  {
-    "name": "圆明园",
-    "source": "圆明园",
-    "city": "beijing",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "第三十一届荷花节配套名家画展，海棠书院展出，适合亲子夏日赏荷与文化体验，购公园门票入园。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "圆明园"
-  },
-  {
     "name": "北京大兴区动物园",
     "source": "北京本地宝",
     "city": "beijing",
@@ -1346,22 +171,6 @@ module.exports = [
     "id": "蓝色港湾"
   },
   {
-    "name": "中华世纪坛",
-    "source": "centuryaltar",
-    "city": "beijing",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "中航环球航空科幻IP南天门计划，3000平方米沉浸式展区，1:1实体机甲战机，23处互动体验。早鸟票68元，原价108元。地铁1号线/9号线军事博物馆站。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "中华世纪坛"
-  },
-  {
     "name": "国家体育场",
     "source": "北京本地宝",
     "city": "beijing",
@@ -1378,1576 +187,63 @@ module.exports = [
     "id": "国家体育场"
   },
   {
-    "name": "大观园",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "怀柔区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "北京大观园的精彩亲子活动活动，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "大观园"
-  },
-  {
-    "name": "中国科技馆",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "丰台区",
-    "type": "演出",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "北京中国科技馆的精彩演出活动，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "中国科技馆"
-  },
-  {
-    "name": "首都博物馆",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "朝阳区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "北京首都博物馆的精彩亲子活动活动，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "首都博物馆"
-  },
-  {
-    "name": "北京故宫博物院",
-    "source": "北京本地宝",
-    "city": "beijing",
-    "district": "门头沟区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "北京北京故宫博物院的精彩研学活动，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "北京故宫博物院"
-  },
-  {
-    "name": "国家图书馆少年儿童馆",
-    "source": "国家图书馆",
+    "name": "东湖街道",
+    "source": "beijing_gov_whlyj_street_49",
     "city": "beijing",
     "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "暑期少儿阅读推广活动，包含绘本故事会、科普讲座、手工制作等，在国家图书馆少儿馆区域举办，免费参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "国家图书馆少年儿童馆"
-  },
-  {
-    "name": "北京大运河博物馆（首都博物馆东馆）",
-    "source": "bjmuseum",
-    "city": "beijing",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "鄂尔多斯青铜器展，11、12号展厅。北方草原文化代表性器物。地铁6号线北运河东站。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "北京大运河博物馆（首都博物馆东馆）"
-  },
-  {
-    "name": "天府人文艺术图书馆",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "金牛区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "亲子手工，结合阅读主题做手工，动手又动脑。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "天府人文艺术图书馆"
-  },
-  {
-    "name": "成都武侯祠博物馆",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "武侯区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "三国兵器展研学，了解古代兵器与冷兵器战争。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "成都武侯祠博物馆"
-  },
-  {
-    "name": "街子古镇",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "崇州市",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "光严禅院探秘，访无漏秋山古寺，了解禅宗文化。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "街子古镇"
-  },
-  {
-    "name": "成都环球中心",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "高新区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "亲子冰场，环球中心真冰场，全家滑冰欢乐时光。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "成都环球中心"
-  },
-  {
-    "name": "成都博物馆",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "青羊区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "探索古蜀青铜器奥秘，了解青铜铸造工艺与纹饰含义。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "成都博物馆"
-  },
-  {
-    "name": "环球中心天堂岛海洋乐园",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "高新区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "海洋乐园科普日，了解海洋生态，亲子戏水学知识。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "环球中心天堂岛海洋乐园"
-  },
-  {
-    "name": "青龙湖湿地公园",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "龙泉驿区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "皮划艇体验，在青龙湖上划艇，感受水上运动乐趣。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "青龙湖湿地公园"
-  },
-  {
-    "name": "成都植物园",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "新都区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "药用植物探秘，了解身边的中草药，学习传统药理。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "成都植物园"
-  },
-  {
-    "name": "成都欢乐谷",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "金牛区",
-    "type": "演出",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "夏日电音节，DJ现场打碟，灯光舞美震撼演出。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "成都欢乐谷"
-  },
-  {
-    "name": "成都海昌极地海洋公园",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "天府新区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "亲子嘉年华，海洋知识闯关与亲子游戏相结合。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "成都海昌极地海洋公园"
-  },
-  {
-    "name": "国际非遗博览园",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "青羊区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "非遗博览园蜀绣研学，深度了解蜀绣传承与针法。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "国际非遗博览园"
-  },
-  {
-    "name": "四川省体育馆",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "武侯区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "网球培训营，学习网球基本功，体验网球运动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "四川省体育馆"
-  },
-  {
-    "name": "平乐古镇",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "邛崃市",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "竹海探秘，游览芦沟竹海，感受川西竹乡清幽。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "平乐古镇"
-  },
-  {
-    "name": "成都金牛区青少年宫",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "金牛区",
-    "type": "影视放映",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "成都金牛区的探秘影视放映月，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "成都金牛区青少年宫"
-  },
-  {
-    "name": "四川博物院",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "武侯区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "巴蜀青铜文化探秘，了解古蜀文明与青铜礼器。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "四川博物院"
-  },
-  {
-    "name": "人民公园",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "青羊区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "荷塘摄影日，夏日荷花盛开，亲子摄影打卡。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "人民公园"
-  },
-  {
-    "name": "重庆中国三峡博物馆",
-    "source": "重庆本地宝",
-    "city": "chongqing",
-    "district": "渝中区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "通过手工制作与互动游戏，让亲子家庭了解三峡地区传统民俗与节庆文化。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "重庆中国三峡博物馆"
-  },
-  {
-    "name": "重庆少年儿童图书馆",
-    "source": "重庆本地宝",
-    "city": "chongqing",
-    "district": "渝中区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "每周开展折纸、黏土、剪纸等手工活动，培养孩子动手能力与创造力。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "重庆少年儿童图书馆"
-  },
-  {
-    "name": "重庆武隆区植物园",
-    "source": "重庆本地宝",
-    "city": "chongqing",
-    "district": "武隆区",
-    "type": "科普活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "重庆武隆区的家庭科普活动研学营，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "重庆武隆区植物园"
-  },
-  {
-    "name": "重庆北碚区动物园",
-    "source": "重庆本地宝",
-    "city": "chongqing",
-    "district": "北碚区",
-    "type": "科普活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "重庆北碚区的沉浸式科普活动探索，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "重庆北碚区动物园"
-  },
-  {
-    "name": "重庆巴南区科技馆",
-    "source": "重庆本地宝",
-    "city": "chongqing",
-    "district": "巴南区",
-    "type": "科普活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "重庆巴南区的趣味科普活动展览，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "重庆巴南区科技馆"
-  },
-  {
-    "name": "重庆科技馆",
-    "source": "重庆本地宝",
-    "city": "chongqing",
-    "district": "江北区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "学习基础图形化编程，操控机器人完成指定任务，启蒙计算思维能力。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "重庆科技馆"
-  },
-  {
-    "name": "洪崖洞",
-    "source": "重庆本地宝",
-    "city": "chongqing",
-    "district": "渝中区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "川剧演员现场演示变脸绝技，讲解脸谱色彩寓意，指导绘制脸谱。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "洪崖洞"
-  },
-  {
-    "name": "南山",
-    "source": "重庆本地宝",
-    "city": "chongqing",
-    "district": "南岸区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "在南山露天火锅店边吃火锅边赏夜景，麻辣鲜香配山城灯火，巴适得很。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "南山"
-  },
-  {
-    "name": "重庆欢乐谷",
-    "source": "重庆本地宝",
-    "city": "chongqing",
-    "district": "渝北区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "邀请过山车爱好者挑战木质过山车与翼飞过山车，设挑战证书与纪念品。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "重庆欢乐谷"
-  },
-  {
-    "name": "大足石刻",
-    "source": "重庆本地宝",
-    "city": "chongqing",
-    "district": "大足区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "重点考察宝顶山摩崖造像，讲解千手观音与卧佛等代表性造像故事。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "大足石刻"
-  },
-  {
-    "name": "重庆欢乐谷玛雅海滩水公园",
-    "source": "重庆本地宝",
-    "city": "chongqing",
-    "district": "渝北区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "专为儿童设计的浅水戏水区，含迷你滑道、水蘑菇、喷水小品等设施。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "重庆欢乐谷玛雅海滩水公园"
-  },
-  {
-    "name": "桂园",
-    "source": "重庆本地宝",
-    "city": "chongqing",
-    "district": "渝中区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "走进桂园旧址，了解重庆谈判历史背景与双十协定签署过程。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "桂园"
-  },
-  {
-    "name": "广东科学中心",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "番禺区",
-    "type": "科技馆",
-    "address": "番禺区大学城科普路168号",
-    "transport": "地铁4号线大学城北站",
-    "fee": "收费",
-    "description": "世界最大的科技馆/科学中心，室内遛娃宝藏地，有儿童天地、实验与发现馆以及太空主题展。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "儿童天地",
-      "太空主题",
-      "互动体验",
-      "科普教育"
-    ],
-    "status": "auto",
-    "id": "广东科学中心"
-  },
-  {
-    "name": "广州青少年科技馆",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "科技馆",
-    "address": "越秀区童心路西胜街42号",
-    "transport": "地铁2号线越秀公园站",
-    "fee": "免费",
-    "description": "专为青少年设计的科技馆，有机器人、航模、编程等互动体验，定期举办科技讲座和比赛。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "机器人",
-      "编程",
-      "科技讲座",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州青少年科技馆"
-  },
-  {
-    "name": "广州地铁博物馆",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "海珠区",
-    "type": "博物馆",
-    "address": "海珠区新港东路万胜围地铁站A出口",
-    "transport": "地铁8号线万胜围站",
-    "fee": "免费",
-    "description": "展示广州地铁发展历程，有各种地铁模型、模拟驾驶设备、互动游戏，孩子们可以体验模拟驾驶。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "地铁模型",
-      "模拟驾驶",
-      "互动游戏",
-      "科普"
-    ],
-    "status": "auto",
-    "id": "广州地铁博物馆"
-  },
-  {
-    "name": "广州动物园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "公园",
-    "address": "越秀区先烈中路120号",
-    "transport": "地铁5号线动物园站",
-    "fee": "收费",
-    "description": "华南地区最大的动物园，有憨态可掬的大熊猫、威风凛凛的华南虎，还有各种珍稀动物。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "大熊猫",
-      "华南虎",
-      "珍稀动物",
-      "亲子"
-    ],
-    "status": "auto",
-    "id": "广州动物园"
-  },
-  {
-    "name": "广州海洋馆",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "科普馆",
-    "address": "越秀区先烈中路120号广州动物园内",
-    "transport": "地铁5号线动物园站",
-    "fee": "收费",
-    "description": "广州动物园内的大型海洋馆，有360°海底隧道、珊瑚世界、水母幻境等，还有海洋生物表演。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "海底隧道",
-      "珊瑚世界",
-      "水母",
-      "表演"
-    ],
-    "status": "auto",
-    "id": "广州海洋馆"
-  },
-  {
-    "name": "广州艺术博物院",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "美术馆",
-    "address": "越秀区麓湖路13号",
-    "transport": "地铁5号线小北站",
-    "fee": "免费",
-    "description": "展示古今中外艺术作品，有岭南画派作品、历代书画等展览，适合艺术启蒙。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "艺术展览",
-      "岭南画派",
-      "书画",
-      "艺术启蒙"
-    ],
-    "status": "auto",
-    "id": "广州艺术博物院"
-  },
-  {
-    "name": "南越王博物院",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "博物馆",
-    "address": "越秀区解放北路867号",
-    "transport": "地铁2号线越秀公园站",
-    "fee": "免费",
-    "description": "展示南越王墓出土文物，包括金缕玉衣、丝缕玉衣等珍贵文物，了解南越国历史。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "南越王墓",
-      "金缕玉衣",
-      "历史文物"
-    ],
-    "status": "auto",
-    "id": "南越王博物院"
-  },
-  {
-    "name": "广州市文化馆新馆",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "海珠区",
     "type": "文化中心",
-    "address": "海珠区新滘中路288号",
-    "transport": "地铁3号线大塘站",
-    "fee": "免费",
-    "description": "占地面积全国居首的文化馆，融合汉唐风格与岭南风情，含翰墨园、广绣园等多个主题园区。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "岭南园林",
-      "汉唐风格",
-      "亲子文化",
-      "拍照"
-    ],
-    "status": "auto",
-    "id": "广州市文化馆新馆"
-  },
-  {
-    "name": "广州荔湾湖公园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "荔湾区",
-    "type": "公园",
-    "address": "荔湾区龙津西路155号",
-    "transport": "地铁1号线长寿路站",
-    "fee": "免费",
-    "description": "位于荔湾区的公园，有湖景和西关风情，周边有泮塘美食。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "湖景",
-      "西关风情",
-      "美食",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州荔湾湖公园"
-  },
-  {
-    "name": "广州长隆野生动物世界",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "番禺区",
-    "type": "公园",
-    "address": "番禺区大石镇",
-    "transport": "地铁3号线汉溪长隆站",
-    "fee": "收费",
-    "description": "全球最大的动物园区之一，可以乘坐小火车或自驾游，近距离观赏野生动物。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "野生动物",
-      "小火车",
-      "自驾"
-    ],
-    "status": "auto",
-    "id": "广州长隆野生动物世界"
-  },
-  {
-    "name": "广州长隆欢乐世界",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "番禺区",
-    "type": "公园",
-    "address": "番禺区大石镇",
-    "transport": "地铁3号线汉溪长隆站",
-    "fee": "收费",
-    "description": "大型主题乐园，有刺激项目和儿童区，适合全年龄段游玩。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "主题乐园",
-      "刺激项目",
-      "儿童区"
-    ],
-    "status": "auto",
-    "id": "广州长隆欢乐世界"
-  },
-  {
-    "name": "广州长隆水上乐园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "番禺区",
-    "type": "公园",
-    "address": "番禺区大石镇",
-    "transport": "地铁3号线汉溪长隆站",
-    "fee": "收费",
-    "description": "大型水上乐园，有各种滑道、造浪池、漂流河等，夏季玩水好去处。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "水上乐园",
-      "滑道",
-      "造浪池"
-    ],
-    "status": "auto",
-    "id": "广州长隆水上乐园"
-  },
-  {
-    "name": "广东美术馆",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "从化区",
-    "type": "亲子活动",
-    "address": "",
+    "address": "朝阳区东湖街道利泽西园一区107楼",
     "transport": "",
-    "fee": "免费",
-    "description": "广州广东美术馆的精彩亲子活动活动，适合亲子家庭参与。",
+    "fee": "",
+    "description": "东湖街道是位于北京的文化中心，面向亲子家庭与青少年常态化开展活动。地址位于朝阳区东湖街道利泽西园一区107楼；建议出行前通过官方渠道确认开放时间与预约要求。",
     "official_url": "",
     "links": [],
     "highlights": [],
     "status": "auto",
-    "id": "广东美术馆"
+    "id": "东湖街道"
   },
   {
-    "name": "荔湾湖公园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "演出",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "广州荔湾湖公园的精彩演出活动，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "荔湾湖公园"
-  },
-  {
-    "name": "广州白云区剧院",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "白云区",
-    "type": "体育赛事",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "广州白云区的趣味体育赛事展览，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "广州白云区剧院"
-  },
-  {
-    "name": "长隆野生动物世界",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "增城区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "广州长隆野生动物世界的精彩亲子活动活动，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "长隆野生动物世界"
-  },
-  {
-    "name": "长隆水上乐园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "荔湾区",
-    "type": "演出",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "广州长隆水上乐园的精彩演出活动，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "长隆水上乐园"
-  },
-  {
-    "name": "长隆欢乐世界",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "番禺区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "广州长隆欢乐世界的精彩亲子活动活动，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "长隆欢乐世界"
-  },
-  {
-    "name": "广东美术馆（二沙岛本馆）",
-    "source": "gdartmuseum",
-    "city": "guangzhou",
+    "name": "光明街道",
+    "source": "beijing_gov_whlyj_street_242",
+    "city": "beijing",
     "district": "",
-    "type": "",
-    "address": "",
+    "type": "文化中心",
+    "address": "2-1滨河一区甲20号楼西侧；\n2-2裕龙五区爱e空间13号楼玻璃房",
     "transport": "",
-    "fee": "免费",
-    "description": "联动越秀区八所幼儿园打造的儿童公共艺术季，首次将户外雕塑园开拓成孩子共创现场。引导孩子探寻自然秩序与生命韵律，树立生态保护理念。配套自然工作坊、亲子共创活动。二沙岛本馆暑期不延时。",
+    "fee": "",
+    "description": "光明街道是位于北京的文化中心，面向亲子家庭与青少年常态化开展活动。地址位于2-1滨河一区甲20号楼西侧；\n2-2裕龙五区爱e空间13号楼玻璃房；建议出行前通过官方渠道确认开放时间与预约要求。",
     "official_url": "",
     "links": [],
     "highlights": [],
     "status": "auto",
-    "id": "广东美术馆（二沙岛本馆）"
+    "id": "光明街道"
   },
   {
-    "name": "广州市文化馆",
-    "source": "广州市文化广电旅游局",
-    "city": "guangzhou",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "广州市文化馆7月惠民活动之一，邀讲师讲解“星腔”形成与背景，另有数字文化体验等公益场次，免费预约参与，亲子感受岭南曲艺。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "广州市文化馆"
-  },
-  {
-    "name": "广东省立中山图书馆",
-    "source": "羊城晚报",
-    "city": "guangzhou",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "近200场少儿专属活动，含绘本阅读、手工制作、文化讲座等。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "广东省立中山图书馆"
-  },
-  {
-    "name": "孙中山大元帅府纪念馆",
-    "source": "孙中山大元帅府纪念馆",
-    "city": "guangzhou",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "暑期延时开放至18:00（17:30停止入馆），免预约入馆。展出《帅府百年》复原陈列、《大元帅府的前世今生》等展览，开展红剧场戏剧工作坊、帅府拾艺、帅真童乐等特色活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "孙中山大元帅府纪念馆"
-  },
-  {
-    "name": "南越王博物院（王墓展区）",
-    "source": "nanyuewang",
-    "city": "guangzhou",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "古埃及文物与数字艺术体验展，古埃及文物珍品+数字沉浸式体验。地铁2号线越秀公园站。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "南越王博物院（王墓展区）"
-  },
-  {
-    "name": "浙江自然博物院（杭州馆）",
-    "source": "杭州本地宝",
-    "city": "hangzhou",
-    "district": "拱墅区",
+    "name": "上海博物馆",
+    "source": "shanghaimuseum",
+    "city": "shanghai",
+    "district": "黄浦区",
     "type": "博物馆",
-    "address": "拱墅区西湖文化广场6号",
-    "transport": "地铁1号线西湖文化广场站",
+    "address": "黄浦区人民大道201号",
+    "transport": "地铁1/2/8号线人民广场站",
     "fee": "免费",
-    "description": "以自然生命人为主题，有恐龙骨架、生物标本等展陈，适合亲子自然探索。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "恐龙骨架",
-      "生物标本",
-      "自然探索",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "浙江自然博物院（杭州馆）"
-  },
-  {
-    "name": "中国丝绸博物馆",
-    "source": "杭州本地宝",
-    "city": "hangzhou",
-    "district": "西湖区",
-    "type": "博物馆",
-    "address": "西湖区玉皇山路73-1号",
-    "transport": "公交12路",
-    "fee": "免费",
-    "description": "世界上最大的丝绸博物馆，收藏丝绸之路沿线出土的丝绸文物，展示丝绸发展脉络。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "丝绸文化",
-      "丝绸之路",
-      "文物",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "中国丝绸博物馆"
-  },
-  {
-    "name": "中国动漫博物馆",
-    "source": "杭州本地宝",
-    "city": "hangzhou",
-    "district": "滨江区",
-    "type": "博物馆",
-    "address": "滨江区白马湖路375号",
-    "transport": "公交137路",
-    "fee": "免费",
-    "description": "动漫专题博物馆，沿着动漫发展史，问候曾经陪伴过的荧屏伙伴，寻找一起度过的岁月。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "动漫历史",
-      "荧屏伙伴",
-      "互动体验",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "中国动漫博物馆"
-  },
-  {
-    "name": "杭州博物馆",
-    "source": "杭州本地宝",
-    "city": "hangzhou",
-    "district": "上城区",
-    "type": "博物馆",
-    "address": "上城区粮道山18号",
-    "transport": "公交Y2路",
-    "fee": "免费",
-    "description": "反映杭州历史变迁的人文类综合性博物馆，馆内陈列丰富，有杭州出土文物精品陈列。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "杭州历史",
-      "出土文物",
-      "人文",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "杭州博物馆"
-  },
-  {
-    "name": "杭州工艺美术博物馆",
-    "source": "杭州本地宝",
-    "city": "hangzhou",
-    "district": "拱墅区",
-    "type": "博物馆",
-    "address": "拱墅区小河路334号",
-    "transport": "公交151路",
-    "fee": "免费",
-    "description": "展示杭州传统工艺美术，有陶瓷、刺绣、木雕等展品，适合传统文化启蒙。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "传统工艺",
-      "陶瓷刺绣",
-      "木雕",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "杭州工艺美术博物馆"
-  },
-  {
-    "name": "杭州钱王祠",
-    "source": "杭州本地宝",
-    "city": "hangzhou",
-    "district": "上城区",
-    "type": "博物馆",
-    "address": "上城区钱王祠路",
-    "transport": "公交Y2路",
-    "fee": "收费",
-    "description": "纪念吴越国王钱镠的祠堂，展示吴越历史文化。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "吴越历史",
-      "钱镠",
-      "文化"
-    ],
-    "status": "auto",
-    "id": "杭州钱王祠"
-  },
-  {
-    "name": "杭州淳安县海洋馆",
-    "source": "杭州本地宝",
-    "city": "hangzhou",
-    "district": "淳安县",
-    "type": "影视放映",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "杭州淳安县的青少年影视放映讲座，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "杭州淳安县海洋馆"
-  },
-  {
-    "name": "杭州临安区青少年宫",
-    "source": "杭州本地宝",
-    "city": "hangzhou",
-    "district": "临安区",
-    "type": "科普活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "杭州临安区的周末科普活动活动，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "杭州临安区青少年宫"
-  },
-  {
-    "name": "杭州桐庐县公园",
-    "source": "杭州本地宝",
-    "city": "hangzhou",
-    "district": "桐庐县",
-    "type": "演出",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "杭州桐庐县的探秘演出月，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "杭州桐庐县公园"
-  },
-  {
-    "name": "宋城",
-    "source": "杭州本地宝",
-    "city": "hangzhou",
-    "district": "西湖区",
-    "type": "演出",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "宋城是位于杭州的演出，面向亲子家庭与青少年常态化开展活动。场馆免费开放（部分特展可能另行收费），建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "宋城"
-  },
-  {
-    "name": "杭州宋城",
-    "source": "宋城演艺",
-    "city": "hangzhou",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "宋城演艺王牌演出《宋城千古情》，以杭州历史为脉络的视听盛宴，每日多场，适合全家观看，需购票入园。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "杭州宋城"
-  },
-  {
-    "name": "浙江自然博物院杭州馆",
-    "source": "浙江自然博物院",
-    "city": "hangzhou",
-    "district": "下城区",
-    "type": "展览",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "西湖文化广场，自然标本恐龙化石，自然科普教育。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "浙江自然博物院杭州馆"
-  },
-  {
-    "name": "天目里",
-    "source": "杭州市文化广电旅游局",
-    "city": "hangzhou",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "3大夜主场+10大主题产品+全域联动营销夜游格局。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "天目里"
-  },
-  {
-    "name": "浙江省博物馆之江馆区",
-    "source": "浙江省博物馆",
-    "city": "hangzhou",
-    "district": "西湖区",
-    "type": "展览",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "浙博新馆，更大展区更多文物，浙江文化新地标。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "浙江省博物馆之江馆区"
-  },
-  {
-    "name": "浙江美术馆",
-    "source": "杭州本地宝",
-    "city": "hangzhou",
-    "district": "江干区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "杭州浙江美术馆的精彩亲子活动活动，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "浙江美术馆"
-  },
-  {
-    "name": "浙江自然博物院",
-    "source": "浙江自然博物院",
-    "city": "hangzhou",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "展出三叶虫、鱼龙、猛犸象化石骨架，配套化石挖掘体验、火山爆发科学实验秀、AR恐龙互动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "浙江自然博物院"
-  },
-  {
-    "name": "浙江省博物馆之江馆",
-    "source": "杭州市文化广电旅游局",
-    "city": "hangzhou",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "融合实物文物、数字展陈与沉浸式演出的交互艺术大展。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "浙江省博物馆之江馆"
-  },
-  {
-    "name": "玄武湖公园",
-    "source": "南京本地宝",
-    "city": "nanjing",
-    "district": "玄武区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "玄武湖环湖绿道亲子骑行活动，沿湖欣赏湖光山色，全程约10公里，适合家庭休闲运动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "玄武湖公园"
-  },
-  {
-    "name": "玛雅海滩水公园",
-    "source": "南京本地宝",
-    "city": "nanjing",
-    "district": "栖霞区",
-    "type": "演出",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "每周末水上电音节邀请知名DJ现场打碟，搭配激光灯光与水幕秀，打造夏日最潮水上派对。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "玛雅海滩水公园"
-  },
-  {
-    "name": "夫子庙秦淮风光带",
-    "source": "南京本地宝",
-    "city": "nanjing",
-    "district": "秦淮区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "南京鸭文化体验在夫子庙老字号店铺讲述南京人食鸭千年历史，亲子家庭可观摩盐水鸭制作。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "夫子庙秦淮风光带"
-  },
-  {
-    "name": "南京高淳区青少年宫",
-    "source": "南京本地宝",
-    "city": "nanjing",
-    "district": "高淳区",
-    "type": "影视放映",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "南京高淳区的探秘影视放映月，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "南京高淳区青少年宫"
-  },
-  {
-    "name": "南京溧水区美术馆",
-    "source": "南京本地宝",
-    "city": "nanjing",
-    "district": "溧水区",
-    "type": "影视放映",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "南京溧水区的漫游影视放映季，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "南京溧水区美术馆"
-  },
-  {
-    "name": "南京浦口区动物园",
-    "source": "南京本地宝",
-    "city": "nanjing",
-    "district": "浦口区",
-    "type": "体育赛事",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "南京浦口区的精彩体育赛事节，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "南京浦口区动物园"
-  },
-  {
-    "name": "六朝博物馆",
-    "source": "南京本地宝",
-    "city": "nanjing",
-    "district": "玄武区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "六朝博物馆面向9-12岁学生招募小小讲解员，培训六朝历史知识与讲解礼仪，结业后可周末上岗。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "六朝博物馆"
-  },
-  {
-    "name": "银杏湖乐园",
-    "source": "南京本地宝",
-    "city": "nanjing",
-    "district": "江宁区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "银杏湖主题夏令营结合游乐与自然探索，白天玩项目，夜晚观星露营，丰富孩子暑期生活。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "银杏湖乐园"
-  },
-  {
-    "name": "南京博物院",
-    "source": "南京本地宝",
-    "city": "nanjing",
-    "district": "玄武区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "南京博物院坐落于南京市紫金山南麓中山门内，是我国第一座由国家投资兴建的大型综合类博物馆，国家一级博物馆、首批中央与地方共建国家级博物馆。前身为1933年蔡元培先生倡导筹建的国立中央博物院，馆藏文物逾43万件，设历史馆、特展馆、艺术馆、数字馆、非遗馆、民国馆六大场馆，是长三角亲子历史文化研学的重要地标。",
-    "official_url": "https://www.njmuseum.com",
+    "description": "上海博物馆是享誉世界的顶级中国古代艺术博物馆，创建于1952年，首批中央与地方共建国家级重点博物馆、国家一级博物馆，馆藏文物逾102万件。当前形成东馆（浦东新区世纪大道1952号，以“世界顶级的中国古代艺术博物馆”为定位）与人民广场馆（黄浦区人民大道201号，以“世界文明馆”为定位）“两馆并进”格局，常设青铜、书法、绘画、玉器、陶瓷等中国古代艺术通史陈列，并常年举办高质量特别展览。",
+    "official_url": "https://www.shanghaimuseum.net",
     "links": [
       {
-        "url": "https://www.njmuseum.com",
+        "url": "https://www.shanghaimuseum.net",
         "label": "官方网站"
       }
     ],
     "highlights": [
-      "中国第一座国家级大型综合博物馆",
-      "六大场馆（历史/特展/艺术/数字/非遗/民国）",
-      "馆藏43万余件",
-      "民国馆实景体验",
+      "顶级中国古代艺术博物馆",
+      "东馆+人民广场馆",
+      "青铜书画陶瓷通史陈列",
+      "常办重磅特展",
       "国家一级博物馆"
     ],
-    "status": "auto",
-    "id": "南京博物院"
-  },
-  {
-    "name": "南京城墙博物馆",
-    "source": "南京本地宝",
-    "city": "nanjing",
-    "district": "玄武区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "南京城墙博物馆系统展示明城墙历史与保护，研学活动配合多媒体与实物，完成城墙拼图任务。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "南京城墙博物馆"
-  },
-  {
-    "name": "上海自然博物馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "静安区",
-    "type": "博物馆",
-    "address": "静安区北京西路510号",
-    "transport": "地铁13号线自然博物馆站",
-    "fee": "收费",
-    "description": "上海自然博物馆（上海科技馆分馆）位于北京西路510号，2015年对外开放，建筑面积约4.5万平方米，以“自然·人·和谐”为主题。通过“演化的乐章”“生命的画卷”“文明的史诗”三大主线，呈现起源之谜、生命长河、演化之道、大地探珍、缤纷生命、生态万象等10个常设展区，是探索自然奥秘、亲子科普研学的热门去处。",
-    "official_url": "https://www.snhm.org.cn",
-    "links": [
-      {
-        "url": "https://www.snhm.org.cn",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "上海科技馆分馆",
-      "自然·人·和谐主题",
-      "生命长河展区",
-      "恐龙与非洲动物",
-      "亲子自然科普"
-    ],
-    "status": "auto",
-    "id": "上海自然博物馆"
-  },
-  {
-    "name": "上海天文馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "科普馆",
-    "address": "浦东新区南汇新城环湖北三路388号",
-    "transport": "地铁16号线滴水湖站",
-    "fee": "收费",
-    "description": "世界最大的天文馆，有球幕影院、太阳系展区、宇宙探索等互动展项，适合天文爱好者。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "球幕影院",
-      "太阳系",
-      "宇宙探索",
-      "互动"
-    ],
-    "status": "auto",
-    "id": "上海天文馆"
-  },
-  {
-    "name": "上海海洋水族馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "科普馆",
-    "address": "浦东新区陆家嘴环路1388号",
-    "transport": "地铁2号线陆家嘴站",
-    "fee": "收费",
-    "description": "展示各种海洋生物，有海底隧道、鲨鱼馆、水母馆等，适合亲子海洋探索。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "海底隧道",
-      "鲨鱼",
-      "水母",
-      "海洋生物"
-    ],
-    "status": "auto",
-    "id": "上海海洋水族馆"
-  },
-  {
-    "name": "上海海昌海洋公园",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "公园",
-    "address": "浦东新区银飞路166号",
-    "transport": "地铁16号线临港大道站",
-    "fee": "收费",
-    "description": "一站式海洋亲子乐园，有虎鲸表演、北极熊展馆、海底隧道，还有儿童游乐设施。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "虎鲸表演",
-      "北极熊",
-      "海底隧道",
-      "亲子游乐"
-    ],
-    "status": "auto",
-    "id": "上海海昌海洋公园"
-  },
-  {
-    "name": "上海野生动物园",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "公园",
-    "address": "浦东新区南六公路178号",
-    "transport": "地铁16号线野生动物园站",
-    "fee": "收费",
-    "description": "国家级野生动物园，车行猛兽区+步行萌宠区双模式，能近距离投喂互动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "猛兽区",
-      "步行区",
-      "互动投喂",
-      "大熊猫"
-    ],
-    "status": "auto",
-    "id": "上海野生动物园"
-  },
-  {
-    "name": "上海欢乐谷",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "松江区",
-    "type": "公园",
-    "address": "松江区林湖路888号",
-    "transport": "地铁9号线佘山站",
-    "fee": "收费",
-    "description": "大型主题乐园，有刺激项目和儿童区，适合不同年龄段的孩子游玩。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "主题乐园",
-      "刺激项目",
-      "儿童区",
-      "亲子"
-    ],
-    "status": "auto",
-    "id": "上海欢乐谷"
+    "status": "curated",
+    "id": "上海博物馆"
   },
   {
     "name": "上海迪士尼乐园",
@@ -2991,129 +287,6 @@ module.exports = [
     "id": "上海汽车博物馆"
   },
   {
-    "name": "徐家汇书院",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "徐汇区",
-    "type": "图书馆",
-    "address": "徐汇区漕溪北路158号",
-    "transport": "地铁1/9/11号线徐家汇站",
-    "fee": "免费",
-    "description": "现代化图书馆，建筑设计精美，有丰富的阅读空间和展览活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "阅读空间",
-      "建筑设计",
-      "展览",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "徐家汇书院"
-  },
-  {
-    "name": "上海科技馆分馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "静安区",
-    "type": "科技馆",
-    "address": "静安区北京西路510号",
-    "transport": "地铁13号线自然博物馆站",
-    "fee": "收费",
-    "description": "上海科技馆分馆，以自然科学为主题，有丰富的互动展项和科普活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "自然科学",
-      "互动展项",
-      "科普活动"
-    ],
-    "status": "auto",
-    "id": "上海科技馆分馆"
-  },
-  {
-    "name": "上海少年儿童图书馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "长宁区",
-    "type": "图书馆",
-    "address": "长宁区延安西路1538号",
-    "transport": "地铁3/4号线延安西路站",
-    "fee": "免费",
-    "description": "专为少年儿童服务的公共图书馆，有丰富的儿童读物和阅读活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "儿童阅读",
-      "读物",
-      "阅读活动",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "上海少年儿童图书馆"
-  },
-  {
-    "name": "世界技能博物馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "杨浦区",
-    "type": "博物馆",
-    "address": "杨浦区黄兴路221号",
-    "transport": "地铁12号线隆昌路站",
-    "fee": "免费",
-    "description": "展示世界技能大赛相关内容，有各种技能互动体验，适合青少年职业启蒙。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "技能体验",
-      "职业启蒙",
-      "互动",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "世界技能博物馆"
-  },
-  {
-    "name": "上海美术馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "美术馆",
-    "address": "浦东新区上南路205号",
-    "transport": "地铁8号线中华艺术宫站",
-    "fee": "免费",
-    "description": "中华艺术宫内的美术馆，展示国内外优秀美术作品。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "美术展览",
-      "中华艺术宫",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "上海美术馆"
-  },
-  {
-    "name": "上海马戏城",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "静安区",
-    "type": "演出场馆",
-    "address": "静安区共和新路2266号",
-    "transport": "地铁1号线上海马戏城站",
-    "fee": "收费",
-    "description": "上海大型马戏表演场馆，有精彩的马戏和杂技表演。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "马戏",
-      "杂技",
-      "表演"
-    ],
-    "status": "auto",
-    "id": "上海马戏城"
-  },
-  {
     "name": "上海人民公园",
     "source": "上海本地宝",
     "city": "shanghai",
@@ -3133,103 +306,6 @@ module.exports = [
     ],
     "status": "auto",
     "id": "上海人民公园"
-  },
-  {
-    "name": "上海科技馆主馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "科技馆",
-    "address": "浦东新区世纪大道2000号",
-    "transport": "地铁2号线上海科技馆站",
-    "fee": "收费",
-    "description": "上海科技馆主馆，有多个主题展厅和互动体验。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "互动体验",
-      "科普",
-      "主题展厅"
-    ],
-    "status": "auto",
-    "id": "上海科技馆主馆"
-  },
-  {
-    "name": "上海野生动物园车行区",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "公园",
-    "address": "浦东新区南六公路178号",
-    "transport": "地铁16号线野生动物园站",
-    "fee": "收费",
-    "description": "上海野生动物园的车行区，可自驾或坐观光车游览猛兽区。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "猛兽区",
-      "自驾",
-      "观光车"
-    ],
-    "status": "auto",
-    "id": "上海野生动物园车行区"
-  },
-  {
-    "name": "上海野生动物园步行区",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "公园",
-    "address": "浦东新区南六公路178号",
-    "transport": "地铁16号线野生动物园站",
-    "fee": "收费",
-    "description": "上海野生动物园的步行区，可步行观赏和投喂动物。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "步行观赏",
-      "投喂动物"
-    ],
-    "status": "auto",
-    "id": "上海野生动物园步行区"
-  },
-  {
-    "name": "上海海昌海洋公园虎鲸馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "科普馆",
-    "address": "浦东新区银飞路166号",
-    "transport": "地铁16号线临港大道站",
-    "fee": "收费",
-    "description": "海昌海洋公园的虎鲸馆，有虎鲸表演和科普展示。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "虎鲸表演",
-      "科普"
-    ],
-    "status": "auto",
-    "id": "上海海昌海洋公园虎鲸馆"
-  },
-  {
-    "name": "上海海昌海洋公园北极熊馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "科普馆",
-    "address": "浦东新区银飞路166号",
-    "transport": "地铁16号线临港大道站",
-    "fee": "收费",
-    "description": "海昌海洋公园的北极熊馆，有北极熊和北极动物展示。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "北极熊",
-      "北极动物"
-    ],
-    "status": "auto",
-    "id": "上海海昌海洋公园北极熊馆"
   },
   {
     "name": "上海迪士尼乐园城堡",
@@ -3368,26 +444,6 @@ module.exports = [
     "id": "上海迪士尼乐园皮克斯玩具总动员"
   },
   {
-    "name": "上海乐高乐园",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "金山区",
-    "type": "公园",
-    "address": "金山区",
-    "transport": "自驾",
-    "fee": "收费",
-    "description": "大型乐高主题乐园，有乐高积木搭建的建筑和游乐设施。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "乐高",
-      "积木",
-      "主题乐园"
-    ],
-    "status": "auto",
-    "id": "上海乐高乐园"
-  },
-  {
     "name": "上海玻璃博物馆",
     "source": "上海本地宝",
     "city": "shanghai",
@@ -3420,38 +476,6 @@ module.exports = [
     "id": "淮海路"
   },
   {
-    "name": "中华艺术宫",
-    "source": "上观新闻",
-    "city": "shanghai",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "马王堆汉墓出土文物国宝级特展，含T形帛画原件等珍贵文物。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "中华艺术宫"
-  },
-  {
-    "name": "徐家汇",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "嘉定区",
-    "type": "展览",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "上海徐家汇的精彩展览活动，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "徐家汇"
-  },
-  {
     "name": "人民广场",
     "source": "上海本地宝",
     "city": "shanghai",
@@ -3466,22 +490,6 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "人民广场"
-  },
-  {
-    "name": "上海世博会博物馆",
-    "source": "上海世博会博物馆",
-    "city": "shanghai",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "携手故宫博物院推出'国采：故宫藏清代帝后服饰展'，展出康熙礼服褂、乾隆龙袍、嘉庆朝袍等最高等级帝后服装，九成从未出京，超三成首次面世。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "上海世博会博物馆"
   },
   {
     "name": "上海博物馆东馆",
@@ -3500,70 +508,6 @@ module.exports = [
     "id": "上海博物馆东馆"
   },
   {
-    "name": "上海美术馆（中华艺术宫）",
-    "source": "chinaartmuseum",
-    "city": "shanghai",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "马王堆汉墓50余年考古史上规模最大、等级最高的湖南省外展出。195件套472件展品，3件禁止出境文物，一级文物31件套。展现汉代生活极致风雅。地铁8号线中华艺术宫站。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "上海美术馆（中华艺术宫）"
-  },
-  {
-    "name": "上海动物园",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "徐汇区",
-    "type": "演出",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "上海上海动物园的精彩演出活动，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "上海动物园"
-  },
-  {
-    "name": "中国航海博物馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "嘉定区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "上海中国航海博物馆的精彩亲子活动活动，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "中国航海博物馆"
-  },
-  {
-    "name": "中华艺术宫（上海美术馆）",
-    "source": "中华艺术宫（上海美术馆）",
-    "city": "shanghai",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "马王堆汉墓50余年考古史上规模最大、等级最高国宝艺术大展，九大稀世珍宝、十大重点展品上海首展，含帛画原件，适合历史与亲子家庭观众。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "中华艺术宫（上海美术馆）"
-  },
-  {
     "name": "上海博物馆人民广场馆",
     "source": "上海本地宝",
     "city": "shanghai",
@@ -3580,36 +524,656 @@ module.exports = [
     "id": "上海博物馆人民广场馆"
   },
   {
-    "name": "上海少年儿童图书馆新馆",
-    "source": "manual",
+    "name": "上海民生现代美术馆",
+    "source": "shanghai_gov_art_22",
     "city": "shanghai",
-    "district": "",
-    "type": "",
-    "address": "",
+    "district": "黄浦区",
+    "type": "美术馆",
+    "address": "黄浦区威海路48号5-6F",
     "transport": "",
-    "fee": "免费",
-    "description": "阅读沙龙、童话舞台剧、艺术公益课。",
+    "fee": "收费",
+    "description": "上海民生现代美术馆是位于上海的美术馆，面向亲子家庭与青少年常态化开展活动。门票收费，地址位于黄浦区威海路48号5-6F；建议出行前通过官方渠道确认开放时间与预约要求。",
     "official_url": "",
-    "links": [],
+    "links": [
+      {
+        "url": "https://whlyj.sh.gov.cn/msg/20250928/db0cbc0a1edf478f99c4900522a56e3b.html",
+        "label": "上海政府·场馆目录"
+      }
+    ],
     "highlights": [],
     "status": "auto",
-    "id": "上海少年儿童图书馆新馆"
+    "id": "上海民生现代美术馆"
   },
   {
-    "name": "南山博物馆一层一号展厅",
-    "source": "南山博物馆",
-    "city": "shenzhen",
+    "name": "广东省博物馆",
+    "source": "gdmuseum",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "博物馆",
+    "address": "天河区珠江东路2号",
+    "transport": "地铁3/APM线大剧院站",
+    "fee": "免费",
+    "description": "广东省博物馆是位于广州的博物馆，主打广东历史、自然资源等活动。场馆免费开放（部分特展可能另行收费），地址位于天河区珠江东路2号；交通：地铁3/APM线大剧院站。建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "广东历史",
+      "自然资源"
+    ],
+    "status": "curated",
+    "id": "广东省博物馆"
+  },
+  {
+    "name": "广州博物馆",
+    "source": "gzmuseum",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "博物馆",
+    "address": "越秀区镇海路",
+    "transport": "地铁2号线越秀公园站",
+    "fee": "收费",
+    "description": "广州博物馆是位于广州的博物馆，主打广州历史等活动。门票收费，地址位于越秀区镇海路；交通：地铁2号线越秀公园站。建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "广州历史"
+    ],
+    "status": "curated",
+    "id": "广州博物馆"
+  },
+  {
+    "name": "广州荔湾湖公园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "荔湾区",
+    "type": "公园",
+    "address": "荔湾区龙津西路155号",
+    "transport": "地铁1号线长寿路站",
+    "fee": "免费",
+    "description": "位于荔湾区的公园，有湖景和西关风情，周边有泮塘美食。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "湖景",
+      "西关风情",
+      "美食",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州荔湾湖公园"
+  },
+  {
+    "name": "广东美术馆",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "从化区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "广州广东美术馆的精彩亲子活动活动，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "广东美术馆"
+  },
+  {
+    "name": "荔湾湖公园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "演出",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "广州荔湾湖公园的精彩演出活动，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "荔湾湖公园"
+  },
+  {
+    "name": "广州白云区剧院",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "白云区",
+    "type": "体育赛事",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "广州白云区的趣味体育赛事展览，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "广州白云区剧院"
+  },
+  {
+    "name": "广东美术馆（二沙岛本馆）",
+    "source": "gdartmuseum",
+    "city": "guangzhou",
     "district": "",
     "type": "",
     "address": "",
     "transport": "",
     "fee": "免费",
-    "description": "山西宋金壁画艺术展览，展现古代壁画中的众生百态。",
+    "description": "联动越秀区八所幼儿园打造的儿童公共艺术季，首次将户外雕塑园开拓成孩子共创现场。引导孩子探寻自然秩序与生命韵律，树立生态保护理念。配套自然工作坊、亲子共创活动。二沙岛本馆暑期不延时。",
     "official_url": "",
     "links": [],
     "highlights": [],
     "status": "auto",
-    "id": "南山博物馆一层一号展厅"
+    "id": "广东美术馆（二沙岛本馆）"
+  },
+  {
+    "name": "深圳图书馆",
+    "source": "szlib",
+    "city": "shenzhen",
+    "district": "福田区",
+    "type": "图书馆",
+    "address": "福田区福中一路2001号",
+    "transport": "地铁3/4号线少年宫站",
+    "fee": "免费",
+    "description": "深圳中心图书馆，含中心馆和北馆，常设阅览、展览、讲座等活动。",
+    "official_url": "https://www.szlib.org.cn",
+    "links": [
+      {
+        "url": "https://www.szlib.org.cn",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "阅读推广",
+      "讲座展览",
+      "暑期缤纷季"
+    ],
+    "status": "curated",
+    "id": "深圳图书馆"
+  },
+  {
+    "name": "深圳博物馆",
+    "source": "szmuseum",
+    "city": "shenzhen",
+    "district": "福田区",
+    "type": "博物馆",
+    "address": "福田区福中路市民中心A区",
+    "transport": "地铁2/4号线市民中心站",
+    "fee": "免费",
+    "description": "深圳综合性博物馆，常设古代深圳、近代深圳、深圳民俗等展览。",
+    "official_url": "https://www.shenzhenmuseum.com",
+    "links": [
+      {
+        "url": "https://www.shenzhenmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "深圳历史",
+      "古代深圳",
+      "民俗文化"
+    ],
+    "status": "curated",
+    "id": "深圳博物馆"
+  },
+  {
+    "name": "深圳科学技术馆",
+    "source": "szstm",
+    "city": "shenzhen",
+    "district": "光明区",
+    "type": "科技馆",
+    "address": "光明区光明街道",
+    "transport": "地铁6号线光明站",
+    "fee": "免费",
+    "description": "深圳新建科技馆，含互动体验展区、科学实验区等。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "科学实验",
+      "互动体验",
+      "科普教育"
+    ],
+    "status": "curated",
+    "id": "深圳科学技术馆"
+  },
+  {
+    "name": "南山文体中心",
+    "source": "nswtzx",
+    "city": "shenzhen",
+    "district": "南山区",
+    "type": "文化中心",
+    "address": "南山区南山大道",
+    "transport": "地铁1号线桃园站",
+    "fee": "收费",
+    "description": "南山文体中心，含大剧院、聚橙剧院等演出场馆。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "演出",
+      "体育"
+    ],
+    "status": "curated",
+    "id": "南山文体中心"
+  },
+  {
+    "name": "深圳湾体育中心",
+    "source": "szwty",
+    "city": "shenzhen",
+    "district": "南山区",
+    "type": "体育中心",
+    "address": "南山区滨海大道",
+    "transport": "地铁2号线后海站",
+    "fee": "收费",
+    "description": "深圳湾体育中心（春茧），含体育馆、游泳馆等。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "体育赛事",
+      "运动培训"
+    ],
+    "status": "curated",
+    "id": "深圳湾体育中心"
+  },
+  {
+    "name": "福田区图书馆",
+    "source": "ftlib",
+    "city": "shenzhen",
+    "district": "福田区",
+    "type": "图书馆",
+    "address": "福田区景田路70号",
+    "transport": "地铁2号线景田站",
+    "fee": "免费",
+    "description": "福田区公共图书馆，定期举办阅读推广活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "阅读推广",
+      "社区文化"
+    ],
+    "status": "curated",
+    "id": "福田区图书馆"
+  },
+  {
+    "name": "宝安图书馆",
+    "source": "balib",
+    "city": "shenzhen",
+    "district": "宝安区",
+    "type": "图书馆",
+    "address": "宝安区宝兴路1号",
+    "transport": "地铁5号线宝华站",
+    "fee": "免费",
+    "description": "宝安区公共图书馆，含总馆和多个街道分馆。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "阅读推广",
+      "社区文化"
+    ],
+    "status": "curated",
+    "id": "宝安图书馆"
+  },
+  {
+    "name": "湾区之眼",
+    "source": "bayarea_eye",
+    "city": "shenzhen",
+    "district": "宝安区",
+    "type": "文化中心",
+    "address": "宝安区",
+    "transport": "",
+    "fee": "免费",
+    "description": "湾区文化综合体，含图书馆、展览等。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "文化综合体",
+      "阅读空间"
+    ],
+    "status": "curated",
+    "id": "湾区之眼"
+  },
+  {
+    "name": "龙岗客家民俗博物馆",
+    "source": "lg_hakka",
+    "city": "shenzhen",
+    "district": "龙岗区",
+    "type": "博物馆",
+    "address": "龙岗区龙岗街道鹤湖新居",
+    "transport": "地铁3号线南联站",
+    "fee": "免费",
+    "description": "全国最大的客家围屋之一，展示客家迁徙历史和民俗文化。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "客家文化",
+      "鹤湖新居",
+      "民俗文物"
+    ],
+    "status": "curated",
+    "id": "龙岗客家民俗博物馆"
+  },
+  {
+    "name": "龙华区图书馆",
+    "source": "lhxqlib",
+    "city": "shenzhen",
+    "district": "龙华区",
+    "type": "图书馆",
+    "address": "龙华区",
+    "transport": "地铁4号线",
+    "fee": "免费",
+    "description": "龙华区公共图书馆，定期举办阅读推广活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "阅读推广",
+      "社区文化"
+    ],
+    "status": "curated",
+    "id": "龙华区图书馆"
+  },
+  {
+    "name": "龙华区青少年宫",
+    "source": "lhqsng",
+    "city": "shenzhen",
+    "district": "龙华区",
+    "type": "青少年宫",
+    "address": "龙华区",
+    "transport": "",
+    "fee": "免费",
+    "description": "龙华区青少年宫是位于深圳的青少年宫，主打青少年培训、兴趣课程等活动。场馆免费开放（部分特展可能另行收费），地址位于龙华区；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "青少年培训",
+      "兴趣课程"
+    ],
+    "status": "curated",
+    "id": "龙华区青少年宫"
+  },
+  {
+    "name": "中国版画博物馆",
+    "source": "lh_printmaking",
+    "city": "shenzhen",
+    "district": "龙华区",
+    "type": "美术馆",
+    "address": "龙华区观澜街道",
+    "transport": "地铁4号线牛湖站",
+    "fee": "免费需预约",
+    "description": "全国首个专业版画博物馆，紧邻观澜版画村。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "版画艺术",
+      "国际馆藏",
+      "观澜版画村"
+    ],
+    "status": "curated",
+    "id": "中国版画博物馆"
+  },
+  {
+    "name": "光明区图书馆",
+    "source": "gmlib",
+    "city": "shenzhen",
+    "district": "光明区",
+    "type": "图书馆",
+    "address": "光明区",
+    "transport": "地铁6号线",
+    "fee": "免费",
+    "description": "光明区公共图书馆，定期举办阅读推广活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "阅读推广",
+      "社区文化"
+    ],
+    "status": "curated",
+    "id": "光明区图书馆"
+  },
+  {
+    "name": "光明区文化馆",
+    "source": "gmwhg",
+    "city": "shenzhen",
+    "district": "光明区",
+    "type": "文化馆",
+    "address": "光明区",
+    "transport": "",
+    "fee": "免费",
+    "description": "光明区文化馆是位于深圳的文化馆，主打公益培训、群众文化等活动。场馆免费开放（部分特展可能另行收费），地址位于光明区；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "公益培训",
+      "群众文化"
+    ],
+    "status": "curated",
+    "id": "光明区文化馆"
+  },
+  {
+    "name": "光明文化艺术中心",
+    "source": "gmarts",
+    "city": "shenzhen",
+    "district": "光明区",
+    "type": "文化中心",
+    "address": "光明区",
+    "transport": "地铁6号线",
+    "fee": "收费",
+    "description": "光明文化艺术中心，含大剧场、音乐厅、美术馆。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "演出",
+      "展览",
+      "艺术"
+    ],
+    "status": "curated",
+    "id": "光明文化艺术中心"
+  },
+  {
+    "name": "光明虹桥公园",
+    "source": "gmhbgy",
+    "city": "shenzhen",
+    "district": "光明区",
+    "type": "公园",
+    "address": "光明区",
+    "transport": "",
+    "fee": "免费",
+    "description": "光明区虹桥公园，以红色空中廊桥著称。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "虹桥步道",
+      "休闲健身"
+    ],
+    "status": "curated",
+    "id": "光明虹桥公园"
+  },
+  {
+    "name": "坪山东江纵队纪念馆",
+    "source": "psdjng",
+    "city": "shenzhen",
+    "district": "坪山区",
+    "type": "博物馆",
+    "address": "坪山区",
+    "transport": "",
+    "fee": "免费",
+    "description": "坪山东江纵队纪念馆是位于深圳的博物馆，主打红色文化、抗战历史等活动。场馆免费开放（部分特展可能另行收费），地址位于坪山区；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "红色文化",
+      "抗战历史"
+    ],
+    "status": "curated",
+    "id": "坪山东江纵队纪念馆"
+  },
+  {
+    "name": "盐田区图书馆",
+    "source": "ytlib",
+    "city": "shenzhen",
+    "district": "盐田区",
+    "type": "图书馆",
+    "address": "盐田区",
+    "transport": "地铁8号线",
+    "fee": "免费",
+    "description": "盐田区公共图书馆，定期举办海洋主题阅读推广活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "阅读推广",
+      "海洋主题"
+    ],
+    "status": "curated",
+    "id": "盐田区图书馆"
+  },
+  {
+    "name": "中英街历史博物馆",
+    "source": "yt_history",
+    "city": "shenzhen",
+    "district": "盐田区",
+    "type": "博物馆",
+    "address": "盐田区沙头角中英街",
+    "transport": "地铁8号线沙头角站",
+    "fee": "免费",
+    "description": "展示中英街百年沧桑历史和深港边境文化。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "中英街历史",
+      "深港文化"
+    ],
+    "status": "curated",
+    "id": "中英街历史博物馆"
+  },
+  {
+    "name": "关山月美术馆",
+    "source": "gsyart",
+    "city": "shenzhen",
+    "district": "福田区",
+    "type": "美术馆",
+    "address": "福田区红荔路6026号",
+    "transport": "地铁3/4号线少年宫站",
+    "fee": "免费",
+    "description": "关山月美术馆，展示关山月画作及当代美术。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "关山月画作",
+      "当代美术"
+    ],
+    "status": "curated",
+    "id": "关山月美术馆"
+  },
+  {
+    "name": "深圳湾公园",
+    "source": "szhbgy",
+    "city": "shenzhen",
+    "district": "南山区",
+    "type": "公园",
+    "address": "南山区滨海大道",
+    "transport": "地铁2号线湾厦站",
+    "fee": "免费",
+    "description": "深圳湾滨海休闲带，适合散步骑行。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "滨海休闲",
+      "骑行"
+    ],
+    "status": "curated",
+    "id": "深圳湾公园"
+  },
+  {
+    "name": "洪湖公园",
+    "source": "hhgy",
+    "city": "shenzhen",
+    "district": "罗湖区",
+    "type": "公园",
+    "address": "罗湖区文锦北路",
+    "transport": "地铁3号线草埔站",
+    "fee": "免费",
+    "description": "洪湖公园是位于深圳的公园，主打荷花、观鸟等活动。场馆免费开放（部分特展可能另行收费），地址位于罗湖区文锦北路；交通：地铁3号线草埔站。建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "荷花",
+      "观鸟"
+    ],
+    "status": "curated",
+    "id": "洪湖公园"
+  },
+  {
+    "name": "大沙河生态长廊",
+    "source": "dshslc",
+    "city": "shenzhen",
+    "district": "南山区",
+    "type": "公园",
+    "address": "南山区大沙河",
+    "transport": "",
+    "fee": "免费",
+    "description": "大沙河生态长廊是位于深圳的公园，主打生态绿道、骑行等活动。场馆免费开放（部分特展可能另行收费），地址位于南山区大沙河；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "生态绿道",
+      "骑行"
+    ],
+    "status": "curated",
+    "id": "大沙河生态长廊"
+  },
+  {
+    "name": "淘金山绿道",
+    "source": "tjsgd",
+    "city": "shenzhen",
+    "district": "罗湖区",
+    "type": "公园",
+    "address": "罗湖区淘金山",
+    "transport": "",
+    "fee": "免费",
+    "description": "淘金山绿道是位于深圳的公园，主打徒步、山林等活动。场馆免费开放（部分特展可能另行收费），地址位于罗湖区淘金山；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "徒步",
+      "山林"
+    ],
+    "status": "curated",
+    "id": "淘金山绿道"
+  },
+  {
+    "name": "茅洲河碧道",
+    "source": "mzohbd",
+    "city": "shenzhen",
+    "district": "光明区",
+    "type": "公园",
+    "address": "光明区茅洲河",
+    "transport": "",
+    "fee": "免费",
+    "description": "茅洲河碧道是位于深圳的公园，主打碧道、生态等活动。场馆免费开放（部分特展可能另行收费），地址位于光明区茅洲河；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "碧道",
+      "生态"
+    ],
+    "status": "curated",
+    "id": "茅洲河碧道"
+  },
+  {
+    "name": "迳口社区综合性文化服务中心",
+    "source": "jkwh",
+    "city": "shenzhen",
+    "district": "光明区",
+    "type": "文化馆",
+    "address": "光明区迳口社区",
+    "transport": "",
+    "fee": "免费",
+    "description": "光明区迳口社区综合性文化服务中心。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "社区文化"
+    ],
+    "status": "curated",
+    "id": "迳口社区综合性文化服务中心"
   },
   {
     "name": "深圳博物馆（古代艺术馆）",
@@ -3660,38 +1224,6 @@ module.exports = [
     "id": "深圳博物馆（历史民俗馆）"
   },
   {
-    "name": "南山博物馆二层三号展厅",
-    "source": "南山博物馆",
-    "city": "shenzhen",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "南山博物馆二层三号展厅是位于深圳的，面向亲子家庭与青少年常态化开展活动。场馆免费开放（部分特展可能另行收费），建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "南山博物馆二层三号展厅"
-  },
-  {
-    "name": "南山博物馆二层二号展厅",
-    "source": "南山博物馆",
-    "city": "shenzhen",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "大唐历史文化主题展览，展现盛唐风貌。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "南山博物馆二层二号展厅"
-  },
-  {
     "name": "光明区马田街道综合性文化服务中心",
     "source": "光明区马田街道综合性文化服务中心",
     "city": "shenzhen",
@@ -3708,22 +1240,6 @@ module.exports = [
     "id": "光明区马田街道综合性文化服务中心"
   },
   {
-    "name": "南山博物馆一层一号专题展厅",
-    "source": "南山博物馆",
-    "city": "shenzhen",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "精选法国国家凯布朗利博物馆馆藏大洋洲艺术珍品171件/套。展期至10月7日，免费免预约。定点讲解：每个开馆日10:50。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "南山博物馆一层一号专题展厅"
-  },
-  {
     "name": "深圳科学技术馆（光明新馆）",
     "source": "深圳科学技术馆官网",
     "city": "shenzhen",
@@ -3738,86 +1254,6 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "深圳科学技术馆（光明新馆）"
-  },
-  {
-    "name": "光明文化艺术中心美术馆",
-    "source": "光明文化艺术中心",
-    "city": "shenzhen",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "荟萃《丁丁历险记》《蓝精灵》等九比利时国宝级漫画IP，十万件珍贵手稿、版画、雕塑。免费开放，适合全年龄段。蓝精灵户外装置同步展出。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "光明文化艺术中心美术馆"
-  },
-  {
-    "name": "宝安区文化馆",
-    "source": "宝安区文化馆",
-    "city": "shenzhen",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "宝安区文化馆暑期公益艺术培训，包含舞蹈、声乐、器乐、书法、美术等课程。免费报名。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "宝安区文化馆"
-  },
-  {
-    "name": "宝安区文化馆新桥街道分馆",
-    "source": "宝安区文化馆新桥街道分馆",
-    "city": "shenzhen",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "展览，新桥街道办事处，在宝安区文化馆新桥街道分馆举办",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "宝安区文化馆新桥街道分馆"
-  },
-  {
-    "name": "宝安区文化馆燕罗街道分馆",
-    "source": "宝安区文化馆燕罗分馆",
-    "city": "shenzhen",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "宝安区文化馆燕罗街道分馆暑期阅读活动，包含绘本故事、手工制作、亲子阅读等。免费参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "宝安区文化馆燕罗街道分馆"
-  },
-  {
-    "name": "大鹏办事处公共事业服务中心",
-    "source": "大鹏办事处公共事业服务中心",
-    "city": "shenzhen",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "培训，大鹏新区文体旅游服务中心、大鹏办事处城市建设发展服务中心旅游文体部，在大鹏办事处公共事业服务中心举办",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "大鹏办事处公共事业服务中心"
   },
   {
     "name": "深圳图书馆 (深圳图书馆中心馆)",
@@ -3852,1044 +1288,148 @@ module.exports = [
     "id": "深圳图书馆 (深圳图书馆北馆)"
   },
   {
-    "name": "深圳音乐厅五楼小剧场",
-    "source": "深圳音乐厅官网",
+    "name": "深圳红木家具博物馆",
+    "source": "szwt_11168520",
     "city": "shenzhen",
-    "district": "",
-    "type": "",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "广州市交响乐团演出，以新世纪音乐风格呈现舒曼尼科夫《天鹅湖》经典曲目。2周岁以上儿童可入场。票价80-280元。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "深圳音乐厅五楼小剧场"
-  },
-  {
-    "name": "宝安区青少年宫（滨海）",
-    "source": "baoan",
-    "city": "shenzhen",
-    "district": "宝安区",
-    "type": "青少年宫",
-    "address": "宝安区新安街道海滨文化公园内",
-    "transport": "",
-    "fee": "免费",
-    "description": "宝安区青少年宫，艺术课堂、法治安全教育展厅、消防灭火VR体验、禁毒科普互动区。",
-    "official_url": "https://www.baoan.gov.cn/",
-    "links": [
-      {
-        "url": "https://www.baoan.gov.cn/",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "艺术课堂",
-      "法治安全教育",
-      "消防VR体验",
-      "禁毒科普"
-    ],
-    "status": "auto",
-    "id": "宝安区青少年宫（滨海）"
-  },
-  {
-    "name": "宝安图书馆西乡街道分馆",
-    "source": "baoan",
-    "city": "shenzhen",
-    "district": "宝安区",
-    "type": "图书馆",
-    "address": "宝安区前进二路197号桃源居对面",
-    "transport": "",
-    "fee": "免费",
-    "description": "西乡街道图书馆分馆，三层空间，少儿阅览区、国学诵读、周末手工公益课，融入非遗文化设计。",
-    "official_url": "https://www.balib.cn/",
-    "links": [
-      {
-        "url": "https://www.balib.cn/",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "少儿阅览",
-      "国学诵读",
-      "周末手工",
-      "非遗文化"
-    ],
-    "status": "auto",
-    "id": "宝安图书馆西乡街道分馆"
-  },
-  {
-    "name": "新安街道分馆",
-    "source": "baoan",
-    "city": "shenzhen",
-    "district": "宝安区",
-    "type": "图书馆",
-    "address": "宝安区新安街道兴东片区",
-    "transport": "",
-    "fee": "免费",
-    "description": "新安街道图书馆分馆，亲子共读专区、少儿绘本借阅，日常小型故事会。",
-    "official_url": "https://www.balib.cn/",
-    "links": [
-      {
-        "url": "https://www.balib.cn/",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "亲子共读",
-      "绘本借阅",
-      "故事会"
-    ],
-    "status": "auto",
-    "id": "新安街道分馆"
-  },
-  {
-    "name": "盘龙城遗址博物院",
-    "source": "武汉本地宝",
-    "city": "wuhan",
-    "district": "黄陂区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "模拟青铜冶炼与铸造过程，了解商代青铜工艺。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "盘龙城遗址博物院"
-  },
-  {
-    "name": "中科院武汉植物园",
-    "source": "武汉本地宝",
-    "city": "wuhan",
-    "district": "武昌区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "夜间走进植物园，观察夜开植物与夜行昆虫。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "中科院武汉植物园"
-  },
-  {
-    "name": "黎黄陂路",
-    "source": "武汉本地宝",
-    "city": "wuhan",
-    "district": "江岸区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "黎黄陂路夜游，街头博物馆与文艺酒吧街。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "黎黄陂路"
-  },
-  {
-    "name": "武汉黄陂区动物园",
-    "source": "武汉本地宝",
-    "city": "wuhan",
-    "district": "黄陂区",
-    "type": "科普活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "武汉黄陂区的沉浸式科普活动探索，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "武汉黄陂区动物园"
-  },
-  {
-    "name": "武汉博物馆",
-    "source": "武汉本地宝",
-    "city": "wuhan",
-    "district": "江汉区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "以江汉揽胜图为线索，解读明清时期武汉三镇繁华景象。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "武汉博物馆"
-  },
-  {
-    "name": "武汉欢乐谷",
-    "source": "武汉本地宝",
-    "city": "wuhan",
-    "district": "武昌区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "亲子过山车与家庭游乐项目，适合全家共享欢乐。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "武汉欢乐谷"
-  },
-  {
-    "name": "湖北省博物馆",
-    "source": "武汉本地宝",
-    "city": "wuhan",
-    "district": "武昌区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "通过模拟探方发掘与文物拼对，让孩子化身考古小达人。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "湖北省博物馆"
-  },
-  {
-    "name": "西安碑林博物馆",
-    "source": "西安本地宝",
-    "city": "xian",
-    "district": "碑林区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "在碑林研学开成石经与颜柳名碑，临摹名作完成研学手册，感受书法艺术。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "西安碑林博物馆"
-  },
-  {
-    "name": "大唐西市博物馆",
-    "source": "西安本地宝",
-    "city": "xian",
-    "district": "莲湖区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "扮演唐代西市商人，使用开元通宝模拟交易丝绸、香料与瓷器，体验古代市井商贸。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "大唐西市博物馆"
-  },
-  {
-    "name": "陕西科技馆",
-    "source": "西安本地宝",
-    "city": "xian",
-    "district": "新城区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "通过天文望远镜观测太阳黑子、月球环形山，聆听夏季星空与银河的科普讲解。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "陕西科技馆"
-  },
-  {
-    "name": "华夏文旅海洋公园",
-    "source": "西安本地宝",
-    "city": "xian",
-    "district": "灞桥区",
-    "type": "展览",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "极地动物展区展出北极熊、海象、北极狼，还原极地冰雪生态环境。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "华夏文旅海洋公园"
-  },
-  {
-    "name": "大唐不夜城",
-    "source": "西安本地宝",
-    "city": "xian",
-    "district": "雁塔区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "学习唐代煎茶法与茶器辨识，碾茶、煮茶、分茶完整体验唐人吃茶的雅趣。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "大唐不夜城"
-  },
-  {
-    "name": "曲江书城",
-    "source": "西安本地宝",
-    "city": "xian",
-    "district": "雁塔区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "读绘本做手工，把绘本里的故事场景用黏土与彩纸立体再现，阅读创作两不误。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "曲江书城"
-  },
-  {
-    "name": "黑河国家森林公园",
-    "source": "西安本地宝",
-    "city": "xian",
-    "district": "周至县",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "黑河峡谷亲子橡皮艇漂流，穿越激流险滩，在青山绿水间清凉一夏。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "黑河国家森林公园"
-  },
-  {
-    "name": "西安城墙",
-    "source": "西安本地宝",
-    "city": "xian",
-    "district": "碑林区",
-    "type": "演出",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "城墙每晚灯光秀点亮南门箭楼与瓮城，结合3D投影讲述千年城墙的历史故事。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "西安城墙"
-  },
-  {
-    "name": "西安高陵区艺术中心",
-    "source": "西安本地宝",
-    "city": "xian",
-    "district": "高陵区",
-    "type": "演出",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "西安高陵区的解读演出周，适合亲子家庭参与。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "西安高陵区艺术中心"
-  },
-  {
-    "name": "玛雅海滩水公园",
-    "source": "西安本地宝",
-    "city": "xian",
-    "district": "长安区",
-    "type": "亲子活动",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "亲子泼水节活动，水枪水球大战欢乐开启，在泼水中传递夏日清凉与祝福。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "玛雅海滩水公园"
-  },
-  {
-    "name": "陕西历史博物馆",
-    "source": "西安本地宝",
-    "city": "xian",
-    "district": "雁塔区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "陕西历史博物馆位于西安小寨东路91号，是中国改革开放后建享有“古都明珠 华夏宝库”美誉的大型现代化国家级博物馆。馆藏逾170万件（组），从史前石器到商周青铜、历代陶俑、唐墓壁画、唐代金银器，系统呈现周、秦、汉、唐的盛世文明。现形成本馆与秦汉馆“一馆两区”格局，是了解中华文明根脉的必访之地（免费不免票，需提前预约）。",
-    "official_url": "https://www.sxhm.com",
-    "links": [
-      {
-        "url": "https://www.sxhm.com",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "古都明珠 华夏宝库",
-      "馆藏170余万件",
-      "何家村窖藏大唐遗宝",
-      "唐墓壁画珍品",
-      "本馆+秦汉馆一馆两区"
-    ],
-    "status": "auto",
-    "id": "陕西历史博物馆"
-  },
-  {
-    "name": "珠海博物馆",
-    "source": "zhmuseum",
-    "city": "zhuhai",
-    "district": "香洲区",
+    "district": "龙华区",
     "type": "博物馆",
-    "address": "香洲区海虹路88号",
-    "transport": "公交4/5/12/14/15/16/204/B2/B3/Z19路海虹总站",
+    "address": "广东省深圳市龙华区裕新路286号",
+    "transport": "M285、M338、M243、M289、312",
     "fee": "免费",
-    "description": "珠海文化地标，馆藏陶瓷器、青铜器、书画等21个门类，设《珠海历史》《传统艺文和民俗文化》《共同的记忆》三大固定展厅。",
-    "official_url": "https://www.zhsm.org.cn",
-    "links": [
-      {
-        "url": "https://www.zhsm.org.cn",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "珠海历史",
-      "民俗文化",
-      "常设展览"
-    ],
-    "status": "auto",
-    "id": "珠海博物馆"
-  },
-  {
-    "name": "珠海市图书馆",
-    "source": "zhlib",
-    "city": "zhuhai",
-    "district": "香洲区",
-    "type": "图书馆",
-    "address": "香洲区梅华街道迎宾北路3061号",
-    "transport": "公交9/55/B10路市工人文化宫站",
-    "fee": "免费",
-    "description": "珠海中心图书馆，周二至周日9:00-21:00开放，逢周一闭馆，提供阅览、借阅、讲座等服务。",
-    "official_url": "https://www.zhlib.gov.cn",
-    "links": [
-      {
-        "url": "https://www.zhlib.gov.cn",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "阅读推广",
-      "讲座展览",
-      "暑期活动"
-    ],
-    "status": "auto",
-    "id": "珠海市图书馆"
-  },
-  {
-    "name": "珠海市文化馆",
-    "source": "zhwhg",
-    "city": "zhuhai",
-    "district": "香洲区",
-    "type": "文化馆",
-    "address": "香洲区兰埔路164号",
-    "transport": "公交1/13/25/60/62/69/991/992/B7/G991路圆明新园站",
-    "fee": "免费",
-    "description": "中国古典式四合院建筑风格，八大公共服务空间免费开放，含多功能厅、展览厅、免费阅读空间。",
-    "official_url": "https://www.zhwhg.com",
-    "links": [
-      {
-        "url": "https://www.zhwhg.com",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "艺术培训",
-      "展览演出",
-      "公益课程"
-    ],
-    "status": "auto",
-    "id": "珠海市文化馆"
-  },
-  {
-    "name": "古元美术馆",
-    "source": "gymuseum",
-    "city": "zhuhai",
-    "district": "香洲区",
-    "type": "美术馆",
-    "address": "香洲区梅华东路388号",
-    "transport": "公交至梅华东路站",
-    "fee": "免费",
-    "description": "坐落于凤凰山南麓，常设版画、油画、雕塑等多元展览，从齐白石真迹到当代艺术作品。",
-    "official_url": "https://www.gymuseum.cn",
-    "links": [
-      {
-        "url": "https://www.gymuseum.cn",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "版画收藏",
-      "当代艺术",
-      "网红楼梯"
-    ],
-    "status": "auto",
-    "id": "古元美术馆"
-  },
-  {
-    "name": "香山文化艺术中心",
-    "source": "xsart",
-    "city": "zhuhai",
-    "district": "香洲区",
-    "type": "文化中心",
-    "address": "香洲区建民路868号",
-    "transport": "公交46/B10/B9/Z16路香山文化艺术中心站",
-    "fee": "免费",
-    "description": "综合性文化场馆，09:00-21:00开放，含展览、演出、培训等功能。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "艺术展览",
-      "演出活动",
-      "文化培训"
-    ],
-    "status": "auto",
-    "id": "香山文化艺术中心"
-  },
-  {
-    "name": "珠海规划展览馆",
-    "source": "zhplan",
-    "city": "zhuhai",
-    "district": "香洲区",
-    "type": "展览馆",
-    "address": "香洲区海虹路88号",
-    "transport": "公交至海虹总站",
-    "fee": "免费",
-    "description": "与珠海博物馆相连，展示珠海城市规划建设成就和发展历程。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "城市规划",
-      "建设成就",
-      "互动展示"
-    ],
-    "status": "auto",
-    "id": "珠海规划展览馆"
-  },
-  {
-    "name": "国家方志馆粤港澳大湾区分馆",
-    "source": "fzg",
-    "city": "zhuhai",
-    "district": "香洲区",
-    "type": "方志馆",
-    "address": "香洲区",
-    "transport": "公交至附近站点",
-    "fee": "免费",
-    "description": "华南地区首家国家方志馆分馆，珠海首家国字号文化场馆，2万平方米建筑面积，馆藏图书超5.3万册。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "大湾区记忆",
-      "地方志",
-      "国字号场馆"
-    ],
-    "status": "auto",
-    "id": "国家方志馆粤港澳大湾区分馆"
-  },
-  {
-    "name": "圆明新园",
-    "source": "ymxy",
-    "city": "zhuhai",
-    "district": "香洲区",
-    "type": "主题公园",
-    "address": "香洲区兰埔路",
-    "transport": "公交1/13/25/60/62/69路圆明新园站",
-    "fee": "免费",
-    "description": "以北京圆明园为原型的大型主题公园，免费开放，含皇家建筑、江南园林等景观。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "皇家建筑",
-      "江南园林",
-      "免费开放"
-    ],
-    "status": "auto",
-    "id": "圆明新园"
-  },
-  {
-    "name": "梅溪牌坊",
-    "source": "mxpf",
-    "city": "zhuhai",
-    "district": "香洲区",
-    "type": "文物保护单位",
-    "address": "香洲区前山镇梅溪村",
-    "transport": "公交至梅溪牌坊站",
-    "fee": "收费",
-    "description": "光绪帝赐建的首任驻外大使陈芳故居，珠海重要历史人文景观。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "历史人文",
-      "陈芳故居",
-      "牌坊建筑"
-    ],
-    "status": "auto",
-    "id": "梅溪牌坊"
-  },
-  {
-    "name": "珠海国际会展中心",
-    "source": "zhcec",
-    "city": "zhuhai",
-    "district": "香洲区",
-    "type": "会展中心",
-    "address": "香洲区湾仔南湾南路",
-    "transport": "公交至会展中心站",
-    "fee": "视展览而定",
-    "description": "珠海大型国际会展中心，承办各类展览、会议、活动。",
-    "official_url": "https://www.zicec.com",
-    "links": [
-      {
-        "url": "https://www.zicec.com",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "国际展览",
-      "会议承办",
-      "大型活动"
-    ],
-    "status": "auto",
-    "id": "珠海国际会展中心"
-  },
-  {
-    "name": "珠海海滨公园",
-    "source": "hbgy",
-    "city": "zhuhai",
-    "district": "香洲区",
-    "type": "公园",
-    "address": "香洲区海滨南路",
-    "transport": "公交至海滨公园站",
-    "fee": "免费",
-    "description": "情侣路沿线标志性公园，海景优美，适合休闲散步。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "海景",
-      "休闲散步",
-      "亲子游玩"
-    ],
-    "status": "auto",
-    "id": "珠海海滨公园"
-  },
-  {
-    "name": "金湾区图书馆",
-    "source": "jwlib",
-    "city": "zhuhai",
-    "district": "金湾区",
-    "type": "图书馆",
-    "address": "金湾区三灶镇西城社区金河东路530号",
-    "transport": "公交540/541/801/Z102/Z126/Z127路金湾市民中心南站",
-    "fee": "免费",
-    "description": "珠海最大公共图书馆，超100万册藏书，含少儿阅览区、自习室等。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "百万藏书",
-      "少儿阅览",
-      "自习空间"
-    ],
-    "status": "auto",
-    "id": "金湾区图书馆"
-  },
-  {
-    "name": "金湾区文化馆",
-    "source": "jwwhg",
-    "city": "zhuhai",
-    "district": "金湾区",
-    "type": "文化馆",
-    "address": "金湾区三灶镇",
-    "transport": "公交K9/Z102/Z103路金岛路东站",
-    "fee": "免费",
-    "description": "展示三灶鹤舞、竹草编织、狮舞民歌等12个非遗项目，9:00-21:00开放。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "非遗展示",
-      "青少儿艺术",
-      "公益培训"
-    ],
-    "status": "auto",
-    "id": "金湾区文化馆"
-  },
-  {
-    "name": "金湾区博物馆",
-    "source": "jwmuseum",
-    "city": "zhuhai",
-    "district": "金湾区",
-    "type": "博物馆",
-    "address": "金湾区三灶镇鱼月村",
-    "transport": "公交201/504/801/803/K9路月堂站或唐人街站",
-    "fee": "免费",
-    "description": "展陈面积2060㎡，常设林伟民主题陈列展、金湾文物展，周二至周日9:00-17:30开放。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "林伟民陈列",
-      "金湾文物",
-      "工人运动史"
-    ],
-    "status": "auto",
-    "id": "金湾区博物馆"
-  },
-  {
-    "name": "汤臣倍健透明工厂",
-    "source": "tcbj",
-    "city": "zhuhai",
-    "district": "金湾区",
-    "type": "工业旅游",
-    "address": "金湾区三灶镇星汉路19号",
-    "transport": "公交Z106路汤臣倍健站",
-    "fee": "部分免费",
-    "description": "生产车间参观免费，营养探索馆互动体验收费，工作日9:00-17:00，周末9:00-17:30。",
-    "official_url": "https://www.by-health.com",
-    "links": [
-      {
-        "url": "https://www.by-health.com",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "工业旅游",
-      "营养科普",
-      "互动体验"
-    ],
-    "status": "auto",
-    "id": "汤臣倍健透明工厂"
-  },
-  {
-    "name": "珠海海泉湾度假区",
-    "source": "hqw",
-    "city": "zhuhai",
-    "district": "金湾区",
-    "type": "度假区",
-    "address": "金湾区平沙镇海泉湾路",
-    "transport": "公交至海泉湾站",
-    "fee": "收费",
-    "description": "海洋温泉主题度假区，含温泉、酒店、主题乐园等。",
-    "official_url": "https://www.hotspringbay.com",
-    "links": [
-      {
-        "url": "https://www.hotspringbay.com",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "海洋温泉",
-      "主题乐园",
-      "度假休闲"
-    ],
-    "status": "auto",
-    "id": "珠海海泉湾度假区"
-  },
-  {
-    "name": "斗门区图书馆",
-    "source": "dmlib",
-    "city": "zhuhai",
-    "district": "斗门区",
-    "type": "图书馆",
-    "address": "斗门区江湾中路2号",
-    "transport": "公交303/306/405/502/503/504/510/601/B37/K5/T12/Z278路尖峰站",
-    "fee": "免费",
-    "description": "斗门区公共图书馆，周二至周五9:00-21:00，周六至周日9:00-18:00。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "图书借阅",
-      "阅读推广",
-      "暑期活动"
-    ],
-    "status": "auto",
-    "id": "斗门区图书馆"
-  },
-  {
-    "name": "斗门区博物馆",
-    "source": "dmmuseum",
-    "city": "zhuhai",
-    "district": "斗门区",
-    "type": "博物馆",
-    "address": "斗门区井岸镇",
-    "transport": "公交至斗门区博物馆站",
-    "fee": "免费",
-    "description": "展示斗门历史文化和民俗风情，含斗门旧事、民俗文化等展览。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "斗门历史",
-      "民俗文化",
-      "常设展览"
-    ],
-    "status": "auto",
-    "id": "斗门区博物馆"
-  },
-  {
-    "name": "斗门旧街",
-    "source": "dmjj",
-    "city": "zhuhai",
-    "district": "斗门区",
-    "type": "历史文化街区",
-    "address": "斗门区斗门镇",
-    "transport": "公交至斗门旧街站",
-    "fee": "免费",
-    "description": "珠海保存最完整的骑楼街之一，中西合璧建筑风格，充满历史韵味。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "骑楼建筑",
-      "历史文化",
-      "特色美食"
-    ],
-    "status": "auto",
-    "id": "斗门旧街"
-  },
-  {
-    "name": "金台寺",
-    "source": "jts",
-    "city": "zhuhai",
-    "district": "斗门区",
-    "type": "寺庙",
-    "address": "斗门区乾务镇黄杨山",
-    "transport": "公交至金台寺站",
-    "fee": "免费",
-    "description": "黄杨山风景区著名寺庙，环境清幽，香火旺盛。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "佛教文化",
-      "黄杨山景",
-      "祈福圣地"
-    ],
-    "status": "auto",
-    "id": "金台寺"
-  },
-  {
-    "name": "御温泉",
-    "source": "ywq",
-    "city": "zhuhai",
-    "district": "斗门区",
-    "type": "温泉度假",
-    "address": "斗门区斗门镇",
-    "transport": "公交至御温泉站",
-    "fee": "收费",
-    "description": "日式温泉度假村，含多种温泉池、日式住宿、美食等。",
-    "official_url": "https://www.yuwengquan.com",
-    "links": [
-      {
-        "url": "https://www.yuwengquan.com",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "日式温泉",
-      "度假休闲",
-      "特色美食"
-    ],
-    "status": "auto",
-    "id": "御温泉"
-  },
-  {
-    "name": "横琴文化艺术中心",
-    "source": "hqwhys",
-    "city": "zhuhai",
-    "district": "横琴新区",
-    "type": "文化中心",
-    "address": "横琴新区琴朗路与琴政路交叉口东南角",
-    "transport": "公交Z50/Z56路横琴文化艺术中心站",
-    "fee": "免费",
-    "description": "横琴新区综合性文化场馆，周二至周日10:00-18:00开放，周一闭馆。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "艺术展览",
-      "文化培训",
-      "演出活动"
-    ],
-    "status": "auto",
-    "id": "横琴文化艺术中心"
-  },
-  {
-    "name": "珠海长隆海洋王国",
-    "source": "zhlh",
-    "city": "zhuhai",
-    "district": "横琴新区",
-    "type": "主题乐园",
-    "address": "香洲区横琴镇环岛路长隆大道1号",
-    "transport": "公交至长隆站",
-    "fee": "收费",
-    "description": "世界级海洋主题乐园，八大主题园区，含海洋动物、游乐设备、大型演艺，10:00-20:00。",
-    "official_url": "https://www.chimelong.com",
-    "links": [
-      {
-        "url": "https://www.chimelong.com",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "海洋动物",
-      "大型演艺",
-      "烟花秀"
-    ],
-    "status": "auto",
-    "id": "珠海长隆海洋王国"
-  },
-  {
-    "name": "珠海长隆飞船乐园",
-    "source": "zhfclc",
-    "city": "zhuhai",
-    "district": "横琴新区",
-    "type": "主题乐园",
-    "address": "香洲区环岛东路与长隆大道交叉口西南1500米",
-    "transport": "公交至长隆飞船乐园站",
-    "fee": "收费",
-    "description": "15大主题区域，含宇宙世界、峡谷星球、星际站台、珊瑚秘境等，10:00-18:00。",
-    "official_url": "https://www.chimelong.com",
-    "links": [
-      {
-        "url": "https://www.chimelong.com",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "宇宙主题",
-      "互动体验",
-      "亲子乐园"
-    ],
-    "status": "auto",
-    "id": "珠海长隆飞船乐园"
-  },
-  {
-    "name": "珠海长隆横琴剧院",
-    "source": "zhhqtj",
-    "city": "zhuhai",
-    "district": "横琴新区",
-    "type": "剧院",
-    "address": "香洲区环岛路富祥海湾长隆度假区内",
-    "transport": "公交至长隆站",
-    "fee": "收费",
-    "description": "国际顶尖团队打造的大马戏节目《长隆秀》，常规开演时间17:00。",
-    "official_url": "https://www.chimelong.com",
-    "links": [
-      {
-        "url": "https://www.chimelong.com",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "国际马戏",
-      "长隆秀",
-      "演艺盛宴"
-    ],
-    "status": "auto",
-    "id": "珠海长隆横琴剧院"
-  },
-  {
-    "name": "星乐度露营小镇",
-    "source": "xld",
-    "city": "zhuhai",
-    "district": "横琴新区",
-    "type": "露营度假",
-    "address": "横琴新区环岛北路",
-    "transport": "公交至星乐度站",
-    "fee": "收费",
-    "description": "户外露营主题度假小镇，含房车、木屋、星空露营等住宿体验。",
-    "official_url": "https://www.starryland.cn",
-    "links": [
-      {
-        "url": "https://www.starryland.cn",
-        "label": "官方网站"
-      }
-    ],
-    "highlights": [
-      "户外露营",
-      "房车体验",
-      "亲子活动"
-    ],
-    "status": "auto",
-    "id": "星乐度露营小镇"
-  },
-  {
-    "name": "横琴金融岛",
-    "source": "hqjrd",
-    "city": "zhuhai",
-    "district": "横琴新区",
-    "type": "商务区",
-    "address": "横琴新区金融岛",
-    "transport": "公交至金融岛站",
-    "fee": "免费",
-    "description": "横琴新区金融商务核心区，现代建筑景观，海景优美。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "金融商务",
-      "现代建筑",
-      "海景风光"
-    ],
-    "status": "auto",
-    "id": "横琴金融岛"
-  },
-  {
-    "name": "深圳南山文体中心剧院聚橙剧院",
-    "source": "szwt_11129404",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "演出场馆",
-    "address": "深圳市南山区南山大道2106-3号",
-    "transport": "地铁桃园站；地铁：1号线桃园站B出口。公交：经过南山文体中心的线路有79路，122路，337路，高峰专线63路等。",
-    "fee": "免费",
-    "description": "南山文体中心聚橙剧院占地面积3.96万平方米，按照甲级标准设计建设，由大小两个剧院组成，能满足舞蹈、歌剧、话剧、交响音乐会、演唱会、戏曲及综艺汇演等演出要求。聚橙剧院以“艺术殿堂，高雅文化”为经营理念，承办古典音乐、流行音乐、舞台剧、音乐剧、童剧等各类文化演出，以顶尖的舞台配备、优秀的演出剧目、高质的服务体验，向全深圳市民及企业开放。",
+    "description": "2016年1月29日，中国非遗书画院深圳创作基地落户深圳观澜深圳红木家具博物馆， 戴家林任中国非遗书画院副院长 、深圳创作基地理事长。 深圳红木家具博物馆项目是由国家审批，被广东省政府以及深圳市政府定位为深圳设计之都、文化之都的新亮点、新优势以及新名片，将来也是集深圳人设计、创意、人文修养、传承优秀中国传统文化、国技研习的红木基地。该项目由香港祥利集团投资兴建，总面积2万多平方米，分两期完工。 博物馆位于红木产业基地-观澜(观澜街道高尔夫大道裕新路红木家具一条街)。深圳红木家具博物馆，于2014年5月8日正式开馆 。不仅是举行全国性的官方高峰文化论坛及相关展览展示会，红木行业相关研讨会、文化讲座、以及收藏拍卖等活动，还承担着培养青年消费者对红木家具爱好，推广中国传统家具精髓文化的重要责任，在这里将全面挖掘红木家具的内涵，把中国传统家具文化推向世界。",
     "official_url": "",
     "links": [
       {
-        "url": "https://www.sz.gov.cn/szzt2010/szwtt/wtcg/whcg/content/post_11129404.html",
+        "url": "https://www.sz.gov.cn/szzt2010/szwtt/wtcg/whcg/content/post_11168520.html",
         "label": "深圳政府在线·场馆详情"
       }
     ],
     "highlights": [
-      "戏剧院",
-      "南山区"
+      "博物馆",
+      "龙华区"
     ],
     "status": "auto",
-    "id": "深圳南山文体中心剧院聚橙剧院"
+    "id": "深圳红木家具博物馆"
   },
   {
-    "name": "深圳市福田区图书馆",
-    "source": "szwt_11111303",
+    "name": "深圳市艺之卉百年时尚博物馆",
+    "source": "szwt_11166908",
     "city": "shenzhen",
-    "district": "福田区",
-    "type": "图书馆",
-    "address": "深圳市福田区景田路70号图书馆大厦",
-    "transport": "地铁景田站；公交站：妇儿大厦、景龙小学、景新花园○1○2、商报社",
+    "district": "龙华区",
+    "type": "博物馆",
+    "address": "广东省深圳市龙华区大浪服装基地艺之卉创意产业园",
+    "transport": "M540、324路、M301、M551",
     "fee": "免费",
-    "description": "福田区图书馆建于1999年7月，原馆址位于福田区委大院内，2008年4月迁入位于莲花山公园西侧的图书馆大厦，8月8日正式对外开放。馆舍建筑面积10260平方米，馆藏图书40余万册、声像资料7万余件、报刊/报纸杂志2000余种，馆内设有图书阅览区、报刊阅览区、地方文献区、少儿阅览区、少儿英语主题区、数字化阅读空间、视障阅览区、绘本工厂、创意生活空间、一间书房及学术报告厅等多个服务窗口，拥有阅览座位1200余个，日均可接待读者3000-4000人次。",
+    "description": "艺之卉百年时尚博物馆，是以展示中国近百年服饰文化和人们生活方式演变为主题内容的大型时尚博物馆。",
     "official_url": "",
     "links": [
       {
-        "url": "https://www.sz.gov.cn/szzt2010/szwtt/wtcg/whcg/content/post_11111303.html",
+        "url": "https://www.sz.gov.cn/szzt2010/szwtt/wtcg/whcg/content/post_11166908.html",
+        "label": "深圳政府在线·场馆详情"
+      }
+    ],
+    "highlights": [
+      "博物馆",
+      "龙华区"
+    ],
+    "status": "auto",
+    "id": "深圳市艺之卉百年时尚博物馆"
+  },
+  {
+    "name": "中国文化名人大营救纪念馆",
+    "source": "szwt_11166901",
+    "city": "shenzhen",
+    "district": "龙华区",
+    "type": "博物馆",
+    "address": "广东省深圳市龙华区民治办事处白龙路与民塘路交汇处（白石龙村口）",
+    "transport": "M424、M225",
+    "fee": "免费",
+    "description": "中国文化名人大营救纪念馆是位于深圳的博物馆，主打博物馆、龙华区等活动。场馆免费开放（部分特展可能另行收费），地址位于广东省深圳市龙华区民治办事处白龙路与民塘路交汇处（白石龙村口）；交通：M424、M225。建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [
+      {
+        "url": "https://www.sz.gov.cn/szzt2010/szwtt/wtcg/whcg/content/post_11166901.html",
+        "label": "深圳政府在线·场馆详情"
+      }
+    ],
+    "highlights": [
+      "博物馆",
+      "龙华区"
+    ],
+    "status": "auto",
+    "id": "中国文化名人大营救纪念馆"
+  },
+  {
+    "name": "龙华图书馆",
+    "source": "szwt_11145352",
+    "city": "shenzhen",
+    "district": "龙华区",
+    "type": "图书馆",
+    "address": "广东省深圳市龙华区福城街道观澜大道137号",
+    "transport": "地铁茜坑站；茜坑地铁站、龙光玖誉府公交首末站",
+    "fee": "免费",
+    "description": "龙华图书馆是国家一级图书馆，馆舍面积10000平方米，共9层楼，现有馆藏文献44.38万余册/件（其中纸质文献32.53万册/件、电子文献10万册/件、视听资料1.85万件），阅览座席1000个。馆内设有24小时自助图书馆、绘本阅览区、儿童阅览区、少年阅览区、文学阅览区、社科阅览区、自科阅览区、数字互动体验区、展厅等，为读者提供文献借阅、报刊阅览、电子阅览、信息检索、捐赠换书、阅读推广活动等服务。",
+    "official_url": "",
+    "links": [
+      {
+        "url": "https://www.sz.gov.cn/szzt2010/szwtt/wtcg/whcg/content/post_11145352.html",
         "label": "深圳政府在线·场馆详情"
       }
     ],
     "highlights": [
       "图书馆",
-      "福田区"
+      "龙华区"
     ],
     "status": "auto",
-    "id": "深圳市福田区图书馆"
+    "id": "龙华图书馆"
+  },
+  {
+    "name": "惜物博物馆",
+    "source": "szwt_11128585",
+    "city": "shenzhen",
+    "district": "光明区",
+    "type": "博物馆",
+    "address": "光明区光明街道光侨大道3125号电建洺悦鹏著花园5栋2单元文化活动室",
+    "transport": "地铁虹桥公园站、碧眼站；乘公交B939路、m368路、m411路、m525路至碧眼村口站下。",
+    "fee": "免费",
+    "description": "惜物博物馆成立于2020年，是集收藏、保护、研究、展示、教育于一体的综合性博物馆。馆址位于光明区光明街道光侨大道3125号电建洺悦鹏著花园5栋2单元文化活动室，面积1070平方米，现有藏品500余件（套），多为上世纪中国民间生活与生产实用器具，涵盖生活起居、农耕生产、手工技艺、商贾贸易、人生礼俗等领域，弥足珍贵。",
+    "official_url": "",
+    "links": [
+      {
+        "url": "https://www.sz.gov.cn/szzt2010/szwtt/wtcg/whcg/content/post_11128585.html",
+        "label": "深圳政府在线·场馆详情"
+      }
+    ],
+    "highlights": [
+      "博物馆",
+      "光明区"
+    ],
+    "status": "auto",
+    "id": "惜物博物馆"
+  },
+  {
+    "name": "深圳市坪山区东江纵队纪念馆",
+    "source": "szwt_11114635",
+    "city": "shenzhen",
+    "district": "坪山区",
+    "type": "博物馆",
+    "address": "广东省深圳市坪山区东纵路230-1号",
+    "transport": "地铁东江纵队纪念馆站；1、地铁：16号线至“东江纵队纪念馆”站后步行一分钟；2、公交：818、939、964、B762、M195、M279、M357、M479、M546、M564、M575、M576至“三洋湖”站后步行一分钟。",
+    "fee": "免费",
+    "description": "东江纵队纪念馆由深圳市东江纵队老战士联谊会及社会各界捐资建设，于2000年12月2日建成开馆，占地约5000平方米，展厅建筑面积1500平方米。东江纵队纪念馆由史迹展厅、前进报社旧址及曾生故居等组成，现馆藏东纵史料1000余件，是集中展示东江纵队发展史和辉煌业绩的博物馆。目前，东江纵队纪念馆是中国华侨国际文化交流基地、广东省爱国主义教育基地、广东省国防教育基地、首批广东省红色革命遗址重点建设示范点、深圳市中共党史教育基地、深圳市廉政教育基地、深圳市退役军人思想政治教育实践基地。开馆至今累计接待观展人数近百万人，在爱国主义、党史、廉政教育和社会主义核心价值观培育及红色旅游等方面发挥着重要作用。 东江纵队纪念馆史迹展共分为“抗日救亡，武装准备”“组队抗敌，突围东移”“返回敌后，恢复发展”“挺进港九，营救精英”“艰苦奋战，扭转局面”“东纵成立，杀敌立功”“北进东进，全面发展”等13个部分。恢复开放的东江纵队纪念馆结合丰富的史实资料和珍贵的文物展品，以多媒体互动等形式复原了三个历史场景，带给观者身临其境的观感。在讲解中还增设了东纵歌曲点唱屏、秘密营救文化名人幻影成像等互动展项。",
+    "official_url": "",
+    "links": [
+      {
+        "url": "https://www.sz.gov.cn/szzt2010/szwtt/wtcg/whcg/content/post_11114635.html",
+        "label": "深圳政府在线·场馆详情"
+      }
+    ],
+    "highlights": [
+      "博物馆",
+      "坪山区"
+    ],
+    "status": "auto",
+    "id": "深圳市坪山区东江纵队纪念馆"
   },
   {
     "name": "大沙河公园体育中心",
@@ -4916,191 +1456,52 @@ module.exports = [
     "id": "大沙河公园体育中心"
   },
   {
-    "name": "广州艺术博物院（广州美术馆）新馆",
-    "source": "gu_gov_9375725",
-    "city": "guangzhou",
-    "district": "",
-    "type": "博物馆",
+    "name": "杭州淳安县海洋馆",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "淳安县",
+    "type": "影视放映",
     "address": "",
     "transport": "",
-    "fee": "",
-    "description": "广州艺术博物院（广州美术馆）新馆是位于广州的博物馆，主打博物馆等活动。建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [
-      {
-        "url": "https://www.gz.gov.cn/zlgz/gzly/wzgz/wbcg/content/post_9375725.html",
-        "label": "广州市政府·场馆详情"
-      }
-    ],
-    "highlights": [
-      "博物馆"
-    ],
-    "status": "auto",
-    "id": "广州艺术博物院（广州美术馆）新馆"
-  },
-  {
-    "name": "颐和园博物馆",
-    "source": "beijing_gov_wwj_11077337",
-    "city": "beijing",
-    "district": "海淀区",
-    "type": "博物馆",
-    "address": "北京市海淀区新建宫门路19号",
-    "transport": "",
-    "fee": "",
-    "description": "颐和园博物馆是位于北京的博物馆，面向亲子家庭与青少年常态化开展活动。地址位于北京市海淀区新建宫门路19号；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [
-      {
-        "url": "https://wwj.beijing.gov.cn/bjww/362771/362772/11077337/index.html",
-        "label": "北京政府·场馆详情"
-      }
-    ],
-    "highlights": [],
-    "status": "auto",
-    "id": "颐和园博物馆"
-  },
-  {
-    "name": "景泰蓝艺术博物馆",
-    "source": "beijing_gov_wwj_743627828",
-    "city": "beijing",
-    "district": "东城区",
-    "type": "博物馆",
-    "address": "北京市东城区永外安乐林路10号",
-    "transport": "",
-    "fee": "",
-    "description": "景泰蓝艺术博物馆是位于北京的博物馆，面向亲子家庭与青少年常态化开展活动。地址位于北京市东城区永外安乐林路10号；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [
-      {
-        "url": "https://wwj.beijing.gov.cn/bjww/362771/362772/743627828/index.html",
-        "label": "北京政府·场馆详情"
-      }
-    ],
-    "highlights": [],
-    "status": "auto",
-    "id": "景泰蓝艺术博物馆"
-  },
-  {
-    "name": "圆明园展览馆",
-    "source": "beijing_gov_wwj_545922",
-    "city": "beijing",
-    "district": "海淀区",
-    "type": "博物馆",
-    "address": "北京市海淀区清华西路28号长春园西洋楼遗址区内",
-    "transport": "",
-    "fee": "",
-    "description": "圆明园展览馆位于圆明园遗址公园内，由西洋楼展览馆和三园交界展览馆组成。通过介绍圆明园从兴建、鼎盛到被毁直至解放后的复兴的全过程，展示了圆明园兴盛时期的造园艺术、建筑特色和文化收藏。通过圆明园兴盛时期的繁荣景象与圆明园被毁后的颓败景象的强烈对比，激发游客的爱国主义热情。",
-    "official_url": "",
-    "links": [
-      {
-        "url": "https://wwj.beijing.gov.cn/bjww/362771/362772/545922/index.html",
-        "label": "北京政府·场馆详情"
-      }
-    ],
-    "highlights": [],
-    "status": "auto",
-    "id": "圆明园展览馆"
-  },
-  {
-    "name": "中华世纪坛艺术馆",
-    "source": "beijing_gov_wwj_546018",
-    "city": "beijing",
-    "district": "海淀区",
-    "type": "博物馆",
-    "address": "北京市海淀区复兴路甲9号中华世纪坛",
-    "transport": "",
-    "fee": "",
-    "description": "中华世纪坛是中国人民迎接新千年、新世纪的标志性建筑。由世界艺术馆、数字艺术馆和当代艺术馆三部分组成，展览展示面积约2万平方米。中华世纪坛世界艺术馆以中华世纪坛为址，是中国第一家以世界艺术为收藏、展示、研究对象的公益性国家文化事业机构。以传播世界文明、促进文化交流、普及艺术教育、服务大众需求为宗旨，以各国博物馆、艺术馆、学校等文化教育机构为合作伙伴，致力于建设一个各种文明的交流平台和世界艺术的展示窗口。数字艺术馆是利用数字技术手段对艺术品的相关资料信息进行全方位采集、存储，并通过虚拟博物馆、网络传播、现场播放、信息查询等多种方式为民众提供服务。中华世纪坛当代艺术馆是一个以现当代文化艺术为主要内容的公益性非营利机构，它致力于现当代美术、表演艺术、艺术电影以及各类活动的展演和推介，是一个国际化的文化交流平台。中华世纪坛当代艺术馆拥有现代化的多功能剧场、展厅和配套服务空间。",
-    "official_url": "",
-    "links": [
-      {
-        "url": "https://wwj.beijing.gov.cn/bjww/362771/362772/546018/index.html",
-        "label": "北京政府·场馆详情"
-      }
-    ],
-    "highlights": [],
-    "status": "auto",
-    "id": "中华世纪坛艺术馆"
-  },
-  {
-    "name": "东湖街道",
-    "source": "beijing_gov_whlyj_street_49",
-    "city": "beijing",
-    "district": "",
-    "type": "文化中心",
-    "address": "朝阳区东湖街道利泽西园一区107楼",
-    "transport": "",
-    "fee": "",
-    "description": "东湖街道是位于北京的文化中心，面向亲子家庭与青少年常态化开展活动。地址位于朝阳区东湖街道利泽西园一区107楼；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "fee": "免费",
+    "description": "杭州淳安县的青少年影视放映讲座，适合亲子家庭参与。",
     "official_url": "",
     "links": [],
     "highlights": [],
     "status": "auto",
-    "id": "东湖街道"
+    "id": "杭州淳安县海洋馆"
   },
   {
-    "name": "重庆中国三峡博物馆(重庆博物馆)",
-    "source": "chongqing_gov_bowuguan_1",
-    "city": "chongqing",
-    "district": "渝中区",
-    "type": "博物馆",
-    "address": "渝中区人民路236号",
+    "name": "杭州临安区青少年宫",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "临安区",
+    "type": "科普活动",
+    "address": "",
     "transport": "",
     "fee": "免费",
-    "description": "重庆中国三峡博物馆(重庆博物馆)是位于重庆的博物馆，面向亲子家庭与青少年常态化开展活动。场馆免费开放（部分特展可能另行收费），地址位于渝中区人民路236号；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "description": "杭州临安区的周末科普活动活动，适合亲子家庭参与。",
     "official_url": "",
     "links": [],
     "highlights": [],
     "status": "auto",
-    "id": "重庆中国三峡博物馆(重庆博物馆)"
+    "id": "杭州临安区青少年宫"
   },
   {
-    "name": "大足石刻博物馆",
-    "source": "chongqing_gov_bowuguan_4",
-    "city": "chongqing",
-    "district": "大足区",
-    "type": "博物馆",
-    "address": "大足区宝顶镇香山街2号",
+    "name": "杭州桐庐县公园",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "桐庐县",
+    "type": "演出",
+    "address": "",
     "transport": "",
     "fee": "免费",
-    "description": "大足石刻博物馆是位于重庆的博物馆，面向亲子家庭与青少年常态化开展活动。场馆免费开放（部分特展可能另行收费），地址位于大足区宝顶镇香山街2号；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "description": "杭州桐庐县的探秘演出月，适合亲子家庭参与。",
     "official_url": "",
     "links": [],
     "highlights": [],
     "status": "auto",
-    "id": "大足石刻博物馆"
-  },
-  {
-    "name": "重庆大韩民国临时政府旧址陈列馆",
-    "source": "chongqing_gov_bowuguan_6",
-    "city": "chongqing",
-    "district": "渝中区",
-    "type": "博物馆",
-    "address": "渝中区莲花池38号",
-    "transport": "",
-    "fee": "免费",
-    "description": "重庆大韩民国临时政府旧址陈列馆是位于重庆的博物馆，面向亲子家庭与青少年常态化开展活动。场馆免费开放（部分特展可能另行收费），地址位于渝中区莲花池38号；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "重庆大韩民国临时政府旧址陈列馆"
-  },
-  {
-    "name": "重庆巴渝民俗博物馆",
-    "source": "chongqing_gov_bowuguan_80",
-    "city": "chongqing",
-    "district": "两江新区",
-    "type": "博物馆",
-    "address": "两江新区双龙大道97号",
-    "transport": "",
-    "fee": "免费",
-    "description": "重庆巴渝民俗博物馆是位于重庆的博物馆，面向亲子家庭与青少年常态化开展活动。场馆免费开放（部分特展可能另行收费），地址位于两江新区双龙大道97号；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "重庆巴渝民俗博物馆"
+    "id": "杭州桐庐县公园"
   },
   {
     "name": "区文化馆",
@@ -5153,302 +1554,292 @@ module.exports = [
     "id": "区图书馆"
   },
   {
-    "name": "城墙博物馆",
-    "source": "nanjing_gov_cqbwg",
+    "name": "成都金牛区青少年宫",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "金牛区",
+    "type": "影视放映",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "成都金牛区的探秘影视放映月，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "成都金牛区青少年宫"
+  },
+  {
+    "name": "四川博物院",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "武侯区",
+    "type": "研学",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "巴蜀青铜文化探秘，了解古蜀文明与青铜礼器。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "四川博物院"
+  },
+  {
+    "name": "人民公园",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "青羊区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "荷塘摄影日，夏日荷花盛开，亲子摄影打卡。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "人民公园"
+  },
+  {
+    "name": "重庆中国三峡博物馆",
+    "source": "重庆本地宝",
+    "city": "chongqing",
+    "district": "渝中区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "通过手工制作与互动游戏，让亲子家庭了解三峡地区传统民俗与节庆文化。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "重庆中国三峡博物馆"
+  },
+  {
+    "name": "重庆武隆区植物园",
+    "source": "重庆本地宝",
+    "city": "chongqing",
+    "district": "武隆区",
+    "type": "科普活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "重庆武隆区的家庭科普活动研学营，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "重庆武隆区植物园"
+  },
+  {
+    "name": "重庆北碚区动物园",
+    "source": "重庆本地宝",
+    "city": "chongqing",
+    "district": "北碚区",
+    "type": "科普活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "重庆北碚区的沉浸式科普活动探索，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "重庆北碚区动物园"
+  },
+  {
+    "name": "重庆巴南区科技馆",
+    "source": "重庆本地宝",
+    "city": "chongqing",
+    "district": "巴南区",
+    "type": "科普活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "重庆巴南区的趣味科普活动展览，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "重庆巴南区科技馆"
+  },
+  {
+    "name": "南山",
+    "source": "重庆本地宝",
+    "city": "chongqing",
+    "district": "南岸区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "在南山露天火锅店边吃火锅边赏夜景，麻辣鲜香配山城灯火，巴适得很。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "南山"
+  },
+  {
+    "name": "桂园",
+    "source": "重庆本地宝",
+    "city": "chongqing",
+    "district": "渝中区",
+    "type": "研学",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "走进桂园旧址，了解重庆谈判历史背景与双十协定签署过程。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "桂园"
+  },
+  {
+    "name": "重庆中国三峡博物馆(重庆博物馆)",
+    "source": "chongqing_gov_bowuguan_1",
+    "city": "chongqing",
+    "district": "渝中区",
+    "type": "博物馆",
+    "address": "渝中区人民路236号",
+    "transport": "",
+    "fee": "免费",
+    "description": "重庆中国三峡博物馆(重庆博物馆)是位于重庆的博物馆，面向亲子家庭与青少年常态化开展活动。场馆免费开放（部分特展可能另行收费），地址位于渝中区人民路236号；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "重庆中国三峡博物馆(重庆博物馆)"
+  },
+  {
+    "name": "南京高淳区青少年宫",
+    "source": "南京本地宝",
     "city": "nanjing",
-    "district": "",
-    "type": "博物馆",
-    "address": "南京市秦淮区新民坊路边营1号",
-    "transport": "地铁：地铁1号线至三山街站，4号口出，步行约1.4km即可到达；公交：公交202路、16路、2路、302路、38路、701路、703路、706路等至中华门城堡站，步行约300米即可到达。",
+    "district": "高淳区",
+    "type": "影视放映",
+    "address": "",
+    "transport": "",
     "fee": "免费",
-    "description": "南京城墙博物馆位于中华门瓮城东侧，秦淮区新民坊路边营1号，是中国规模最大的城墙专题博物馆，馆内有各类精品文物2000多件（套），从设计思想、筑城技术、遗产传承等方面，展现南京城墙的历史文化及遗产价值。目前，南京城墙博物馆已被国家文物局列为国家一级博物馆。",
+    "description": "南京高淳区的探秘影视放映月，适合亲子家庭参与。",
     "official_url": "",
-    "links": [
-      {
-        "url": "https://wlj.nanjing.gov.cn/whcg/bwg/cqbwg/201807/t20180731_1078639.html",
-        "label": "南京政府·场馆详情"
-      }
-    ],
+    "links": [],
     "highlights": [],
     "status": "auto",
-    "id": "城墙博物馆"
+    "id": "南京高淳区青少年宫"
   },
   {
-    "name": "上海中国航海博物馆",
-    "source": "shanghai_gov_museum_5",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "博物馆",
-    "address": "申港大道197号",
+    "name": "南京溧水区美术馆",
+    "source": "南京本地宝",
+    "city": "nanjing",
+    "district": "溧水区",
+    "type": "影视放映",
+    "address": "",
     "transport": "",
-    "fee": "",
-    "description": "上海中国航海博物馆是位于上海的博物馆，面向亲子家庭与青少年常态化开展活动。地址位于申港大道197号；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "fee": "免费",
+    "description": "南京溧水区的漫游影视放映季，适合亲子家庭参与。",
     "official_url": "",
-    "links": [
-      {
-        "url": "https://whlyj.sh.gov.cn/bwg/20260106/265b828de4394054bdc2e61e1599ed4c.html",
-        "label": "上海政府·场馆目录"
-      }
-    ],
+    "links": [],
     "highlights": [],
     "status": "auto",
-    "id": "上海中国航海博物馆"
+    "id": "南京溧水区美术馆"
   },
   {
-    "name": "上海天文馆（上海科技馆分馆）",
-    "source": "shanghai_gov_museum_21",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "博物馆",
-    "address": "临港大道380号",
+    "name": "南京浦口区动物园",
+    "source": "南京本地宝",
+    "city": "nanjing",
+    "district": "浦口区",
+    "type": "体育赛事",
+    "address": "",
     "transport": "",
-    "fee": "",
-    "description": "上海天文馆（上海科技馆分馆）是位于上海的博物馆，面向亲子家庭与青少年常态化开展活动。地址位于临港大道380号；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "fee": "免费",
+    "description": "南京浦口区的精彩体育赛事节，适合亲子家庭参与。",
     "official_url": "",
-    "links": [
-      {
-        "url": "https://whlyj.sh.gov.cn/bwg/20260106/265b828de4394054bdc2e61e1599ed4c.html",
-        "label": "上海政府·场馆目录"
-      }
-    ],
+    "links": [],
     "highlights": [],
     "status": "auto",
-    "id": "上海天文馆（上海科技馆分馆）"
+    "id": "南京浦口区动物园"
   },
   {
-    "name": "上海自然博物馆（上海科技馆分馆）",
-    "source": "shanghai_gov_museum_52",
-    "city": "shanghai",
-    "district": "静安区",
-    "type": "博物馆",
-    "address": "北京西路510号",
-    "transport": "",
-    "fee": "",
-    "description": "上海自然博物馆（上海科技馆分馆）是位于上海的博物馆，面向亲子家庭与青少年常态化开展活动。地址位于北京西路510号；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [
-      {
-        "url": "https://whlyj.sh.gov.cn/bwg/20260106/265b828de4394054bdc2e61e1599ed4c.html",
-        "label": "上海政府·场馆目录"
-      }
-    ],
-    "highlights": [],
-    "status": "auto",
-    "id": "上海自然博物馆（上海科技馆分馆）"
-  },
-  {
-    "name": "上海世界技能博物馆",
-    "source": "shanghai_gov_museum_118",
-    "city": "shanghai",
-    "district": "杨浦区",
-    "type": "博物馆",
-    "address": "杨树浦路1578号",
-    "transport": "",
-    "fee": "",
-    "description": "上海世界技能博物馆是位于上海的博物馆，面向亲子家庭与青少年常态化开展活动。地址位于杨树浦路1578号；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [
-      {
-        "url": "https://whlyj.sh.gov.cn/bwg/20260106/265b828de4394054bdc2e61e1599ed4c.html",
-        "label": "上海政府·场馆目录"
-      }
-    ],
-    "highlights": [],
-    "status": "auto",
-    "id": "上海世界技能博物馆"
-  },
-  {
-    "name": "上海少年儿童图书馆（长风馆）",
-    "source": "shanghai_gov_library_3",
-    "city": "shanghai",
-    "district": "上海市",
-    "type": "图书馆",
-    "address": "普陀区光复西路2500号",
-    "transport": "",
-    "fee": "",
-    "description": "上海少年儿童图书馆（长风馆）是位于上海的图书馆，面向亲子家庭与青少年常态化开展活动。地址位于普陀区光复西路2500号；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [
-      {
-        "url": "https://whlyj.sh.gov.cn/tsg/20251009/d365d0082cc94164b15fa9202675b785.html",
-        "label": "上海政府·场馆目录"
-      }
-    ],
-    "highlights": [],
-    "status": "auto",
-    "id": "上海少年儿童图书馆（长风馆）"
-  },
-  {
-    "name": "上海少年儿童图书馆（南西馆）",
-    "source": "shanghai_gov_library_4",
-    "city": "shanghai",
-    "district": "上海市",
-    "type": "图书馆",
-    "address": "静安区南京西路962号",
-    "transport": "",
-    "fee": "",
-    "description": "上海少年儿童图书馆（南西馆）是位于上海的图书馆，面向亲子家庭与青少年常态化开展活动。地址位于静安区南京西路962号；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [
-      {
-        "url": "https://whlyj.sh.gov.cn/tsg/20251009/d365d0082cc94164b15fa9202675b785.html",
-        "label": "上海政府·场馆目录"
-      }
-    ],
-    "highlights": [],
-    "status": "auto",
-    "id": "上海少年儿童图书馆（南西馆）"
-  },
-  {
-    "name": "徐汇区图书馆（徐家汇书院）",
-    "source": "shanghai_gov_library_94",
-    "city": "shanghai",
-    "district": "徐汇区",
-    "type": "图书馆",
-    "address": "漕溪北路158号",
-    "transport": "",
-    "fee": "",
-    "description": "徐汇区图书馆（徐家汇书院）是位于上海的图书馆，面向亲子家庭与青少年常态化开展活动。地址位于漕溪北路158号；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [
-      {
-        "url": "https://whlyj.sh.gov.cn/tsg/20251009/d365d0082cc94164b15fa9202675b785.html",
-        "label": "上海政府·场馆目录"
-      }
-    ],
-    "highlights": [],
-    "status": "auto",
-    "id": "徐汇区图书馆（徐家汇书院）"
-  },
-  {
-    "name": "上海民生现代美术馆",
-    "source": "shanghai_gov_art_22",
-    "city": "shanghai",
-    "district": "黄浦区",
-    "type": "美术馆",
-    "address": "黄浦区威海路48号5-6F",
-    "transport": "",
-    "fee": "收费",
-    "description": "上海民生现代美术馆是位于上海的美术馆，面向亲子家庭与青少年常态化开展活动。门票收费，地址位于黄浦区威海路48号5-6F；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [
-      {
-        "url": "https://whlyj.sh.gov.cn/msg/20250928/db0cbc0a1edf478f99c4900522a56e3b.html",
-        "label": "上海政府·场馆目录"
-      }
-    ],
-    "highlights": [],
-    "status": "auto",
-    "id": "上海民生现代美术馆"
-  },
-  {
-    "name": "上海马戏城有限公司",
-    "source": "shanghai_gov_theatre_39",
-    "city": "shanghai",
-    "district": "静安",
-    "type": "演出场馆",
-    "address": "共和新路2266号",
-    "transport": "",
-    "fee": "",
-    "description": "上海马戏城有限公司是位于上海的演出场馆，面向亲子家庭与青少年常态化开展活动。地址位于共和新路2266号；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [
-      {
-        "url": "https://whlyj.sh.gov.cn/jyjc/20250924/65721fbdbbf0423fa4fdec4a7c86e1c6.html",
-        "label": "上海政府·场馆目录"
-      }
-    ],
-    "highlights": [],
-    "status": "auto",
-    "id": "上海马戏城有限公司"
-  },
-  {
-    "name": "上海野生动物园发展有限公司",
-    "source": "shanghai_gov_theatre_112",
-    "city": "shanghai",
-    "district": "浦东",
-    "type": "演出场馆",
-    "address": "宣桥镇南六公路178号",
-    "transport": "",
-    "fee": "",
-    "description": "上海野生动物园发展有限公司是位于上海的演出场馆，面向亲子家庭与青少年常态化开展活动。地址位于宣桥镇南六公路178号；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [
-      {
-        "url": "https://whlyj.sh.gov.cn/jyjc/20250924/65721fbdbbf0423fa4fdec4a7c86e1c6.html",
-        "label": "上海政府·场馆目录"
-      }
-    ],
-    "highlights": [],
-    "status": "auto",
-    "id": "上海野生动物园发展有限公司"
-  },
-  {
-    "name": "武汉博物馆（武汉市文物交流中心）",
-    "source": "wuhan_gov_1437246",
+    "name": "黎黄陂路",
+    "source": "武汉本地宝",
     "city": "wuhan",
-    "district": "江汉区",
-    "type": "博物馆",
-    "address": "湖北省武汉市江汉区青年路373号",
+    "district": "江岸区",
+    "type": "亲子活动",
+    "address": "",
     "transport": "",
     "fee": "免费",
-    "description": "2001年10月，在武汉市江汉区后襄河畔，一座集东方文化的典雅和现代化功能于一体的历史文化综合类博物馆——武汉博物馆正式对外开放。总建筑面积24093.25平方米，陈列面积6000平方米，库房面积2000平方米。2005年获评国家4A级旅游景区，2008年成为首批国家一级博物馆。2009年经武汉市人民政府批准，武汉市博物馆与武汉市文物商店合并，更名为“武汉博物馆（武汉市文物交流中心）”，实行“两块牌子、一套班子”的管理模式。2017年10月开启二期工程建设，2018年9月下旬",
-    "official_url": "http://www.whmuseum.com.cn",
-    "links": [
-      {
-        "url": "http://wlj.wuhan.gov.cn/zfxxgk/fdzdgknr/jgjj/zsdw/202008/t20200827_1437246.shtml",
-        "label": "武汉政府·场馆详情"
-      },
-      {
-        "url": "http://www.whmuseum.com.cn",
-        "label": "官方网站"
-      }
-    ],
+    "description": "黎黄陂路夜游，街头博物馆与文艺酒吧街。",
+    "official_url": "",
+    "links": [],
     "highlights": [],
     "status": "auto",
-    "id": "武汉博物馆（武汉市文物交流中心）"
+    "id": "黎黄陂路"
   },
   {
-    "name": "西安大唐西市博物馆",
-    "source": "xian_gov_62d8ba0ef8fd1c4c210ae016",
-    "city": "xian",
-    "district": "莲湖区",
-    "type": "博物馆",
-    "address": "陕西省西安市莲湖区劳动南路118号",
+    "name": "武汉黄陂区动物园",
+    "source": "武汉本地宝",
+    "city": "wuhan",
+    "district": "黄陂区",
+    "type": "科普活动",
+    "address": "",
     "transport": "",
     "fee": "免费",
-    "description": "西安大唐西市博物馆是位于西安的博物馆，面向亲子家庭与青少年常态化开展活动。场馆免费开放（部分特展可能另行收费），地址位于陕西省西安市莲湖区劳动南路118号；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "description": "武汉黄陂区的沉浸式科普活动探索，适合亲子家庭参与。",
     "official_url": "",
-    "links": [
-      {
-        "url": "https://www.xa.gov.cn/gk/wtly/ssml/62d8ba0ef8fd1c4c210ae016.html",
-        "label": "西安政府·场馆详情"
-      }
-    ],
+    "links": [],
     "highlights": [],
     "status": "auto",
-    "id": "西安大唐西市博物馆"
+    "id": "武汉黄陂区动物园"
   },
   {
-    "name": "西安市城市影像博物馆",
-    "source": "xian_gov_62d8ba0ef8fd1c4c210ae016",
+    "name": "华夏文旅海洋公园",
+    "source": "西安本地宝",
     "city": "xian",
-    "district": "雁塔区",
-    "type": "博物馆",
-    "address": "西安市科技路西安大都荟",
+    "district": "灞桥区",
+    "type": "展览",
+    "address": "",
     "transport": "",
     "fee": "免费",
-    "description": "西安市城市影像博物馆是位于西安的博物馆，面向亲子家庭与青少年常态化开展活动。场馆免费开放（部分特展可能另行收费），地址位于西安市科技路西安大都荟；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "description": "极地动物展区展出北极熊、海象、北极狼，还原极地冰雪生态环境。",
     "official_url": "",
-    "links": [
-      {
-        "url": "https://www.xa.gov.cn/gk/wtly/ssml/62d8ba0ef8fd1c4c210ae016.html",
-        "label": "西安政府·场馆详情"
-      }
-    ],
+    "links": [],
     "highlights": [],
     "status": "auto",
-    "id": "西安市城市影像博物馆"
+    "id": "华夏文旅海洋公园"
+  },
+  {
+    "name": "西安城墙",
+    "source": "西安本地宝",
+    "city": "xian",
+    "district": "碑林区",
+    "type": "演出",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "城墙每晚灯光秀点亮南门箭楼与瓮城，结合3D投影讲述千年城墙的历史故事。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "西安城墙"
+  },
+  {
+    "name": "西安高陵区艺术中心",
+    "source": "西安本地宝",
+    "city": "xian",
+    "district": "高陵区",
+    "type": "演出",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "西安高陵区的解读演出周，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "西安高陵区艺术中心"
   },
   {
     "name": "区博物馆",
@@ -5472,2100 +1863,217 @@ module.exports = [
     "id": "区博物馆"
   },
   {
-    "name": "西安碑林",
-    "source": "xian_gov_5fbb551ff8fd1c59664b3711",
-    "city": "xian",
-    "district": "",
-    "type": "文化中心",
-    "address": "",
-    "transport": "",
-    "fee": "",
-    "description": "西安碑林是位于西安的文化中心，面向亲子家庭与青少年常态化开展活动。建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [
-      {
-        "url": "https://www.xa.gov.cn/gk/wtly/ssml/5fbb551ff8fd1c59664b3711.html",
-        "label": "西安政府·场馆详情"
-      }
-    ],
-    "highlights": [],
-    "status": "auto",
-    "id": "西安碑林"
-  },
-  {
-    "name": "珠海市古元美术馆",
-    "source": "zhuhai_gov_msg_guyuan",
+    "name": "珠海博物馆",
+    "source": "zhmuseum",
     "city": "zhuhai",
     "district": "香洲区",
-    "type": "美术馆",
-    "address": "香洲区梅华东路388号",
-    "transport": "",
+    "type": "博物馆",
+    "address": "香洲区海虹路88号",
+    "transport": "公交4/5/12/14/15/16/204/B2/B3/Z19路海虹总站",
     "fee": "免费",
-    "description": "以中国杰出的人民美术家、美术教育家古元先生名字命名的珠海市第一座市立公益美术馆，主要履行典藏、研究、展览、教育、服务、交流等功能。",
-    "official_url": "",
+    "description": "珠海文化地标，馆藏陶瓷器、青铜器、书画等21个门类，设《珠海历史》《传统艺文和民俗文化》《共同的记忆》三大固定展厅。",
+    "official_url": "https://www.zhsm.org.cn",
     "links": [
       {
-        "url": "https://wgltj.zhuhai.gov.cn/ggfw/cx/msg/content/post_3900642.html",
-        "label": "珠海政府·场馆详情"
+        "url": "https://www.zhsm.org.cn",
+        "label": "官方网站"
       }
     ],
-    "highlights": [],
+    "highlights": [
+      "珠海历史",
+      "民俗文化",
+      "常设展览"
+    ],
     "status": "auto",
-    "id": "珠海市古元美术馆"
+    "id": "珠海博物馆"
   },
   {
-    "name": "深圳市当代艺术与城市规划馆",
-    "source": "szmocap",
-    "city": "shenzhen",
-    "district": "福田区",
-    "type": "美术馆",
-    "address": "福田区福中路184号",
-    "transport": "地铁3/4号线少年宫站",
+    "name": "珠海规划展览馆",
+    "source": "zhplan",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "type": "展览馆",
+    "address": "香洲区海虹路88号",
+    "transport": "公交至海虹总站",
     "fee": "免费",
-    "description": "集当代艺术展览与城市规划展示于一体的综合性场馆。",
+    "description": "与珠海博物馆相连，展示珠海城市规划建设成就和发展历程。",
     "official_url": "",
     "links": [],
     "highlights": [
-      "当代艺术",
-      "城市规划"
+      "城市规划",
+      "建设成就",
+      "互动展示"
     ],
-    "status": "curated",
-    "id": "深圳市当代艺术与城市规划馆"
+    "status": "auto",
+    "id": "珠海规划展览馆"
   },
   {
-    "name": "深圳市体育中心",
-    "source": "szsports",
-    "city": "shenzhen",
-    "district": "福田区",
-    "type": "体育中心",
-    "address": "福田区笋岗西路",
-    "transport": "地铁7号线黄木岗站",
-    "fee": "收费",
-    "description": "深圳市级体育中心，含体育馆、游泳馆等设施。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "体育赛事",
-      "运动健身"
-    ],
-    "status": "curated",
-    "id": "深圳市体育中心"
-  },
-  {
-    "name": "深圳市文化馆",
-    "source": "szmassart",
-    "city": "shenzhen",
-    "district": "福田区",
-    "type": "文化馆",
-    "address": "福田区燕南路",
-    "transport": "地铁2号线燕南站",
+    "name": "国家方志馆粤港澳大湾区分馆",
+    "source": "fzg",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "type": "方志馆",
+    "address": "香洲区",
+    "transport": "公交至附近站点",
     "fee": "免费",
-    "description": "深圳市级文化馆，举办各类公益文化活动。",
+    "description": "华南地区首家国家方志馆分馆，珠海首家国字号文化场馆，2万平方米建筑面积，馆藏图书超5.3万册。",
     "official_url": "",
     "links": [],
     "highlights": [
-      "公益文化",
-      "艺术培训"
+      "大湾区记忆",
+      "地方志",
+      "国字号场馆"
     ],
-    "status": "curated",
-    "id": "深圳市文化馆"
+    "status": "auto",
+    "id": "国家方志馆粤港澳大湾区分馆"
   },
   {
-    "name": "深圳自然博物馆",
-    "source": "sznm",
-    "city": "shenzhen",
-    "district": "坪山区",
-    "type": "博物馆",
-    "address": "坪山区石井街道",
-    "transport": "地铁16号线",
-    "fee": "免费",
-    "description": "深圳新建自然博物馆，展示自然历史、生态环境等内容。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "自然科学",
-      "生态环境"
-    ],
-    "status": "curated",
-    "id": "深圳自然博物馆"
-  },
-  {
-    "name": "南山区青少年活动中心",
-    "source": "nsqsng",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "青少年宫",
-    "address": "南山区",
-    "transport": "",
-    "fee": "免费",
-    "description": "南山区青少年校外活动场所，开展各类兴趣培训。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "青少年培训",
-      "兴趣课程"
-    ],
-    "status": "curated",
-    "id": "南山区青少年活动中心"
-  },
-  {
-    "name": "南山安全教育体验馆",
-    "source": "nsaqjy",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "科普馆",
-    "address": "南山区",
-    "transport": "",
-    "fee": "免费需预约",
-    "description": "安全主题沉浸式体验展，含消防、交通、自然灾害等互动体验区。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "安全教育",
-      "互动体验"
-    ],
-    "status": "curated",
-    "id": "南山安全教育体验馆"
-  },
-  {
-    "name": "蛇口海洋科普馆",
-    "source": "skhykpg",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "科普馆",
-    "address": "南山区蛇口",
-    "transport": "地铁2号线蛇口港站",
-    "fee": "免费",
-    "description": "蛇口海洋科普馆，展示海洋生物标本、珊瑚等。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "海洋生物",
-      "标本展览"
-    ],
-    "status": "curated",
-    "id": "蛇口海洋科普馆"
-  },
-  {
-    "name": "深爱人才馆",
-    "source": "sarc",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "博物馆",
-    "address": "南山区",
-    "transport": "",
-    "fee": "免费",
-    "description": "展示深圳人才政策和科技创新成果。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "人才政策",
-      "科技创新"
-    ],
-    "status": "curated",
-    "id": "深爱人才馆"
-  },
-  {
-    "name": "南头古城博物馆群",
-    "source": "ntgc",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "博物馆",
-    "address": "南山区南山大道3109号",
-    "transport": "地铁12号线南头古城站",
-    "fee": "免费",
-    "description": "南头古城内多个主题博物馆群，展示深圳1700年城市历史。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "古城历史",
-      "考古发现"
-    ],
-    "status": "curated",
-    "id": "南头古城博物馆群"
-  },
-  {
-    "name": "招商局历史博物馆",
-    "source": "zsjbwg",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "博物馆",
-    "address": "南山区蛇口",
-    "transport": "地铁2号线蛇口港站",
-    "fee": "免费",
-    "description": "展示招商局150年发展历程和中国近代航运史。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "招商局历史",
-      "航运史"
-    ],
-    "status": "curated",
-    "id": "招商局历史博物馆"
-  },
-  {
-    "name": "南山书房",
-    "source": "nssxf",
-    "city": "shenzhen",
-    "district": "南山区",
+    "name": "金湾区图书馆",
+    "source": "jwlib",
+    "city": "zhuhai",
+    "district": "金湾区",
     "type": "图书馆",
-    "address": "南山区",
-    "transport": "",
+    "address": "金湾区三灶镇西城社区金河东路530号",
+    "transport": "公交540/541/801/Z102/Z126/Z127路金湾市民中心南站",
     "fee": "免费",
-    "description": "南山区社区阅读空间，提供自助阅览服务。",
+    "description": "珠海最大公共图书馆，超100万册藏书，含少儿阅览区、自习室等。",
     "official_url": "",
     "links": [],
     "highlights": [
-      "社区阅读",
-      "自助阅览"
+      "百万藏书",
+      "少儿阅览",
+      "自习空间"
     ],
-    "status": "curated",
-    "id": "南山书房"
+    "status": "auto",
+    "id": "金湾区图书馆"
   },
   {
-    "name": "华侨城湿地",
-    "source": "oct_wetland",
-    "city": "shenzhen",
-    "district": "南山区",
-    "type": "公园",
-    "address": "南山区白石路",
-    "transport": "地铁1号线侨城东站",
-    "fee": "免费需预约",
-    "description": "华侨城湿地公园，开展自然教育、观鸟等亲子活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "湿地生态",
-      "观鸟",
-      "自然教育"
-    ],
-    "status": "curated",
-    "id": "华侨城湿地"
-  },
-  {
-    "name": "欢乐港湾",
-    "source": "hlgw",
-    "city": "shenzhen",
-    "district": "宝安区",
-    "type": "文化中心",
-    "address": "宝安区海天路",
-    "transport": "地铁5号线临海站",
-    "fee": "免费",
-    "description": "宝安滨海文化公园，含摩天轮、商业综合体等。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "滨海休闲",
-      "摩天轮"
-    ],
-    "status": "curated",
-    "id": "欢乐港湾"
-  },
-  {
-    "name": "福田区文化馆",
-    "source": "ftwhg",
-    "city": "shenzhen",
-    "district": "福田区",
-    "type": "文化馆",
-    "address": "福田区",
-    "transport": "",
-    "fee": "免费",
-    "description": "福田区文化馆，举办公益文化培训、演出等活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "公益培训",
-      "群众文化"
-    ],
-    "status": "curated",
-    "id": "福田区文化馆"
-  },
-  {
-    "name": "福田美术馆",
-    "source": "ftart",
-    "city": "shenzhen",
-    "district": "福田区",
-    "type": "美术馆",
-    "address": "福田区",
-    "transport": "",
-    "fee": "免费",
-    "description": "福田区美术馆，展示当代艺术和本土艺术家作品。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "当代艺术",
-      "本土艺术"
-    ],
-    "status": "curated",
-    "id": "福田美术馆"
-  },
-  {
-    "name": "深圳古生物博物馆",
-    "source": "lh_paleo",
-    "city": "shenzhen",
-    "district": "罗湖区",
+    "name": "金湾区博物馆",
+    "source": "jwmuseum",
+    "city": "zhuhai",
+    "district": "金湾区",
     "type": "博物馆",
-    "address": "罗湖区仙湖植物园内",
-    "transport": "地铁2号线仙湖路站",
+    "address": "金湾区三灶镇鱼月村",
+    "transport": "公交201/504/801/803/K9路月堂站或唐人街站",
     "fee": "免费",
-    "description": "展示恐龙化石、三叶虫等古生物标本，介绍地球生命演化历程。",
+    "description": "展陈面积2060㎡，常设林伟民主题陈列展、金湾文物展，周二至周日9:00-17:30开放。",
     "official_url": "",
     "links": [],
     "highlights": [
-      "古生物化石",
-      "恐龙",
-      "生命演化"
+      "林伟民陈列",
+      "金湾文物",
+      "工人运动史"
     ],
-    "status": "curated",
-    "id": "深圳古生物博物馆"
+    "status": "auto",
+    "id": "金湾区博物馆"
   },
   {
-    "name": "罗湖区文化馆",
-    "source": "lhwhg2",
-    "city": "shenzhen",
-    "district": "罗湖区",
-    "type": "文化馆",
-    "address": "罗湖区",
-    "transport": "",
-    "fee": "免费",
-    "description": "罗湖区文化馆，举办公益文化培训、演出等活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "公益培训",
-      "群众文化"
-    ],
-    "status": "curated",
-    "id": "罗湖区文化馆"
-  },
-  {
-    "name": "深圳戏院",
-    "source": "lhtheatre",
-    "city": "shenzhen",
-    "district": "罗湖区",
-    "type": "演出场馆",
-    "address": "罗湖区新园路1号",
-    "transport": "地铁1/3号线老街站F出口",
-    "fee": "需购票",
-    "description": "深圳老牌演出场馆，定期举办京剧、儿童剧等演出。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "京剧",
-      "儿童剧",
-      "少儿演出季"
-    ],
-    "status": "curated",
-    "id": "深圳戏院"
-  },
-  {
-    "name": "深圳大剧院",
-    "source": "szdjy",
-    "city": "shenzhen",
-    "district": "罗湖区",
-    "type": "演出场馆",
-    "address": "罗湖区深南东路5018号",
-    "transport": "地铁1/2号线大剧院站",
-    "fee": "需购票",
-    "description": "深圳大剧院，举办音乐会、歌剧、芭蕾等高端演出。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "交响乐",
-      "歌剧",
-      "芭蕾"
-    ],
-    "status": "curated",
-    "id": "深圳大剧院"
-  },
-  {
-    "name": "宝安区博物馆",
-    "source": "bamuseum",
-    "city": "shenzhen",
-    "district": "宝安区",
+    "name": "斗门区博物馆",
+    "source": "dmmuseum",
+    "city": "zhuhai",
+    "district": "斗门区",
     "type": "博物馆",
-    "address": "宝安区",
-    "transport": "",
+    "address": "斗门区井岸镇",
+    "transport": "公交至斗门区博物馆站",
     "fee": "免费",
-    "description": "宝安区博物馆，展示宝安历史文化。",
+    "description": "展示斗门历史文化和民俗风情，含斗门旧事、民俗文化等展览。",
     "official_url": "",
     "links": [],
     "highlights": [
-      "宝安历史",
-      "地方文化"
+      "斗门历史",
+      "民俗文化",
+      "常设展览"
     ],
-    "status": "curated",
-    "id": "宝安区博物馆"
+    "status": "auto",
+    "id": "斗门区博物馆"
   },
   {
-    "name": "宝安1990文化馆",
-    "source": "baoan_1990",
-    "city": "shenzhen",
-    "district": "宝安区",
-    "type": "文化馆",
-    "address": "宝安区",
-    "transport": "",
+    "name": "中国国家博物馆",
+    "source": "chnmuseum",
+    "city": "beijing",
+    "district": "东城区",
+    "type": "博物馆",
+    "address": "东城区东长安街16号",
+    "transport": "地铁1号线天安门东站",
     "fee": "免费",
-    "description": "宝安1990文化馆，含文化馆、博物馆、美术馆。",
+    "description": "中国国家博物馆（简称国博）是代表国家收藏、研究、展示、阐释中华优秀传统文化、革命文化和社会主义先进文化代表性物证的最高历史文化艺术殿堂，位于北京天安门广场东侧。建筑面积近20万平方米，藏品涵盖古代中国、复兴之路等常设陈列，以及青铜器、陶瓷、书画、玉器、钱币、服饰等专题展览，是亲子了解中华文明与历史的重要窗口。",
+    "official_url": "https://www.chnmuseum.cn",
+    "links": [
+      {
+        "url": "https://www.chnmuseum.cn",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "国家最高历史文化艺术殿堂",
+      "古代中国基本陈列",
+      "复兴之路",
+      "青铜器书画陶瓷珍宝",
+      "天安门广场东侧"
+    ],
+    "status": "curated",
+    "id": "中国国家博物馆"
+  },
+  {
+    "name": "故宫博物院",
+    "source": "gugong",
+    "city": "beijing",
+    "district": "东城区",
+    "type": "博物馆",
+    "address": "东城区景山前街4号",
+    "transport": "地铁1号线天安门东站",
+    "fee": "收费",
+    "description": "故宫博物院是位于北京的博物馆，主打明清宫廷、古代文物等活动。门票收费，地址位于东城区景山前街4号；交通：地铁1号线天安门东站。建议出行前通过官方渠道确认开放时间与预约要求。",
     "official_url": "",
     "links": [],
     "highlights": [
-      "公益培训",
-      "展览"
+      "明清宫廷",
+      "古代文物"
     ],
     "status": "curated",
-    "id": "宝安1990文化馆"
+    "id": "故宫博物院"
   },
   {
-    "name": "宝安科技馆",
-    "source": "baoan_kjg",
-    "city": "shenzhen",
-    "district": "宝安区",
+    "name": "中国科学技术馆",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "朝阳区",
     "type": "科技馆",
-    "address": "宝安区",
-    "transport": "",
-    "fee": "免费",
-    "description": "宝安科技馆是位于深圳的科技馆，主打科学实验、互动体验等活动。场馆免费开放（部分特展可能另行收费），地址位于宝安区；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "科学实验",
-      "互动体验"
-    ],
-    "status": "curated",
-    "id": "宝安科技馆"
-  },
-  {
-    "name": "广州少年儿童图书馆",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "图书馆",
-    "address": "越秀区中山四路42号",
-    "transport": "地铁1号线农讲所站",
-    "fee": "免费",
-    "description": "专为少年儿童服务的公共图书馆，有丰富的儿童读物，定期举办绘本故事会、阅读推广等活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "儿童阅读",
-      "绘本故事",
-      "阅读推广"
-    ],
-    "status": "auto",
-    "id": "广州少年儿童图书馆"
-  },
-  {
-    "name": "广州市儿童公园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "白云区",
-    "type": "公园",
-    "address": "白云区齐心路61号",
-    "transport": "地铁2号线白云公园站",
-    "fee": "免费",
-    "description": "专为儿童设计的主题公园，有海盗船、旋转木马、淘气堡等设施，还有科普区和儿童剧场。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "儿童游乐",
-      "海盗船",
-      "科普区",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州市儿童公园"
-  },
-  {
-    "name": "正佳极地海洋世界",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "天河区",
-    "type": "科普馆",
-    "address": "天河区天河路228号正佳广场",
-    "transport": "地铁3号线体育西路站",
+    "address": "朝阳区北辰东路5号",
+    "transport": "地铁8号线奥林匹克公园站",
     "fee": "收费",
-    "description": "室内海洋馆，拥有白鲸、企鹅表演以及海底隧道观赏区，适合全年龄段家庭游玩。",
+    "description": "中国唯一的国家级综合性科技馆，设有儿童科学乐园、华夏之光、探索与发现等五大主题展厅，以及球幕、巨幕等特效影院。",
     "official_url": "",
     "links": [],
     "highlights": [
-      "白鲸",
-      "企鹅",
-      "海底隧道",
-      "表演"
+      "儿童科学乐园",
+      "球幕影院",
+      "互动体验",
+      "科普教育"
     ],
     "status": "auto",
-    "id": "正佳极地海洋世界"
+    "id": "中国科学技术馆"
   },
   {
-    "name": "正佳雨林生态植物园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "天河区",
-    "type": "公园",
-    "address": "天河区天河路228号正佳广场7层",
-    "transport": "地铁3号线体育西路站",
-    "fee": "收费",
-    "description": "模拟热带雨林生态环境，种植大量热带植物，还有鹦鹉、蜥蜴、水豚等小动物，可体验丛林天空步道。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "热带雨林",
-      "小动物",
-      "天空步道",
-      "生态"
-    ],
-    "status": "auto",
-    "id": "正佳雨林生态植物园"
-  },
-  {
-    "name": "正佳自然科学博物馆",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "天河区",
+    "name": "国家自然博物馆",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "东城区",
     "type": "博物馆",
-    "address": "天河区天河路228号正佳广场6楼",
-    "transport": "地铁3号线体育西路站",
-    "fee": "收费",
-    "description": "馆内有8个展区，大量化石、标本、模型及多媒体展示，恐龙化石展示区深受孩子们喜爱。",
+    "address": "东城区天桥南大街126号",
+    "transport": "地铁8号线天桥站",
+    "fee": "免费",
+    "description": "国内自然类博物馆的天花板，拥有37.2万件珍稀标本，恐龙化石是招牌，还有古生物、动物、植物、人类进化等展陈。",
     "official_url": "",
     "links": [],
     "highlights": [
       "恐龙化石",
-      "标本",
-      "多媒体",
-      "自然科学"
+      "古生物",
+      "动物标本",
+      "自然教育"
     ],
     "status": "auto",
-    "id": "正佳自然科学博物馆"
-  },
-  {
-    "name": "广州融创文旅城",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "花都区",
-    "type": "公园",
-    "address": "花都区凤凰北路78号",
-    "transport": "地铁9号线花城路站",
-    "fee": "收费",
-    "description": "集乐园、雪世界、水世界、体育世界于一体，冰雪乐园让孩子在广州也能体验滑雪的乐趣。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "雪世界",
-      "水世界",
-      "滑雪",
-      "亲子"
-    ],
-    "status": "auto",
-    "id": "广州融创文旅城"
-  },
-  {
-    "name": "永庆坊",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "荔湾区",
-    "type": "文化中心",
-    "address": "荔湾区恩宁路99号",
-    "transport": "地铁1号线黄沙站",
-    "fee": "免费",
-    "description": "老广州的文化名片，可参观粤剧艺术博物馆，欣赏传统建筑，体验手工制作，感受老广州风情。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "粤剧艺术",
-      "传统建筑",
-      "手工体验",
-      "广府文化"
-    ],
-    "status": "auto",
-    "id": "永庆坊"
-  },
-  {
-    "name": "陈家祠",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "荔湾区",
-    "type": "博物馆",
-    "address": "荔湾区中山七路恩龙里34号",
-    "transport": "地铁1号线陈家祠站",
-    "fee": "收费",
-    "description": "岭南建筑艺术的瑰宝，精美的木雕、石雕、砖雕让人叹为观止，可参加亲子导览活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "岭南建筑",
-      "木雕石雕",
-      "砖雕",
-      "传统文化"
-    ],
-    "status": "auto",
-    "id": "陈家祠"
-  },
-  {
-    "name": "岭南印象园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "番禺区",
-    "type": "公园",
-    "address": "番禺区大学城外环西路",
-    "transport": "地铁4号线大学城南站",
-    "fee": "收费",
-    "description": "体验岭南传统文化的绝佳场所，有广彩、广绣、醒狮等传统手工艺展示和体验活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "岭南文化",
-      "广彩广绣",
-      "醒狮",
-      "手工艺"
-    ],
-    "status": "auto",
-    "id": "岭南印象园"
-  },
-  {
-    "name": "海珠国家湿地公园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "海珠区",
-    "type": "公园",
-    "address": "海珠区新滘中路",
-    "transport": "地铁3号线大塘站",
-    "fee": "收费",
-    "description": "可以进行观鸟活动和参加自然教育课程，春天时还会举办花展，适合亲近自然。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "观鸟",
-      "自然教育",
-      "花展",
-      "湿地"
-    ],
-    "status": "auto",
-    "id": "海珠国家湿地公园"
-  },
-  {
-    "name": "华南植物园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "天河区",
-    "type": "公园",
-    "address": "天河区兴科路723号",
-    "transport": "地铁6号线植物园站",
-    "fee": "收费",
-    "description": "让孩子认识各种奇花异草的绝佳场所，温室群景区、龙洞琪林都是拍照打卡点，还能参加植物科普活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "温室群",
-      "植物科普",
-      "奇花异草",
-      "拍照"
-    ],
-    "status": "auto",
-    "id": "华南植物园"
-  },
-  {
-    "name": "白云山",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "白云区",
-    "type": "公园",
-    "address": "白云区广园中路801号",
-    "transport": "地铁2号线白云公园站",
-    "fee": "收费",
-    "description": "登高望远的好去处，可带孩子走轻松路线，沿途欣赏四季花海，山顶还能俯瞰广州全景。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "云台花园",
-      "摩星岭",
-      "四季花海",
-      "登高"
-    ],
-    "status": "auto",
-    "id": "白云山"
-  },
-  {
-    "name": "大夫山森林公园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "番禺区",
-    "type": "公园",
-    "address": "番禺区禺山西路668号",
-    "transport": "地铁3号线汉溪长隆站",
-    "fee": "免费",
-    "description": "广州绿肺之一，租辆单车骑行环湖，或者在草坪上野餐放风筝，园区还有儿童游乐区。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "骑行",
-      "野餐",
-      "儿童游乐",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "大夫山森林公园"
-  },
-  {
-    "name": "海鸥岛",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "番禺区",
-    "type": "公园",
-    "address": "番禺区石楼镇",
-    "transport": "地铁4号线石碁站",
-    "fee": "免费",
-    "description": "珠江入海口湿地，骑行绿道、采摘农场、沙滩露营、红树林观鸟，日落时分骑行最美。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "湿地",
-      "骑行",
-      "观鸟",
-      "露营"
-    ],
-    "status": "auto",
-    "id": "海鸥岛"
-  },
-  {
-    "name": "广州新儿童活动中心",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "白云区",
-    "type": "青少年宫",
-    "address": "白云区云城东路509号",
-    "transport": "地铁2号线白云公园站",
-    "fee": "免费",
-    "description": "集科技、自然美学、广府文化科普于一体，有VR项目体验、互动游戏、科普展览等。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "VR体验",
-      "互动游戏",
-      "广府文化",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州新儿童活动中心"
-  },
-  {
-    "name": "广州开发区科技馆",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "黄埔区",
-    "type": "科技馆",
-    "address": "黄埔区萝岗街道萝平路与香雪七路交汇处",
-    "transport": "地铁6号线香雪站",
-    "fee": "免费",
-    "description": "黄埔区科技馆，提供科技互动体验和科普教育活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "科技互动",
-      "科普教育",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州开发区科技馆"
-  },
-  {
-    "name": "广州大剧院",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "天河区",
-    "type": "演出场馆",
-    "address": "天河区珠江新城珠江西路1号",
-    "transport": "地铁3号线大剧院站",
-    "fee": "收费",
-    "description": "广州标志性建筑，举办歌剧、音乐剧、音乐会等演出。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "建筑设计",
-      "歌剧",
-      "音乐会"
-    ],
-    "status": "auto",
-    "id": "广州大剧院"
-  },
-  {
-    "name": "广州塔",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "海珠区",
-    "type": "文化中心",
-    "address": "海珠区阅江西路222号",
-    "transport": "地铁3号线广州塔站",
-    "fee": "收费",
-    "description": "广州地标性建筑，可登塔俯瞰广州全景，有摩天轮、极速云霄等项目。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "登高观光",
-      "摩天轮",
-      "地标"
-    ],
-    "status": "auto",
-    "id": "广州塔"
-  },
-  {
-    "name": "广州国际金融城",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "天河区",
-    "type": "文化中心",
-    "address": "天河区黄埔大道",
-    "transport": "地铁5号线科韵路站",
-    "fee": "免费",
-    "description": "广州新城区，有现代化建筑和城市景观，适合拍照打卡。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "现代化",
-      "城市景观",
-      "拍照"
-    ],
-    "status": "auto",
-    "id": "广州国际金融城"
-  },
-  {
-    "name": "广州北京路步行街",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "文化中心",
-    "address": "越秀区北京路",
-    "transport": "地铁1号线公园前站",
-    "fee": "免费",
-    "description": "广州著名的商业步行街，有历史文化景点和购物美食。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "购物",
-      "美食",
-      "历史文化"
-    ],
-    "status": "auto",
-    "id": "广州北京路步行街"
-  },
-  {
-    "name": "广州上下九步行街",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "荔湾区",
-    "type": "文化中心",
-    "address": "荔湾区上下九路",
-    "transport": "地铁1号线长寿路站",
-    "fee": "免费",
-    "description": "广州传统商业步行街，有西关风情和特色小吃。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "西关风情",
-      "特色小吃",
-      "购物"
-    ],
-    "status": "auto",
-    "id": "广州上下九步行街"
-  },
-  {
-    "name": "广州天河城",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "天河区",
-    "type": "文化中心",
-    "address": "天河区天河路208号",
-    "transport": "地铁3号线体育西路站",
-    "fee": "免费",
-    "description": "广州大型购物中心，有购物、餐饮、娱乐等设施。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "购物",
-      "餐饮",
-      "娱乐"
-    ],
-    "status": "auto",
-    "id": "广州天河城"
-  },
-  {
-    "name": "广州太古汇",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "天河区",
-    "type": "文化中心",
-    "address": "天河区天河路383号",
-    "transport": "地铁3号线石牌桥站",
-    "fee": "免费",
-    "description": "高端购物中心，有奢侈品品牌和特色餐饮。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "高端购物",
-      "奢侈品",
-      "餐饮"
-    ],
-    "status": "auto",
-    "id": "广州太古汇"
-  },
-  {
-    "name": "广州正佳广场",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "天河区",
-    "type": "文化中心",
-    "address": "天河区天河路228号",
-    "transport": "地铁3号线体育西路站",
-    "fee": "免费",
-    "description": "大型商业综合体，有海洋世界、雨林植物园、自然科学博物馆等。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "商业综合体",
-      "海洋世界",
-      "博物馆"
-    ],
-    "status": "auto",
-    "id": "广州正佳广场"
-  },
-  {
-    "name": "广州万菱汇",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "天河区",
-    "type": "文化中心",
-    "address": "天河区天河路230号",
-    "transport": "地铁3号线石牌桥站",
-    "fee": "免费",
-    "description": "购物中心，有时尚品牌和特色餐饮。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "时尚购物",
-      "餐饮"
-    ],
-    "status": "auto",
-    "id": "广州万菱汇"
-  },
-  {
-    "name": "广州凯德广场",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "白云区",
-    "type": "文化中心",
-    "address": "白云区云城西路890号",
-    "transport": "地铁2号线白云公园站",
-    "fee": "免费",
-    "description": "白云区大型购物中心，有购物、餐饮、娱乐等设施。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "购物",
-      "餐饮",
-      "白云区"
-    ],
-    "status": "auto",
-    "id": "广州凯德广场"
-  },
-  {
-    "name": "广州白云万达广场",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "白云区",
-    "type": "文化中心",
-    "address": "白云区云城东路501号",
-    "transport": "地铁2号线飞翔公园站",
-    "fee": "免费",
-    "description": "大型商业综合体，有购物、餐饮、影院等设施。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "购物",
-      "餐饮",
-      "影院"
-    ],
-    "status": "auto",
-    "id": "广州白云万达广场"
-  },
-  {
-    "name": "广州越秀公园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "公园",
-    "address": "越秀区解放北路960号",
-    "transport": "地铁2号线越秀公园站",
-    "fee": "免费",
-    "description": "广州最大的综合性公园，有五羊雕像、镇海楼、金印游乐场等景点。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "五羊雕像",
-      "镇海楼",
-      "金印游乐场",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州越秀公园"
-  },
-  {
-    "name": "广州流花湖公园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "公园",
-    "address": "越秀区流花路100号",
-    "transport": "地铁2号线越秀公园站",
-    "fee": "免费",
-    "description": "以湖景为特色的公园，有流花湖、玫瑰园等景点，环境优美。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "湖景",
-      "玫瑰园",
-      "环境优美",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州流花湖公园"
-  },
-  {
-    "name": "广州海珠湖公园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "海珠区",
-    "type": "公园",
-    "address": "海珠区新滘中路",
-    "transport": "地铁3号线大塘站",
-    "fee": "免费",
-    "description": "海珠湿地公园内的湖景公园，有环湖步道和自然景观。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "湖景",
-      "环湖步道",
-      "自然",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州海珠湖公园"
-  },
-  {
-    "name": "广州天河公园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "天河区",
-    "type": "公园",
-    "address": "天河区中山大道西270号",
-    "transport": "地铁21号线天河公园站",
-    "fee": "免费",
-    "description": "天河区大型公园，有湖景、草坪、游乐设施，适合亲子游玩。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "湖景",
-      "草坪",
-      "游乐设施",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州天河公园"
-  },
-  {
-    "name": "广州珠江公园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "天河区",
-    "type": "公园",
-    "address": "天河区金穗路",
-    "transport": "地铁3号线体育西路站",
-    "fee": "免费",
-    "description": "珠江新城内的公园，有草坪、水景、雕塑，环境优美。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "草坪",
-      "水景",
-      "环境优美",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州珠江公园"
-  },
-  {
-    "name": "广州麓湖公园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "公园",
-    "address": "越秀区麓湖路11号",
-    "transport": "公交10路",
-    "fee": "免费",
-    "description": "位于白云山脚下的公园，有湖景和自然景观，环境清幽。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "湖景",
-      "白云山",
-      "清幽",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州麓湖公园"
-  },
-  {
-    "name": "广州东山湖公园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "公园",
-    "address": "越秀区东湖路123号",
-    "transport": "地铁6号线东湖站",
-    "fee": "免费",
-    "description": "位于东山的公园，有湖景和亭台楼阁，适合休闲散步。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "湖景",
-      "亭台楼阁",
-      "休闲",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州东山湖公园"
-  },
-  {
-    "name": "广州二沙岛",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "公园",
-    "address": "越秀区二沙岛",
-    "transport": "地铁6号线东湖站",
-    "fee": "免费",
-    "description": "珠江中的小岛，有大草坪、艺术公园、体育公园等，是广州塔最佳拍摄点。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "大草坪",
-      "广州塔拍摄",
-      "艺术公园",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州二沙岛"
-  },
-  {
-    "name": "广州沙面岛",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "荔湾区",
-    "type": "文化中心",
-    "address": "荔湾区沙面南街",
-    "transport": "地铁1号线黄沙站",
-    "fee": "免费",
-    "description": "珠江中的小岛，有欧式建筑和领事馆旧址，适合拍照打卡。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "欧式建筑",
-      "领事馆",
-      "拍照",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州沙面岛"
-  },
-  {
-    "name": "广州长隆飞鸟乐园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "番禺区",
-    "type": "公园",
-    "address": "番禺区大石镇",
-    "transport": "地铁3号线汉溪长隆站",
-    "fee": "收费",
-    "description": "以鸟类为主题的乐园，有各种珍稀鸟类和表演。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "鸟类",
-      "表演",
-      "珍稀动物"
-    ],
-    "status": "auto",
-    "id": "广州长隆飞鸟乐园"
-  },
-  {
-    "name": "广州融创雪世界",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "花都区",
-    "type": "公园",
-    "address": "花都区凤凰北路78号",
-    "transport": "地铁9号线花城路站",
-    "fee": "收费",
-    "description": "华南地区最大的室内滑雪场，一年四季都可以滑雪。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "室内滑雪",
-      "四季滑雪"
-    ],
-    "status": "auto",
-    "id": "广州融创雪世界"
-  },
-  {
-    "name": "广州融创水世界",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "花都区",
-    "type": "公园",
-    "address": "花都区凤凰北路78号",
-    "transport": "地铁9号线花城路站",
-    "fee": "收费",
-    "description": "四季恒温的室内水世界，有各种水上项目和儿童戏水区。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "室内水世界",
-      "四季恒温",
-      "儿童戏水"
-    ],
-    "status": "auto",
-    "id": "广州融创水世界"
-  },
-  {
-    "name": "广州融创体育世界",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "花都区",
-    "type": "公园",
-    "address": "花都区凤凰北路78号",
-    "transport": "地铁9号线花城路站",
-    "fee": "收费",
-    "description": "大型室内体育乐园，有各种运动项目和娱乐设施。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "体育乐园",
-      "运动项目"
-    ],
-    "status": "auto",
-    "id": "广州融创体育世界"
-  },
-  {
-    "name": "广州花都湖公园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "花都区",
-    "type": "公园",
-    "address": "花都区商业大道",
-    "transport": "地铁9号线花果山公园站",
-    "fee": "免费",
-    "description": "花都区大型公园，有湖景和绿道，适合骑行和散步。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "湖景",
-      "绿道",
-      "骑行",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州花都湖公园"
-  },
-  {
-    "name": "广州增城白水寨",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "增城区",
-    "type": "公园",
-    "address": "增城区派潭镇",
-    "transport": "自驾",
-    "fee": "收费",
-    "description": "有落差428.5米的白水仙瀑，是广东最大的瀑布，适合登山观景。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "瀑布",
-      "登山",
-      "观景"
-    ],
-    "status": "auto",
-    "id": "广州增城白水寨"
-  },
-  {
-    "name": "广州从化温泉",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "从化区",
-    "type": "公园",
-    "address": "从化区温泉镇",
-    "transport": "自驾",
-    "fee": "收费",
-    "description": "著名的温泉度假区，有各种温泉酒店和度假村。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "温泉",
-      "度假"
-    ],
-    "status": "auto",
-    "id": "广州从化温泉"
-  },
-  {
-    "name": "广州从化溪头村",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "从化区",
-    "type": "公园",
-    "address": "从化区良口镇",
-    "transport": "自驾",
-    "fee": "免费",
-    "description": "广州最美乡村之一，有溪流、竹林、田园风光，适合亲子游。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "乡村",
-      "溪流",
-      "田园风光",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州从化溪头村"
-  },
-  {
-    "name": "广州南沙湿地公园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "南沙区",
-    "type": "公园",
-    "address": "南沙区万顷沙镇",
-    "transport": "自驾",
-    "fee": "收费",
-    "description": "大型湿地公园，有红树林、芦苇荡、候鸟栖息地，适合观鸟。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "湿地",
-      "红树林",
-      "观鸟"
-    ],
-    "status": "auto",
-    "id": "广州南沙湿地公园"
-  },
-  {
-    "name": "广州南沙天后宫",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "南沙区",
-    "type": "文化中心",
-    "address": "南沙区大角山东南麓",
-    "transport": "自驾",
-    "fee": "收费",
-    "description": "东南亚最大的妈祖庙，有古建筑和海景，适合祈福和观光。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "妈祖庙",
-      "古建筑",
-      "海景"
-    ],
-    "status": "auto",
-    "id": "广州南沙天后宫"
-  },
-  {
-    "name": "广州黄埔军校旧址",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "黄埔区",
-    "type": "博物馆",
-    "address": "黄埔区长洲岛",
-    "transport": "公交383路",
-    "fee": "免费",
-    "description": "中国近代著名军事院校旧址，展示军校历史和文物。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "军校历史",
-      "文物",
-      "红色旅游",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州黄埔军校旧址"
-  },
-  {
-    "name": "广州南海神庙",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "黄埔区",
-    "type": "文化中心",
-    "address": "黄埔区庙头村",
-    "transport": "地铁13号线夏园站",
-    "fee": "收费",
-    "description": "中国古代海上丝绸之路的起点，有古建筑和庙会活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "海上丝绸之路",
-      "古建筑",
-      "庙会"
-    ],
-    "status": "auto",
-    "id": "广州南海神庙"
-  },
-  {
-    "name": "广州南越王宫博物馆",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "博物馆",
-    "address": "越秀区中山四路316号",
-    "transport": "地铁1号线农讲所站",
-    "fee": "免费",
-    "description": "展示南越王宫遗址和文物，了解南越国历史。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "王宫遗址",
-      "南越国",
-      "文物",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州南越王宫博物馆"
-  },
-  {
-    "name": "广州北京路千年古道遗址",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "博物馆",
-    "address": "越秀区北京路",
-    "transport": "地铁1号线公园前站",
-    "fee": "免费",
-    "description": "北京路地下的千年古道遗址，展示广州历史变迁。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "古道遗址",
-      "历史变迁",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州北京路千年古道遗址"
-  },
-  {
-    "name": "广州粤剧艺术博物馆",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "荔湾区",
-    "type": "博物馆",
-    "address": "荔湾区恩宁路127号",
-    "transport": "地铁1号线黄沙站",
-    "fee": "免费",
-    "description": "展示粤剧艺术和历史，有粤剧表演和展览。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "粤剧",
-      "表演",
-      "历史",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州粤剧艺术博物馆"
-  },
-  {
-    "name": "广州三二九起义指挥部旧址",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "博物馆",
-    "address": "越秀区越华路116号",
-    "transport": "地铁1号线公园前站",
-    "fee": "免费",
-    "description": "辛亥革命重要历史遗址，展示起义历史和文物。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "辛亥革命",
-      "历史遗址",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州三二九起义指挥部旧址"
-  },
-  {
-    "name": "广州起义烈士陵园",
-    "source": "广州本地宝",
-    "city": "guangzhou",
-    "district": "越秀区",
-    "type": "公园",
-    "address": "越秀区中山三路",
-    "transport": "地铁1号线烈士陵园站",
-    "fee": "免费",
-    "description": "纪念广州起义的烈士陵园，有纪念碑、纪念馆等。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "烈士陵园",
-      "纪念",
-      "红色旅游",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "广州起义烈士陵园"
-  },
-  {
-    "name": "上海儿童博物馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "长宁区",
-    "type": "博物馆",
-    "address": "长宁区宋园路61号",
-    "transport": "地铁10号线宋园路站",
-    "fee": "免费",
-    "description": "专为3-10岁儿童设计，有太空舱模拟、航海体验区，免费且人少。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "太空舱",
-      "航海体验",
-      "免费",
-      "儿童专属"
-    ],
-    "status": "auto",
-    "id": "上海儿童博物馆"
-  },
-  {
-    "name": "上海地铁博物馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "闵行区",
-    "type": "博物馆",
-    "address": "闵行区吴中路1799-7号",
-    "transport": "地铁10号线龙溪路站",
-    "fee": "免费",
-    "description": "中国第一家展示城市轨道交通发展历程的专业展馆，有模拟驾驶、VR互动体验等项目。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "地铁发展",
-      "模拟驾驶",
-      "VR体验",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "上海地铁博物馆"
-  },
-  {
-    "name": "乐高探索中心",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "普陀区",
-    "type": "公园",
-    "address": "普陀区大渡河路196号长风大悦城",
-    "transport": "地铁15号线长风公园站",
-    "fee": "收费",
-    "description": "室内乐高主题乐园，有4D电影、迷你上海积木展，适合低龄儿童动手创作。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "乐高积木",
-      "4D电影",
-      "迷你上海",
-      "动手创作"
-    ],
-    "status": "auto",
-    "id": "乐高探索中心"
-  },
-  {
-    "name": "东方明珠塔",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "文化中心",
-    "address": "浦东新区世纪大道1号",
-    "transport": "地铁2号线陆家嘴站",
-    "fee": "收费",
-    "description": "上海标志性建筑，可登塔俯瞰上海全景，有悬空观光廊、历史陈列馆等。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "登高观光",
-      "悬空廊",
-      "历史陈列",
-      "地标"
-    ],
-    "status": "auto",
-    "id": "东方明珠塔"
-  },
-  {
-    "name": "上海中心大厦",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "文化中心",
-    "address": "浦东新区陆家嘴环路1000号",
-    "transport": "地铁2号线陆家嘴站",
-    "fee": "收费",
-    "description": "上海最高建筑，118层观光厅可俯瞰上海全貌，适合亲子登高体验。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "最高建筑",
-      "118层",
-      "俯瞰上海",
-      "观光"
-    ],
-    "status": "auto",
-    "id": "上海中心大厦"
-  },
-  {
-    "name": "世纪公园",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "公园",
-    "address": "浦东新区锦绣路1001号",
-    "transport": "地铁2号线世纪公园站",
-    "fee": "免费",
-    "description": "超大绿地公园，可搭帐篷、放风筝、踢球，园内有儿童乐园。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "草坪",
-      "儿童乐园",
-      "野餐",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "世纪公园"
-  },
-  {
-    "name": "共青森林公园",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "杨浦区",
-    "type": "公园",
-    "address": "杨浦区军工路2000号",
-    "transport": "地铁8号线翔殷路站",
-    "fee": "免费",
-    "description": "市区内超大森林绿地，可野餐、划船、骑亲子自行车，常有花卉展。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "森林",
-      "划船",
-      "骑行",
-      "花卉展"
-    ],
-    "status": "auto",
-    "id": "共青森林公园"
-  },
-  {
-    "name": "辰山植物园",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "松江区",
-    "type": "公园",
-    "address": "松江区辰花公路3888号",
-    "transport": "地铁9号线洞泾站",
-    "fee": "收费",
-    "description": "超大温室花园、矿坑瀑布，儿童可奔跑玩耍，适合亲子自然探索。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "温室花园",
-      "矿坑瀑布",
-      "自然探索",
-      "亲子"
-    ],
-    "status": "auto",
-    "id": "辰山植物园"
-  },
-  {
-    "name": "徐汇滨江滑板公园",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "徐汇区",
-    "type": "公园",
-    "address": "徐汇区龙腾大道",
-    "transport": "地铁7号线龙华中路站",
-    "fee": "免费",
-    "description": "滨江骑行道+专业滑板场地，可带娃骑车、玩滑板，欣赏黄浦江景。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "滑板",
-      "骑行",
-      "黄浦江",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "徐汇滨江滑板公园"
-  },
-  {
-    "name": "长风海洋世界",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "普陀区",
-    "type": "科普馆",
-    "address": "普陀区大渡河路451号",
-    "transport": "地铁15号线长风公园站",
-    "fee": "收费",
-    "description": "长风公园内的海洋世界，有白鲸表演、海底隧道，适合亲子海洋探索。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "白鲸表演",
-      "海底隧道",
-      "海洋生物"
-    ],
-    "status": "auto",
-    "id": "长风海洋世界"
-  },
-  {
-    "name": "上海植物园",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "徐汇区",
-    "type": "公园",
-    "address": "徐汇区龙吴路1111号",
-    "transport": "地铁3号线石龙路站",
-    "fee": "收费",
-    "description": "上海市中心的植物园，有多个专类园，可认识各种植物，适合自然教育。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "植物",
-      "自然教育",
-      "专类园"
-    ],
-    "status": "auto",
-    "id": "上海植物园"
-  },
-  {
-    "name": "上海昆虫博物馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "徐汇区",
-    "type": "博物馆",
-    "address": "徐汇区枫林路300号",
-    "transport": "地铁7号线东安路站",
-    "fee": "收费",
-    "description": "展示各种昆虫标本，有蝴蝶、甲虫等，适合对昆虫感兴趣的孩子。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "昆虫标本",
-      "蝴蝶",
-      "甲虫",
-      "科普"
-    ],
-    "status": "auto",
-    "id": "上海昆虫博物馆"
-  },
-  {
-    "name": "上海消防博物馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "长宁区",
-    "type": "博物馆",
-    "address": "长宁区中山西路229号",
-    "transport": "地铁3/4号线延安西路站",
-    "fee": "免费",
-    "description": "展示上海消防历史，有消防车、消防装备等展品，还有互动体验区。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "消防历史",
-      "消防车",
-      "互动体验",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "上海消防博物馆"
-  },
-  {
-    "name": "上海图书馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "徐汇区",
-    "type": "图书馆",
-    "address": "徐汇区淮海中路1555号",
-    "transport": "地铁10号线上海图书馆站",
-    "fee": "免费",
-    "description": "上海大型公共图书馆，有丰富的馆藏资源和阅读空间。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "阅读",
-      "馆藏丰富",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "上海图书馆"
-  },
-  {
-    "name": "上海大剧院",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "黄浦区",
-    "type": "演出场馆",
-    "address": "黄浦区人民大道300号",
-    "transport": "地铁1号线人民广场站",
-    "fee": "收费",
-    "description": "上海标志性剧院，举办歌剧、音乐剧、音乐会等演出。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "歌剧",
-      "音乐剧",
-      "建筑设计"
-    ],
-    "status": "auto",
-    "id": "上海大剧院"
-  },
-  {
-    "name": "上海音乐厅",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "黄浦区",
-    "type": "演出场馆",
-    "address": "黄浦区延安东路523号",
-    "transport": "地铁1号线人民广场站",
-    "fee": "收费",
-    "description": "上海知名音乐厅，举办交响乐、室内乐等音乐会。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "交响乐",
-      "音乐会"
-    ],
-    "status": "auto",
-    "id": "上海音乐厅"
-  },
-  {
-    "name": "上海儿童艺术剧场",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "黄浦区",
-    "type": "演出场馆",
-    "address": "黄浦区苗江路800号",
-    "transport": "地铁4号线南浦大桥站",
-    "fee": "收费",
-    "description": "专为儿童设计的剧场，演出儿童剧、亲子剧等。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "儿童剧",
-      "亲子剧"
-    ],
-    "status": "auto",
-    "id": "上海儿童艺术剧场"
-  },
-  {
-    "name": "上海东方艺术中心",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "演出场馆",
-    "address": "浦东新区丁香路425号",
-    "transport": "地铁2号线上海科技馆站",
-    "fee": "收费",
-    "description": "上海大型艺术中心，有音乐厅、歌剧院、美术馆等。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "音乐厅",
-      "歌剧院",
-      "艺术"
-    ],
-    "status": "auto",
-    "id": "上海东方艺术中心"
-  },
-  {
-    "name": "上海梅赛德斯奔驰文化中心",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "演出场馆",
-    "address": "浦东新区世博大道1200号",
-    "transport": "地铁8号线中华艺术宫站",
-    "fee": "收费",
-    "description": "大型演艺场馆，举办演唱会、体育赛事等活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "演唱会",
-      "体育赛事"
-    ],
-    "status": "auto",
-    "id": "上海梅赛德斯奔驰文化中心"
-  },
-  {
-    "name": "上海八万人体育场",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "徐汇区",
-    "type": "体育中心",
-    "address": "徐汇区漕溪北路1111号",
-    "transport": "地铁1号线上海体育馆站",
-    "fee": "收费",
-    "description": "上海大型体育场，举办足球比赛和大型活动。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "足球",
-      "体育赛事"
-    ],
-    "status": "auto",
-    "id": "上海八万人体育场"
-  },
-  {
-    "name": "上海体育馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "徐汇区",
-    "type": "体育中心",
-    "address": "徐汇区漕溪北路1111号",
-    "transport": "地铁1号线上海体育馆站",
-    "fee": "收费",
-    "description": "大型室内体育馆，举办篮球比赛和演唱会。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "篮球",
-      "演唱会"
-    ],
-    "status": "auto",
-    "id": "上海体育馆"
-  },
-  {
-    "name": "上海源深体育中心",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "体育中心",
-    "address": "浦东新区源深路655号",
-    "transport": "地铁6号线源深体育中心站",
-    "fee": "收费",
-    "description": "浦东新区大型体育中心，有体育馆、游泳馆等设施。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "体育",
-      "游泳",
-      "场馆"
-    ],
-    "status": "auto",
-    "id": "上海源深体育中心"
-  },
-  {
-    "name": "上海浦东游泳馆",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "浦东新区",
-    "type": "体育中心",
-    "address": "浦东新区浦东南路3669号",
-    "transport": "地铁7号线云台路站",
-    "fee": "收费",
-    "description": "浦东新区大型游泳馆，有游泳培训和休闲设施。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "游泳",
-      "培训"
-    ],
-    "status": "auto",
-    "id": "上海浦东游泳馆"
-  },
-  {
-    "name": "上海静安体育中心",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "静安区",
-    "type": "体育中心",
-    "address": "静安区汶水路116号",
-    "transport": "地铁1号线汶水路站",
-    "fee": "收费",
-    "description": "静安区大型体育中心，有体育馆、游泳馆等设施。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "体育",
-      "游泳",
-      "场馆"
-    ],
-    "status": "auto",
-    "id": "上海静安体育中心"
-  },
-  {
-    "name": "上海长风公园",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "普陀区",
-    "type": "公园",
-    "address": "普陀区大渡河路189号",
-    "transport": "地铁15号线长风公园站",
-    "fee": "免费",
-    "description": "大型城市公园，有银锄湖、铁臂山，还有长风海洋世界。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "湖景",
-      "海洋世界",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "上海长风公园"
-  },
-  {
-    "name": "上海中山公园",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "长宁区",
-    "type": "公园",
-    "address": "长宁区长宁路780号",
-    "transport": "地铁2/3/4号线中山公园站",
-    "fee": "免费",
-    "description": "上海著名的城市公园，有草坪、湖景、游乐场等。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "草坪",
-      "湖景",
-      "游乐场",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "上海中山公园"
-  },
-  {
-    "name": "上海外滩",
-    "source": "上海本地宝",
-    "city": "shanghai",
-    "district": "黄浦区",
-    "type": "公园",
-    "address": "黄浦区中山东一路",
-    "transport": "地铁10号线南京东路站",
-    "fee": "免费",
-    "description": "上海标志性景点，有万国建筑博览群和黄浦江景。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "万国建筑",
-      "黄浦江",
-      "夜景",
-      "免费"
-    ],
-    "status": "auto",
-    "id": "上海外滩"
+    "id": "国家自然博物馆"
   },
   {
     "name": "国家动物博物馆",
@@ -7589,6 +2097,27 @@ module.exports = [
     "id": "国家动物博物馆"
   },
   {
+    "name": "中国消防博物馆",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "西城区",
+    "type": "科普馆",
+    "address": "西城区广安门南街70号",
+    "transport": "地铁7号线广安门内站",
+    "fee": "免费",
+    "description": "互动体验超强！可以学习消防知识，体验地震、地铁火灾疏散，还有模拟灭火。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "消防知识",
+      "互动体验",
+      "模拟灭火",
+      "安全教育"
+    ],
+    "status": "auto",
+    "id": "中国消防博物馆"
+  },
+  {
     "name": "北京汽车博物馆",
     "source": "北京本地宝",
     "city": "beijing",
@@ -7608,6 +2137,69 @@ module.exports = [
     ],
     "status": "auto",
     "id": "北京汽车博物馆"
+  },
+  {
+    "name": "北京动物园",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "西城区",
+    "type": "公园",
+    "address": "西城区西直门外大街137号",
+    "transport": "地铁4号线动物园站",
+    "fee": "收费",
+    "description": "老牌经典动物园，看大熊猫、长颈鹿、大象等，海洋馆就在园内，有白鲸、鲨鱼、海豚表演。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "大熊猫",
+      "海洋馆",
+      "动物表演",
+      "亲子游玩"
+    ],
+    "status": "auto",
+    "id": "北京动物园"
+  },
+  {
+    "name": "北京海洋馆",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "西城区",
+    "type": "科普馆",
+    "address": "西城区西直门外大街137号北京动物园内",
+    "transport": "地铁4号线动物园站",
+    "fee": "收费",
+    "description": "北京动物园内的大型海洋馆，有雨林奇观、鲨鱼小镇、海底环游等展区，还有海豚、海狮表演。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "海底隧道",
+      "海豚表演",
+      "海洋生物",
+      "亲子科普"
+    ],
+    "status": "auto",
+    "id": "北京海洋馆"
+  },
+  {
+    "name": "北京欢乐谷",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "朝阳区",
+    "type": "公园",
+    "address": "朝阳区东四环小武基北路",
+    "transport": "地铁7号线欢乐谷景区站",
+    "fee": "收费",
+    "description": "大型主题乐园，刺激项目与儿童区（甜品王国、爱琴港区域）兼备，夏天有夜场和水花派对等活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "主题乐园",
+      "儿童区",
+      "夜场",
+      "水花派对"
+    ],
+    "status": "auto",
+    "id": "北京欢乐谷"
   },
   {
     "name": "水立方嬉水乐园",
@@ -7712,6 +2304,27 @@ module.exports = [
     ],
     "status": "auto",
     "id": "北京野生动物园"
+  },
+  {
+    "name": "北京科学中心",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "西城区",
+    "type": "科技馆",
+    "address": "西城区北辰路9号院",
+    "transport": "地铁8号线安华桥站",
+    "fee": "免费",
+    "description": "国家级科普圣地，有黑科技展馆、球幕影院，还有免费的超大儿童乐园，各种玩法都有。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "儿童乐园",
+      "球幕影院",
+      "黑科技",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "北京科学中心"
   },
   {
     "name": "中国地质博物馆",
@@ -7840,6 +2453,107 @@ module.exports = [
     "id": "海淀公共安全馆"
   },
   {
+    "name": "乐高探索中心",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "朝阳区",
+    "type": "公园",
+    "address": "朝阳区朝阳北路101号长楹天街购物中心",
+    "transport": "地铁6号线常营站",
+    "fee": "收费",
+    "description": "乐高迷的天堂，大型乐高游乐场，各种乐高主题的游乐设施和互动项目，能让孩子沉浸在积木世界里一整天。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "乐高积木",
+      "4D电影",
+      "互动体验",
+      "亲子游玩"
+    ],
+    "status": "auto",
+    "id": "乐高探索中心"
+  },
+  {
+    "name": "首都图书馆",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "朝阳区",
+    "type": "图书馆",
+    "address": "朝阳区东三环南路88号",
+    "transport": "地铁10号线十里河站",
+    "fee": "免费",
+    "description": "北京市大型公共图书馆，有丰富的馆藏资源，定期举办阅读推广、讲座等活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "阅读推广",
+      "讲座活动",
+      "儿童阅读区"
+    ],
+    "status": "auto",
+    "id": "首都图书馆"
+  },
+  {
+    "name": "国家图书馆",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "海淀区",
+    "type": "图书馆",
+    "address": "海淀区中关村南大街33号",
+    "transport": "地铁4号线国家图书馆站",
+    "fee": "免费",
+    "description": "中国国家图书馆，馆藏丰富，有专门的少年儿童馆，适合亲子阅读学习。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "国家藏书",
+      "少年儿童馆",
+      "阅读学习"
+    ],
+    "status": "auto",
+    "id": "国家图书馆"
+  },
+  {
+    "name": "中国妇女儿童博物馆",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "东城区",
+    "type": "博物馆",
+    "address": "东城区北极阁路9号",
+    "transport": "地铁5号线灯市口站",
+    "fee": "免费",
+    "description": "中国第一家以妇女儿童为主题的国家级博物馆，展示妇女儿童相关的历史文化和艺术。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "妇女儿童",
+      "历史文化",
+      "亲子教育"
+    ],
+    "status": "auto",
+    "id": "中国妇女儿童博物馆"
+  },
+  {
+    "name": "中国古动物馆",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "西城区",
+    "type": "博物馆",
+    "address": "西城区西直门外大街142号",
+    "transport": "地铁4号线动物园站",
+    "fee": "收费",
+    "description": "展示古生物化石，有恐龙、猛犸象等古动物标本，适合对古生物感兴趣的孩子。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "恐龙化石",
+      "古动物",
+      "古生物"
+    ],
+    "status": "auto",
+    "id": "中国古动物馆"
+  },
+  {
     "name": "索尼探梦科技馆",
     "source": "北京本地宝",
     "city": "beijing",
@@ -7898,6 +2612,46 @@ module.exports = [
     ],
     "status": "auto",
     "id": "北京植物园"
+  },
+  {
+    "name": "颐和园",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "海淀区",
+    "type": "公园",
+    "address": "海淀区新建宫门路19号",
+    "transport": "地铁4号线北宫门站",
+    "fee": "收费",
+    "description": "中国现存规模最大、保存最完整的皇家园林，昆明湖、长廊、佛香阁等景点闻名。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "皇家园林",
+      "昆明湖",
+      "长廊"
+    ],
+    "status": "auto",
+    "id": "颐和园"
+  },
+  {
+    "name": "天坛公园",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "东城区",
+    "type": "公园",
+    "address": "东城区天坛东路甲1号",
+    "transport": "地铁5号线天坛东门站",
+    "fee": "收费",
+    "description": "明清两代皇帝祭天祈谷的场所，祈年殿、皇穹宇、圜丘等建筑宏伟壮观。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "祈年殿",
+      "祭天",
+      "古建筑"
+    ],
+    "status": "auto",
+    "id": "天坛公园"
   },
   {
     "name": "地坛公园",
@@ -8354,6 +3108,3806 @@ module.exports = [
     "id": "北京世界花卉大观园"
   },
   {
+    "name": "北京园博园",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "丰台区",
+    "type": "公园",
+    "address": "丰台区射击场路15号",
+    "transport": "地铁14号线园博园站",
+    "fee": "收费",
+    "description": "第九届中国国际园林博览会举办地，有多个展园和园林景观。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "园林景观",
+      "展园",
+      "园博会"
+    ],
+    "status": "auto",
+    "id": "北京园博园"
+  },
+  {
+    "name": "北京石景山游乐园",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "石景山区",
+    "type": "公园",
+    "address": "石景山区石景山路25号",
+    "transport": "地铁1号线八角游乐园站",
+    "fee": "收费",
+    "description": "北京老牌游乐园，有摩天轮、过山车等游乐设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "摩天轮",
+      "过山车",
+      "游乐园"
+    ],
+    "status": "auto",
+    "id": "北京石景山游乐园"
+  },
+  {
+    "name": "八大处公园",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "石景山区",
+    "type": "公园",
+    "address": "石景山区八大处路3号",
+    "transport": "公交347路",
+    "fee": "收费",
+    "description": "位于西山风景区，有八座古刹，景色秀丽，适合登山祈福。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "古刹",
+      "登山",
+      "祈福"
+    ],
+    "status": "auto",
+    "id": "八大处公园"
+  },
+  {
+    "name": "法海寺",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "石景山区",
+    "type": "博物馆",
+    "address": "石景山区模式口大街",
+    "transport": "公交336路",
+    "fee": "收费",
+    "description": "明代古寺，以精美的壁画闻名，是全国重点文物保护单位。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "壁画",
+      "古寺",
+      "文物"
+    ],
+    "status": "auto",
+    "id": "法海寺"
+  },
+  {
+    "name": "首钢园",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "石景山区",
+    "type": "文化中心",
+    "address": "石景山区首钢大街",
+    "transport": "地铁11号线新首钢站",
+    "fee": "免费",
+    "description": "首钢工业遗址改造的文化创意园区，有冬奥会相关设施和展览。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "工业遗址",
+      "冬奥会",
+      "文创",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "首钢园"
+  },
+  {
+    "name": "北京国际雕塑公园",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "石景山区",
+    "type": "公园",
+    "address": "石景山区石景山路2号",
+    "transport": "地铁1号线玉泉路站",
+    "fee": "免费",
+    "description": "以雕塑为主题的公园，有国内外雕塑作品展示。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "雕塑",
+      "艺术",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "北京国际雕塑公园"
+  },
+  {
+    "name": "百望山森林公园",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "海淀区",
+    "type": "公园",
+    "address": "海淀区黑山扈北口19号",
+    "transport": "公交330路",
+    "fee": "收费",
+    "description": "北京西北郊的森林公园，适合登山远眺，秋季红叶很美。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "登山",
+      "红叶",
+      "远眺"
+    ],
+    "status": "auto",
+    "id": "百望山森林公园"
+  },
+  {
+    "name": "凤凰岭自然风景区",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "海淀区",
+    "type": "公园",
+    "address": "海淀区苏家坨镇",
+    "transport": "公交346路",
+    "fee": "收费",
+    "description": "北京西山风景区，有山、水、林、寺等景观，适合户外徒步。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "徒步",
+      "自然风光",
+      "寺庙"
+    ],
+    "status": "auto",
+    "id": "凤凰岭自然风景区"
+  },
+  {
+    "name": "鹫峰国家森林公园",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "海淀区",
+    "type": "公园",
+    "address": "海淀区苏家坨镇",
+    "transport": "公交346路",
+    "fee": "收费",
+    "description": "以鹫峰为中心的森林公园，有登山步道和自然风光。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "登山",
+      "森林",
+      "自然风光"
+    ],
+    "status": "auto",
+    "id": "鹫峰国家森林公园"
+  },
+  {
+    "name": "阳台山自然风景区",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "海淀区",
+    "type": "公园",
+    "address": "海淀区苏家坨镇",
+    "transport": "公交346路",
+    "fee": "收费",
+    "description": "北京西山风景区，有古香道、金山寺等景点，适合登山。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "古香道",
+      "金山寺",
+      "登山"
+    ],
+    "status": "auto",
+    "id": "阳台山自然风景区"
+  },
+  {
+    "name": "香山公园",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "海淀区",
+    "type": "公园",
+    "address": "海淀区买卖街40号",
+    "transport": "地铁西郊线香山站",
+    "fee": "收费",
+    "description": "北京著名的森林公园，秋季红叶闻名，有碧云寺、琉璃塔等景点。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "红叶",
+      "碧云寺",
+      "登山"
+    ],
+    "status": "auto",
+    "id": "香山公园"
+  },
+  {
+    "name": "北京植物园樱桃沟",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "海淀区",
+    "type": "公园",
+    "address": "海淀区香山路北京植物园内",
+    "transport": "地铁西郊线植物园站",
+    "fee": "收费",
+    "description": "樱桃沟景区，有木栈道、水杉林、喷雾景观等，夏季凉爽宜人。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "水杉林",
+      "喷雾",
+      "凉爽"
+    ],
+    "status": "auto",
+    "id": "北京植物园樱桃沟"
+  },
+  {
+    "name": "北京植物园温室",
+    "source": "北京本地宝",
+    "city": "beijing",
+    "district": "海淀区",
+    "type": "科普馆",
+    "address": "海淀区香山路北京植物园内",
+    "transport": "地铁西郊线植物园站",
+    "fee": "收费",
+    "description": "大型温室展览区，展示热带、亚热带植物，适合亲子自然教育。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "热带植物",
+      "温室",
+      "自然教育"
+    ],
+    "status": "auto",
+    "id": "北京植物园温室"
+  },
+  {
+    "name": "上海科技馆",
+    "source": "shstm",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "科技馆",
+    "address": "浦东新区世纪大道2000号",
+    "transport": "地铁2号线上海科技馆站",
+    "fee": "收费",
+    "description": "上海科技馆是上海市政府投资兴建的重大公益性科普文化项目，由世纪大道2000号的科技馆主馆、北京西路510号的上海自然博物馆（分馆）和临港的上海天文馆（分馆）组成，形成“三馆合一”。以“自然·人·科技”为主题，设生物万象、智慧之光、设计师摇篮、机器人世界、宇航天地等常设展区与四大特种影院，是国家AAAAA级科普旅游景点，深受青少年欢迎。",
+    "official_url": "https://www.sstm.org.cn",
+    "links": [
+      {
+        "url": "https://www.sstm.org.cn",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "三馆合一（科技馆+自然博物馆+天文馆）",
+      "常设互动展区",
+      "四大特种影院",
+      "国家AAAAA级科普基地",
+      "亲子科普首选"
+    ],
+    "status": "curated",
+    "id": "上海科技馆"
+  },
+  {
+    "name": "上海自然博物馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "静安区",
+    "type": "博物馆",
+    "address": "静安区北京西路510号",
+    "transport": "地铁13号线自然博物馆站",
+    "fee": "收费",
+    "description": "上海自然博物馆（上海科技馆分馆）位于北京西路510号，2015年对外开放，建筑面积约4.5万平方米，以“自然·人·和谐”为主题。通过“演化的乐章”“生命的画卷”“文明的史诗”三大主线，呈现起源之谜、生命长河、演化之道、大地探珍、缤纷生命、生态万象等10个常设展区，是探索自然奥秘、亲子科普研学的热门去处。",
+    "official_url": "https://www.snhm.org.cn",
+    "links": [
+      {
+        "url": "https://www.snhm.org.cn",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "上海科技馆分馆",
+      "自然·人·和谐主题",
+      "生命长河展区",
+      "恐龙与非洲动物",
+      "亲子自然科普"
+    ],
+    "status": "auto",
+    "id": "上海自然博物馆"
+  },
+  {
+    "name": "上海天文馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "科普馆",
+    "address": "浦东新区南汇新城环湖北三路388号",
+    "transport": "地铁16号线滴水湖站",
+    "fee": "收费",
+    "description": "世界最大的天文馆，有球幕影院、太阳系展区、宇宙探索等互动展项，适合天文爱好者。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "球幕影院",
+      "太阳系",
+      "宇宙探索",
+      "互动"
+    ],
+    "status": "auto",
+    "id": "上海天文馆"
+  },
+  {
+    "name": "上海儿童博物馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "长宁区",
+    "type": "博物馆",
+    "address": "长宁区宋园路61号",
+    "transport": "地铁10号线宋园路站",
+    "fee": "免费",
+    "description": "专为3-10岁儿童设计，有太空舱模拟、航海体验区，免费且人少。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "太空舱",
+      "航海体验",
+      "免费",
+      "儿童专属"
+    ],
+    "status": "auto",
+    "id": "上海儿童博物馆"
+  },
+  {
+    "name": "上海地铁博物馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "闵行区",
+    "type": "博物馆",
+    "address": "闵行区吴中路1799-7号",
+    "transport": "地铁10号线龙溪路站",
+    "fee": "免费",
+    "description": "中国第一家展示城市轨道交通发展历程的专业展馆，有模拟驾驶、VR互动体验等项目。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "地铁发展",
+      "模拟驾驶",
+      "VR体验",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "上海地铁博物馆"
+  },
+  {
+    "name": "上海海洋水族馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "科普馆",
+    "address": "浦东新区陆家嘴环路1388号",
+    "transport": "地铁2号线陆家嘴站",
+    "fee": "收费",
+    "description": "展示各种海洋生物，有海底隧道、鲨鱼馆、水母馆等，适合亲子海洋探索。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "海底隧道",
+      "鲨鱼",
+      "水母",
+      "海洋生物"
+    ],
+    "status": "auto",
+    "id": "上海海洋水族馆"
+  },
+  {
+    "name": "上海海昌海洋公园",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "公园",
+    "address": "浦东新区银飞路166号",
+    "transport": "地铁16号线临港大道站",
+    "fee": "收费",
+    "description": "一站式海洋亲子乐园，有虎鲸表演、北极熊展馆、海底隧道，还有儿童游乐设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "虎鲸表演",
+      "北极熊",
+      "海底隧道",
+      "亲子游乐"
+    ],
+    "status": "auto",
+    "id": "上海海昌海洋公园"
+  },
+  {
+    "name": "上海野生动物园",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "公园",
+    "address": "浦东新区南六公路178号",
+    "transport": "地铁16号线野生动物园站",
+    "fee": "收费",
+    "description": "国家级野生动物园，车行猛兽区+步行萌宠区双模式，能近距离投喂互动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "猛兽区",
+      "步行区",
+      "互动投喂",
+      "大熊猫"
+    ],
+    "status": "auto",
+    "id": "上海野生动物园"
+  },
+  {
+    "name": "上海欢乐谷",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "松江区",
+    "type": "公园",
+    "address": "松江区林湖路888号",
+    "transport": "地铁9号线佘山站",
+    "fee": "收费",
+    "description": "大型主题乐园，有刺激项目和儿童区，适合不同年龄段的孩子游玩。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "主题乐园",
+      "刺激项目",
+      "儿童区",
+      "亲子"
+    ],
+    "status": "auto",
+    "id": "上海欢乐谷"
+  },
+  {
+    "name": "东方明珠塔",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "文化中心",
+    "address": "浦东新区世纪大道1号",
+    "transport": "地铁2号线陆家嘴站",
+    "fee": "收费",
+    "description": "上海标志性建筑，可登塔俯瞰上海全景，有悬空观光廊、历史陈列馆等。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "登高观光",
+      "悬空廊",
+      "历史陈列",
+      "地标"
+    ],
+    "status": "auto",
+    "id": "东方明珠塔"
+  },
+  {
+    "name": "上海中心大厦",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "文化中心",
+    "address": "浦东新区陆家嘴环路1000号",
+    "transport": "地铁2号线陆家嘴站",
+    "fee": "收费",
+    "description": "上海最高建筑，118层观光厅可俯瞰上海全貌，适合亲子登高体验。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "最高建筑",
+      "118层",
+      "俯瞰上海",
+      "观光"
+    ],
+    "status": "auto",
+    "id": "上海中心大厦"
+  },
+  {
+    "name": "徐家汇书院",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "徐汇区",
+    "type": "图书馆",
+    "address": "徐汇区漕溪北路158号",
+    "transport": "地铁1/9/11号线徐家汇站",
+    "fee": "免费",
+    "description": "现代化图书馆，建筑设计精美，有丰富的阅读空间和展览活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "阅读空间",
+      "建筑设计",
+      "展览",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "徐家汇书院"
+  },
+  {
+    "name": "世纪公园",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "公园",
+    "address": "浦东新区锦绣路1001号",
+    "transport": "地铁2号线世纪公园站",
+    "fee": "免费",
+    "description": "超大绿地公园，可搭帐篷、放风筝、踢球，园内有儿童乐园。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "草坪",
+      "儿童乐园",
+      "野餐",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "世纪公园"
+  },
+  {
+    "name": "共青森林公园",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "杨浦区",
+    "type": "公园",
+    "address": "杨浦区军工路2000号",
+    "transport": "地铁8号线翔殷路站",
+    "fee": "免费",
+    "description": "市区内超大森林绿地，可野餐、划船、骑亲子自行车，常有花卉展。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "森林",
+      "划船",
+      "骑行",
+      "花卉展"
+    ],
+    "status": "auto",
+    "id": "共青森林公园"
+  },
+  {
+    "name": "辰山植物园",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "松江区",
+    "type": "公园",
+    "address": "松江区辰花公路3888号",
+    "transport": "地铁9号线洞泾站",
+    "fee": "收费",
+    "description": "超大温室花园、矿坑瀑布，儿童可奔跑玩耍，适合亲子自然探索。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "温室花园",
+      "矿坑瀑布",
+      "自然探索",
+      "亲子"
+    ],
+    "status": "auto",
+    "id": "辰山植物园"
+  },
+  {
+    "name": "徐汇滨江滑板公园",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "徐汇区",
+    "type": "公园",
+    "address": "徐汇区龙腾大道",
+    "transport": "地铁7号线龙华中路站",
+    "fee": "免费",
+    "description": "滨江骑行道+专业滑板场地，可带娃骑车、玩滑板，欣赏黄浦江景。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "滑板",
+      "骑行",
+      "黄浦江",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "徐汇滨江滑板公园"
+  },
+  {
+    "name": "长风海洋世界",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "普陀区",
+    "type": "科普馆",
+    "address": "普陀区大渡河路451号",
+    "transport": "地铁15号线长风公园站",
+    "fee": "收费",
+    "description": "长风公园内的海洋世界，有白鲸表演、海底隧道，适合亲子海洋探索。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "白鲸表演",
+      "海底隧道",
+      "海洋生物"
+    ],
+    "status": "auto",
+    "id": "长风海洋世界"
+  },
+  {
+    "name": "上海植物园",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "徐汇区",
+    "type": "公园",
+    "address": "徐汇区龙吴路1111号",
+    "transport": "地铁3号线石龙路站",
+    "fee": "收费",
+    "description": "上海市中心的植物园，有多个专类园，可认识各种植物，适合自然教育。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "植物",
+      "自然教育",
+      "专类园"
+    ],
+    "status": "auto",
+    "id": "上海植物园"
+  },
+  {
+    "name": "上海昆虫博物馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "徐汇区",
+    "type": "博物馆",
+    "address": "徐汇区枫林路300号",
+    "transport": "地铁7号线东安路站",
+    "fee": "收费",
+    "description": "展示各种昆虫标本，有蝴蝶、甲虫等，适合对昆虫感兴趣的孩子。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "昆虫标本",
+      "蝴蝶",
+      "甲虫",
+      "科普"
+    ],
+    "status": "auto",
+    "id": "上海昆虫博物馆"
+  },
+  {
+    "name": "上海消防博物馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "长宁区",
+    "type": "博物馆",
+    "address": "长宁区中山西路229号",
+    "transport": "地铁3/4号线延安西路站",
+    "fee": "免费",
+    "description": "展示上海消防历史，有消防车、消防装备等展品，还有互动体验区。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "消防历史",
+      "消防车",
+      "互动体验",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "上海消防博物馆"
+  },
+  {
+    "name": "上海科技馆分馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "静安区",
+    "type": "科技馆",
+    "address": "静安区北京西路510号",
+    "transport": "地铁13号线自然博物馆站",
+    "fee": "收费",
+    "description": "上海科技馆分馆，以自然科学为主题，有丰富的互动展项和科普活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "自然科学",
+      "互动展项",
+      "科普活动"
+    ],
+    "status": "auto",
+    "id": "上海科技馆分馆"
+  },
+  {
+    "name": "上海少年儿童图书馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "长宁区",
+    "type": "图书馆",
+    "address": "长宁区延安西路1538号",
+    "transport": "地铁3/4号线延安西路站",
+    "fee": "免费",
+    "description": "专为少年儿童服务的公共图书馆，有丰富的儿童读物和阅读活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "儿童阅读",
+      "读物",
+      "阅读活动",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "上海少年儿童图书馆"
+  },
+  {
+    "name": "世界技能博物馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "杨浦区",
+    "type": "博物馆",
+    "address": "杨浦区黄兴路221号",
+    "transport": "地铁12号线隆昌路站",
+    "fee": "免费",
+    "description": "展示世界技能大赛相关内容，有各种技能互动体验，适合青少年职业启蒙。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "技能体验",
+      "职业启蒙",
+      "互动",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "世界技能博物馆"
+  },
+  {
+    "name": "上海图书馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "徐汇区",
+    "type": "图书馆",
+    "address": "徐汇区淮海中路1555号",
+    "transport": "地铁10号线上海图书馆站",
+    "fee": "免费",
+    "description": "上海大型公共图书馆，有丰富的馆藏资源和阅读空间。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "阅读",
+      "馆藏丰富",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "上海图书馆"
+  },
+  {
+    "name": "上海美术馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "美术馆",
+    "address": "浦东新区上南路205号",
+    "transport": "地铁8号线中华艺术宫站",
+    "fee": "免费",
+    "description": "中华艺术宫内的美术馆，展示国内外优秀美术作品。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "美术展览",
+      "中华艺术宫",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "上海美术馆"
+  },
+  {
+    "name": "上海大剧院",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "黄浦区",
+    "type": "演出场馆",
+    "address": "黄浦区人民大道300号",
+    "transport": "地铁1号线人民广场站",
+    "fee": "收费",
+    "description": "上海标志性剧院，举办歌剧、音乐剧、音乐会等演出。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "歌剧",
+      "音乐剧",
+      "建筑设计"
+    ],
+    "status": "auto",
+    "id": "上海大剧院"
+  },
+  {
+    "name": "上海音乐厅",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "黄浦区",
+    "type": "演出场馆",
+    "address": "黄浦区延安东路523号",
+    "transport": "地铁1号线人民广场站",
+    "fee": "收费",
+    "description": "上海知名音乐厅，举办交响乐、室内乐等音乐会。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "交响乐",
+      "音乐会"
+    ],
+    "status": "auto",
+    "id": "上海音乐厅"
+  },
+  {
+    "name": "上海马戏城",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "静安区",
+    "type": "演出场馆",
+    "address": "静安区共和新路2266号",
+    "transport": "地铁1号线上海马戏城站",
+    "fee": "收费",
+    "description": "上海大型马戏表演场馆，有精彩的马戏和杂技表演。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "马戏",
+      "杂技",
+      "表演"
+    ],
+    "status": "auto",
+    "id": "上海马戏城"
+  },
+  {
+    "name": "上海儿童艺术剧场",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "黄浦区",
+    "type": "演出场馆",
+    "address": "黄浦区苗江路800号",
+    "transport": "地铁4号线南浦大桥站",
+    "fee": "收费",
+    "description": "专为儿童设计的剧场，演出儿童剧、亲子剧等。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "儿童剧",
+      "亲子剧"
+    ],
+    "status": "auto",
+    "id": "上海儿童艺术剧场"
+  },
+  {
+    "name": "上海东方艺术中心",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "演出场馆",
+    "address": "浦东新区丁香路425号",
+    "transport": "地铁2号线上海科技馆站",
+    "fee": "收费",
+    "description": "上海大型艺术中心，有音乐厅、歌剧院、美术馆等。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "音乐厅",
+      "歌剧院",
+      "艺术"
+    ],
+    "status": "auto",
+    "id": "上海东方艺术中心"
+  },
+  {
+    "name": "上海梅赛德斯奔驰文化中心",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "演出场馆",
+    "address": "浦东新区世博大道1200号",
+    "transport": "地铁8号线中华艺术宫站",
+    "fee": "收费",
+    "description": "大型演艺场馆，举办演唱会、体育赛事等活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "演唱会",
+      "体育赛事"
+    ],
+    "status": "auto",
+    "id": "上海梅赛德斯奔驰文化中心"
+  },
+  {
+    "name": "上海八万人体育场",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "徐汇区",
+    "type": "体育中心",
+    "address": "徐汇区漕溪北路1111号",
+    "transport": "地铁1号线上海体育馆站",
+    "fee": "收费",
+    "description": "上海大型体育场，举办足球比赛和大型活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "足球",
+      "体育赛事"
+    ],
+    "status": "auto",
+    "id": "上海八万人体育场"
+  },
+  {
+    "name": "上海体育馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "徐汇区",
+    "type": "体育中心",
+    "address": "徐汇区漕溪北路1111号",
+    "transport": "地铁1号线上海体育馆站",
+    "fee": "收费",
+    "description": "大型室内体育馆，举办篮球比赛和演唱会。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "篮球",
+      "演唱会"
+    ],
+    "status": "auto",
+    "id": "上海体育馆"
+  },
+  {
+    "name": "上海源深体育中心",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "体育中心",
+    "address": "浦东新区源深路655号",
+    "transport": "地铁6号线源深体育中心站",
+    "fee": "收费",
+    "description": "浦东新区大型体育中心，有体育馆、游泳馆等设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "体育",
+      "游泳",
+      "场馆"
+    ],
+    "status": "auto",
+    "id": "上海源深体育中心"
+  },
+  {
+    "name": "上海浦东游泳馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "体育中心",
+    "address": "浦东新区浦东南路3669号",
+    "transport": "地铁7号线云台路站",
+    "fee": "收费",
+    "description": "浦东新区大型游泳馆，有游泳培训和休闲设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "游泳",
+      "培训"
+    ],
+    "status": "auto",
+    "id": "上海浦东游泳馆"
+  },
+  {
+    "name": "上海静安体育中心",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "静安区",
+    "type": "体育中心",
+    "address": "静安区汶水路116号",
+    "transport": "地铁1号线汶水路站",
+    "fee": "收费",
+    "description": "静安区大型体育中心，有体育馆、游泳馆等设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "体育",
+      "游泳",
+      "场馆"
+    ],
+    "status": "auto",
+    "id": "上海静安体育中心"
+  },
+  {
+    "name": "上海长风公园",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "普陀区",
+    "type": "公园",
+    "address": "普陀区大渡河路189号",
+    "transport": "地铁15号线长风公园站",
+    "fee": "免费",
+    "description": "大型城市公园，有银锄湖、铁臂山，还有长风海洋世界。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "湖景",
+      "海洋世界",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "上海长风公园"
+  },
+  {
+    "name": "上海中山公园",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "长宁区",
+    "type": "公园",
+    "address": "长宁区长宁路780号",
+    "transport": "地铁2/3/4号线中山公园站",
+    "fee": "免费",
+    "description": "上海著名的城市公园，有草坪、湖景、游乐场等。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "草坪",
+      "湖景",
+      "游乐场",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "上海中山公园"
+  },
+  {
+    "name": "上海外滩",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "黄浦区",
+    "type": "公园",
+    "address": "黄浦区中山东一路",
+    "transport": "地铁10号线南京东路站",
+    "fee": "免费",
+    "description": "上海标志性景点，有万国建筑博览群和黄浦江景。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "万国建筑",
+      "黄浦江",
+      "夜景",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "上海外滩"
+  },
+  {
+    "name": "上海陆家嘴",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "文化中心",
+    "address": "浦东新区陆家嘴",
+    "transport": "地铁2号线陆家嘴站",
+    "fee": "免费",
+    "description": "上海金融中心，有东方明珠、上海中心、金茂大厦等建筑。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "金融中心",
+      "地标建筑",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "上海陆家嘴"
+  },
+  {
+    "name": "上海南京东路步行街",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "黄浦区",
+    "type": "文化中心",
+    "address": "黄浦区南京东路",
+    "transport": "地铁1/2/8号线人民广场站",
+    "fee": "免费",
+    "description": "上海著名的商业步行街，有购物、餐饮、娱乐等。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "购物",
+      "餐饮",
+      "商业"
+    ],
+    "status": "auto",
+    "id": "上海南京东路步行街"
+  },
+  {
+    "name": "上海淮海中路",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "黄浦区",
+    "type": "文化中心",
+    "address": "黄浦区淮海中路",
+    "transport": "地铁10号线陕西南路站",
+    "fee": "免费",
+    "description": "上海著名的商业街，有高端购物和特色建筑。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "高端购物",
+      "特色建筑"
+    ],
+    "status": "auto",
+    "id": "上海淮海中路"
+  },
+  {
+    "name": "上海徐家汇商圈",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "徐汇区",
+    "type": "文化中心",
+    "address": "徐汇区徐家汇",
+    "transport": "地铁1/9/11号线徐家汇站",
+    "fee": "免费",
+    "description": "上海重要的商业中心，有多个商场和文化设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "商业中心",
+      "购物",
+      "文化"
+    ],
+    "status": "auto",
+    "id": "上海徐家汇商圈"
+  },
+  {
+    "name": "上海静安寺",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "静安区",
+    "type": "文化中心",
+    "address": "静安区静安寺",
+    "transport": "地铁2/7号线静安寺站",
+    "fee": "收费",
+    "description": "上海著名的佛教寺庙，有古建筑和宗教活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "佛教寺庙",
+      "古建筑",
+      "宗教"
+    ],
+    "status": "auto",
+    "id": "上海静安寺"
+  },
+  {
+    "name": "上海城隍庙",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "黄浦区",
+    "type": "文化中心",
+    "address": "黄浦区方浜中路249号",
+    "transport": "地铁10号线豫园站",
+    "fee": "收费",
+    "description": "上海著名的道教寺庙，有古建筑和传统商业街。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "道教寺庙",
+      "古建筑",
+      "商业街"
+    ],
+    "status": "auto",
+    "id": "上海城隍庙"
+  },
+  {
+    "name": "上海豫园",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "黄浦区",
+    "type": "公园",
+    "address": "黄浦区豫园路100号",
+    "transport": "地铁10号线豫园站",
+    "fee": "收费",
+    "description": "上海著名的古典园林，有亭台楼阁和假山流水。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "古典园林",
+      "亭台楼阁",
+      "假山"
+    ],
+    "status": "auto",
+    "id": "上海豫园"
+  },
+  {
+    "name": "上海古猗园",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "嘉定区",
+    "type": "公园",
+    "address": "嘉定区南翔镇",
+    "transport": "地铁11号线南翔站",
+    "fee": "收费",
+    "description": "上海著名的古典园林，以猗猗绿竹闻名。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "古典园林",
+      "竹子",
+      "南翔"
+    ],
+    "status": "auto",
+    "id": "上海古猗园"
+  },
+  {
+    "name": "上海大观园",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "青浦区",
+    "type": "公园",
+    "address": "青浦区金商公路701号",
+    "transport": "自驾",
+    "fee": "收费",
+    "description": "以红楼梦为主题的古典园林，有大观园景区和淀山湖。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "红楼梦",
+      "古典园林",
+      "淀山湖"
+    ],
+    "status": "auto",
+    "id": "上海大观园"
+  },
+  {
+    "name": "上海朱家角古镇",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "青浦区",
+    "type": "文化中心",
+    "address": "青浦区朱家角镇",
+    "transport": "地铁17号线朱家角站",
+    "fee": "免费",
+    "description": "上海著名的水乡古镇，有小桥流水和传统建筑。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "水乡古镇",
+      "小桥流水",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "上海朱家角古镇"
+  },
+  {
+    "name": "上海枫泾古镇",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "金山区",
+    "type": "文化中心",
+    "address": "金山区枫泾镇",
+    "transport": "自驾",
+    "fee": "收费",
+    "description": "上海著名的水乡古镇，有传统建筑和特色美食。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "水乡古镇",
+      "传统建筑",
+      "美食"
+    ],
+    "status": "auto",
+    "id": "上海枫泾古镇"
+  },
+  {
+    "name": "上海七宝古镇",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "闵行区",
+    "type": "文化中心",
+    "address": "闵行区七宝镇",
+    "transport": "地铁9号线七宝站",
+    "fee": "免费",
+    "description": "上海著名的古镇，有传统建筑和特色小吃。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "古镇",
+      "传统建筑",
+      "小吃",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "上海七宝古镇"
+  },
+  {
+    "name": "上海田子坊",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "黄浦区",
+    "type": "文化中心",
+    "address": "黄浦区泰康路210弄",
+    "transport": "地铁9号线打浦桥站",
+    "fee": "免费",
+    "description": "上海文艺创意街区，有画廊、工作室、特色小店等。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "文艺创意",
+      "画廊",
+      "特色小店",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "上海田子坊"
+  },
+  {
+    "name": "上海新天地",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "黄浦区",
+    "type": "文化中心",
+    "address": "黄浦区太仓路181弄",
+    "transport": "地铁10号线新天地站",
+    "fee": "免费",
+    "description": "上海著名的休闲街区，有石库门建筑和现代商业。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "石库门",
+      "休闲",
+      "商业",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "上海新天地"
+  },
+  {
+    "name": "上海科技馆主馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "科技馆",
+    "address": "浦东新区世纪大道2000号",
+    "transport": "地铁2号线上海科技馆站",
+    "fee": "收费",
+    "description": "上海科技馆主馆，有多个主题展厅和互动体验。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "互动体验",
+      "科普",
+      "主题展厅"
+    ],
+    "status": "auto",
+    "id": "上海科技馆主馆"
+  },
+  {
+    "name": "上海东方明珠太空舱",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "文化中心",
+    "address": "浦东新区世纪大道1号",
+    "transport": "地铁2号线陆家嘴站",
+    "fee": "收费",
+    "description": "东方明珠塔的太空舱，可俯瞰上海全景。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "太空舱",
+      "俯瞰上海"
+    ],
+    "status": "auto",
+    "id": "上海东方明珠太空舱"
+  },
+  {
+    "name": "上海东方明珠悬空观光廊",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "文化中心",
+    "address": "浦东新区世纪大道1号",
+    "transport": "地铁2号线陆家嘴站",
+    "fee": "收费",
+    "description": "东方明珠塔的悬空观光廊，体验高空玻璃栈道。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "悬空廊",
+      "玻璃栈道",
+      "高空"
+    ],
+    "status": "auto",
+    "id": "上海东方明珠悬空观光廊"
+  },
+  {
+    "name": "上海中心大厦观光厅",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "文化中心",
+    "address": "浦东新区陆家嘴环路1000号",
+    "transport": "地铁2号线陆家嘴站",
+    "fee": "收费",
+    "description": "上海中心大厦118层观光厅，可俯瞰上海全貌。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "118层",
+      "俯瞰上海",
+      "最高建筑"
+    ],
+    "status": "auto",
+    "id": "上海中心大厦观光厅"
+  },
+  {
+    "name": "上海金茂大厦观光厅",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "文化中心",
+    "address": "浦东新区世纪大道88号",
+    "transport": "地铁2号线陆家嘴站",
+    "fee": "收费",
+    "description": "金茂大厦88层观光厅，可俯瞰上海全景。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "88层",
+      "俯瞰上海"
+    ],
+    "status": "auto",
+    "id": "上海金茂大厦观光厅"
+  },
+  {
+    "name": "上海环球金融中心观光厅",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "文化中心",
+    "address": "浦东新区世纪大道100号",
+    "transport": "地铁2号线陆家嘴站",
+    "fee": "收费",
+    "description": "环球金融中心观光厅，可俯瞰上海全景。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "观光",
+      "俯瞰上海"
+    ],
+    "status": "auto",
+    "id": "上海环球金融中心观光厅"
+  },
+  {
+    "name": "上海长风海洋世界",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "普陀区",
+    "type": "科普馆",
+    "address": "普陀区大渡河路451号",
+    "transport": "地铁15号线长风公园站",
+    "fee": "收费",
+    "description": "长风公园内的海洋世界，有白鲸表演和海底隧道。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "白鲸表演",
+      "海底隧道"
+    ],
+    "status": "auto",
+    "id": "上海长风海洋世界"
+  },
+  {
+    "name": "上海野生动物园车行区",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "公园",
+    "address": "浦东新区南六公路178号",
+    "transport": "地铁16号线野生动物园站",
+    "fee": "收费",
+    "description": "上海野生动物园的车行区，可自驾或坐观光车游览猛兽区。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "猛兽区",
+      "自驾",
+      "观光车"
+    ],
+    "status": "auto",
+    "id": "上海野生动物园车行区"
+  },
+  {
+    "name": "上海野生动物园步行区",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "公园",
+    "address": "浦东新区南六公路178号",
+    "transport": "地铁16号线野生动物园站",
+    "fee": "收费",
+    "description": "上海野生动物园的步行区，可步行观赏和投喂动物。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "步行观赏",
+      "投喂动物"
+    ],
+    "status": "auto",
+    "id": "上海野生动物园步行区"
+  },
+  {
+    "name": "广州图书馆",
+    "source": "gzlib",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "图书馆",
+    "address": "天河区珠江东路4号",
+    "transport": "地铁3/APM线大剧院站",
+    "fee": "免费",
+    "description": "广州图书馆是位于广州的图书馆，主打阅读推广等活动。场馆免费开放（部分特展可能另行收费），地址位于天河区珠江东路4号；交通：地铁3/APM线大剧院站。建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "阅读推广"
+    ],
+    "status": "curated",
+    "id": "广州图书馆"
+  },
+  {
+    "name": "广东科学中心",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "番禺区",
+    "type": "科技馆",
+    "address": "番禺区大学城科普路168号",
+    "transport": "地铁4号线大学城北站",
+    "fee": "收费",
+    "description": "世界最大的科技馆/科学中心，室内遛娃宝藏地，有儿童天地、实验与发现馆以及太空主题展。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "儿童天地",
+      "太空主题",
+      "互动体验",
+      "科普教育"
+    ],
+    "status": "auto",
+    "id": "广东科学中心"
+  },
+  {
+    "name": "广州青少年科技馆",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "科技馆",
+    "address": "越秀区童心路西胜街42号",
+    "transport": "地铁2号线越秀公园站",
+    "fee": "免费",
+    "description": "专为青少年设计的科技馆，有机器人、航模、编程等互动体验，定期举办科技讲座和比赛。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "机器人",
+      "编程",
+      "科技讲座",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州青少年科技馆"
+  },
+  {
+    "name": "广州少年儿童图书馆",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "图书馆",
+    "address": "越秀区中山四路42号",
+    "transport": "地铁1号线农讲所站",
+    "fee": "免费",
+    "description": "专为少年儿童服务的公共图书馆，有丰富的儿童读物，定期举办绘本故事会、阅读推广等活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "儿童阅读",
+      "绘本故事",
+      "阅读推广"
+    ],
+    "status": "auto",
+    "id": "广州少年儿童图书馆"
+  },
+  {
+    "name": "广州地铁博物馆",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "海珠区",
+    "type": "博物馆",
+    "address": "海珠区新港东路万胜围地铁站A出口",
+    "transport": "地铁8号线万胜围站",
+    "fee": "免费",
+    "description": "展示广州地铁发展历程，有各种地铁模型、模拟驾驶设备、互动游戏，孩子们可以体验模拟驾驶。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "地铁模型",
+      "模拟驾驶",
+      "互动游戏",
+      "科普"
+    ],
+    "status": "auto",
+    "id": "广州地铁博物馆"
+  },
+  {
+    "name": "广州市儿童公园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "白云区",
+    "type": "公园",
+    "address": "白云区齐心路61号",
+    "transport": "地铁2号线白云公园站",
+    "fee": "免费",
+    "description": "专为儿童设计的主题公园，有海盗船、旋转木马、淘气堡等设施，还有科普区和儿童剧场。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "儿童游乐",
+      "海盗船",
+      "科普区",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州市儿童公园"
+  },
+  {
+    "name": "广州动物园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "公园",
+    "address": "越秀区先烈中路120号",
+    "transport": "地铁5号线动物园站",
+    "fee": "收费",
+    "description": "华南地区最大的动物园，有憨态可掬的大熊猫、威风凛凛的华南虎，还有各种珍稀动物。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "大熊猫",
+      "华南虎",
+      "珍稀动物",
+      "亲子"
+    ],
+    "status": "auto",
+    "id": "广州动物园"
+  },
+  {
+    "name": "广州海洋馆",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "科普馆",
+    "address": "越秀区先烈中路120号广州动物园内",
+    "transport": "地铁5号线动物园站",
+    "fee": "收费",
+    "description": "广州动物园内的大型海洋馆，有360°海底隧道、珊瑚世界、水母幻境等，还有海洋生物表演。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "海底隧道",
+      "珊瑚世界",
+      "水母",
+      "表演"
+    ],
+    "status": "auto",
+    "id": "广州海洋馆"
+  },
+  {
+    "name": "正佳极地海洋世界",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "科普馆",
+    "address": "天河区天河路228号正佳广场",
+    "transport": "地铁3号线体育西路站",
+    "fee": "收费",
+    "description": "室内海洋馆，拥有白鲸、企鹅表演以及海底隧道观赏区，适合全年龄段家庭游玩。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "白鲸",
+      "企鹅",
+      "海底隧道",
+      "表演"
+    ],
+    "status": "auto",
+    "id": "正佳极地海洋世界"
+  },
+  {
+    "name": "正佳雨林生态植物园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "公园",
+    "address": "天河区天河路228号正佳广场7层",
+    "transport": "地铁3号线体育西路站",
+    "fee": "收费",
+    "description": "模拟热带雨林生态环境，种植大量热带植物，还有鹦鹉、蜥蜴、水豚等小动物，可体验丛林天空步道。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "热带雨林",
+      "小动物",
+      "天空步道",
+      "生态"
+    ],
+    "status": "auto",
+    "id": "正佳雨林生态植物园"
+  },
+  {
+    "name": "正佳自然科学博物馆",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "博物馆",
+    "address": "天河区天河路228号正佳广场6楼",
+    "transport": "地铁3号线体育西路站",
+    "fee": "收费",
+    "description": "馆内有8个展区，大量化石、标本、模型及多媒体展示，恐龙化石展示区深受孩子们喜爱。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "恐龙化石",
+      "标本",
+      "多媒体",
+      "自然科学"
+    ],
+    "status": "auto",
+    "id": "正佳自然科学博物馆"
+  },
+  {
+    "name": "广州融创文旅城",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "花都区",
+    "type": "公园",
+    "address": "花都区凤凰北路78号",
+    "transport": "地铁9号线花城路站",
+    "fee": "收费",
+    "description": "集乐园、雪世界、水世界、体育世界于一体，冰雪乐园让孩子在广州也能体验滑雪的乐趣。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "雪世界",
+      "水世界",
+      "滑雪",
+      "亲子"
+    ],
+    "status": "auto",
+    "id": "广州融创文旅城"
+  },
+  {
+    "name": "永庆坊",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "荔湾区",
+    "type": "文化中心",
+    "address": "荔湾区恩宁路99号",
+    "transport": "地铁1号线黄沙站",
+    "fee": "免费",
+    "description": "老广州的文化名片，可参观粤剧艺术博物馆，欣赏传统建筑，体验手工制作，感受老广州风情。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "粤剧艺术",
+      "传统建筑",
+      "手工体验",
+      "广府文化"
+    ],
+    "status": "auto",
+    "id": "永庆坊"
+  },
+  {
+    "name": "陈家祠",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "荔湾区",
+    "type": "博物馆",
+    "address": "荔湾区中山七路恩龙里34号",
+    "transport": "地铁1号线陈家祠站",
+    "fee": "收费",
+    "description": "岭南建筑艺术的瑰宝，精美的木雕、石雕、砖雕让人叹为观止，可参加亲子导览活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "岭南建筑",
+      "木雕石雕",
+      "砖雕",
+      "传统文化"
+    ],
+    "status": "auto",
+    "id": "陈家祠"
+  },
+  {
+    "name": "岭南印象园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "番禺区",
+    "type": "公园",
+    "address": "番禺区大学城外环西路",
+    "transport": "地铁4号线大学城南站",
+    "fee": "收费",
+    "description": "体验岭南传统文化的绝佳场所，有广彩、广绣、醒狮等传统手工艺展示和体验活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "岭南文化",
+      "广彩广绣",
+      "醒狮",
+      "手工艺"
+    ],
+    "status": "auto",
+    "id": "岭南印象园"
+  },
+  {
+    "name": "海珠国家湿地公园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "海珠区",
+    "type": "公园",
+    "address": "海珠区新滘中路",
+    "transport": "地铁3号线大塘站",
+    "fee": "收费",
+    "description": "可以进行观鸟活动和参加自然教育课程，春天时还会举办花展，适合亲近自然。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "观鸟",
+      "自然教育",
+      "花展",
+      "湿地"
+    ],
+    "status": "auto",
+    "id": "海珠国家湿地公园"
+  },
+  {
+    "name": "华南植物园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "公园",
+    "address": "天河区兴科路723号",
+    "transport": "地铁6号线植物园站",
+    "fee": "收费",
+    "description": "让孩子认识各种奇花异草的绝佳场所，温室群景区、龙洞琪林都是拍照打卡点，还能参加植物科普活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "温室群",
+      "植物科普",
+      "奇花异草",
+      "拍照"
+    ],
+    "status": "auto",
+    "id": "华南植物园"
+  },
+  {
+    "name": "白云山",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "白云区",
+    "type": "公园",
+    "address": "白云区广园中路801号",
+    "transport": "地铁2号线白云公园站",
+    "fee": "收费",
+    "description": "登高望远的好去处，可带孩子走轻松路线，沿途欣赏四季花海，山顶还能俯瞰广州全景。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "云台花园",
+      "摩星岭",
+      "四季花海",
+      "登高"
+    ],
+    "status": "auto",
+    "id": "白云山"
+  },
+  {
+    "name": "大夫山森林公园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "番禺区",
+    "type": "公园",
+    "address": "番禺区禺山西路668号",
+    "transport": "地铁3号线汉溪长隆站",
+    "fee": "免费",
+    "description": "广州绿肺之一，租辆单车骑行环湖，或者在草坪上野餐放风筝，园区还有儿童游乐区。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "骑行",
+      "野餐",
+      "儿童游乐",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "大夫山森林公园"
+  },
+  {
+    "name": "海鸥岛",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "番禺区",
+    "type": "公园",
+    "address": "番禺区石楼镇",
+    "transport": "地铁4号线石碁站",
+    "fee": "免费",
+    "description": "珠江入海口湿地，骑行绿道、采摘农场、沙滩露营、红树林观鸟，日落时分骑行最美。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "湿地",
+      "骑行",
+      "观鸟",
+      "露营"
+    ],
+    "status": "auto",
+    "id": "海鸥岛"
+  },
+  {
+    "name": "广州新儿童活动中心",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "白云区",
+    "type": "青少年宫",
+    "address": "白云区云城东路509号",
+    "transport": "地铁2号线白云公园站",
+    "fee": "免费",
+    "description": "集科技、自然美学、广府文化科普于一体，有VR项目体验、互动游戏、科普展览等。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "VR体验",
+      "互动游戏",
+      "广府文化",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州新儿童活动中心"
+  },
+  {
+    "name": "广州开发区科技馆",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "黄埔区",
+    "type": "科技馆",
+    "address": "黄埔区萝岗街道萝平路与香雪七路交汇处",
+    "transport": "地铁6号线香雪站",
+    "fee": "免费",
+    "description": "黄埔区科技馆，提供科技互动体验和科普教育活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "科技互动",
+      "科普教育",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州开发区科技馆"
+  },
+  {
+    "name": "广州艺术博物院",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "美术馆",
+    "address": "越秀区麓湖路13号",
+    "transport": "地铁5号线小北站",
+    "fee": "免费",
+    "description": "展示古今中外艺术作品，有岭南画派作品、历代书画等展览，适合艺术启蒙。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "艺术展览",
+      "岭南画派",
+      "书画",
+      "艺术启蒙"
+    ],
+    "status": "auto",
+    "id": "广州艺术博物院"
+  },
+  {
+    "name": "南越王博物院",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "博物馆",
+    "address": "越秀区解放北路867号",
+    "transport": "地铁2号线越秀公园站",
+    "fee": "免费",
+    "description": "展示南越王墓出土文物，包括金缕玉衣、丝缕玉衣等珍贵文物，了解南越国历史。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "南越王墓",
+      "金缕玉衣",
+      "历史文物"
+    ],
+    "status": "auto",
+    "id": "南越王博物院"
+  },
+  {
+    "name": "广州市文化馆新馆",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "海珠区",
+    "type": "文化中心",
+    "address": "海珠区新滘中路288号",
+    "transport": "地铁3号线大塘站",
+    "fee": "免费",
+    "description": "占地面积全国居首的文化馆，融合汉唐风格与岭南风情，含翰墨园、广绣园等多个主题园区。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "岭南园林",
+      "汉唐风格",
+      "亲子文化",
+      "拍照"
+    ],
+    "status": "auto",
+    "id": "广州市文化馆新馆"
+  },
+  {
+    "name": "广州大剧院",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "演出场馆",
+    "address": "天河区珠江新城珠江西路1号",
+    "transport": "地铁3号线大剧院站",
+    "fee": "收费",
+    "description": "广州标志性建筑，举办歌剧、音乐剧、音乐会等演出。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "建筑设计",
+      "歌剧",
+      "音乐会"
+    ],
+    "status": "auto",
+    "id": "广州大剧院"
+  },
+  {
+    "name": "广州塔",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "海珠区",
+    "type": "文化中心",
+    "address": "海珠区阅江西路222号",
+    "transport": "地铁3号线广州塔站",
+    "fee": "收费",
+    "description": "广州地标性建筑，可登塔俯瞰广州全景，有摩天轮、极速云霄等项目。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "登高观光",
+      "摩天轮",
+      "地标"
+    ],
+    "status": "auto",
+    "id": "广州塔"
+  },
+  {
+    "name": "广州国际金融城",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "文化中心",
+    "address": "天河区黄埔大道",
+    "transport": "地铁5号线科韵路站",
+    "fee": "免费",
+    "description": "广州新城区，有现代化建筑和城市景观，适合拍照打卡。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "现代化",
+      "城市景观",
+      "拍照"
+    ],
+    "status": "auto",
+    "id": "广州国际金融城"
+  },
+  {
+    "name": "广州北京路步行街",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "文化中心",
+    "address": "越秀区北京路",
+    "transport": "地铁1号线公园前站",
+    "fee": "免费",
+    "description": "广州著名的商业步行街，有历史文化景点和购物美食。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "购物",
+      "美食",
+      "历史文化"
+    ],
+    "status": "auto",
+    "id": "广州北京路步行街"
+  },
+  {
+    "name": "广州上下九步行街",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "荔湾区",
+    "type": "文化中心",
+    "address": "荔湾区上下九路",
+    "transport": "地铁1号线长寿路站",
+    "fee": "免费",
+    "description": "广州传统商业步行街，有西关风情和特色小吃。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "西关风情",
+      "特色小吃",
+      "购物"
+    ],
+    "status": "auto",
+    "id": "广州上下九步行街"
+  },
+  {
+    "name": "广州天河城",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "文化中心",
+    "address": "天河区天河路208号",
+    "transport": "地铁3号线体育西路站",
+    "fee": "免费",
+    "description": "广州大型购物中心，有购物、餐饮、娱乐等设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "购物",
+      "餐饮",
+      "娱乐"
+    ],
+    "status": "auto",
+    "id": "广州天河城"
+  },
+  {
+    "name": "广州太古汇",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "文化中心",
+    "address": "天河区天河路383号",
+    "transport": "地铁3号线石牌桥站",
+    "fee": "免费",
+    "description": "高端购物中心，有奢侈品品牌和特色餐饮。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "高端购物",
+      "奢侈品",
+      "餐饮"
+    ],
+    "status": "auto",
+    "id": "广州太古汇"
+  },
+  {
+    "name": "广州正佳广场",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "文化中心",
+    "address": "天河区天河路228号",
+    "transport": "地铁3号线体育西路站",
+    "fee": "免费",
+    "description": "大型商业综合体，有海洋世界、雨林植物园、自然科学博物馆等。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "商业综合体",
+      "海洋世界",
+      "博物馆"
+    ],
+    "status": "auto",
+    "id": "广州正佳广场"
+  },
+  {
+    "name": "广州万菱汇",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "文化中心",
+    "address": "天河区天河路230号",
+    "transport": "地铁3号线石牌桥站",
+    "fee": "免费",
+    "description": "购物中心，有时尚品牌和特色餐饮。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "时尚购物",
+      "餐饮"
+    ],
+    "status": "auto",
+    "id": "广州万菱汇"
+  },
+  {
+    "name": "广州凯德广场",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "白云区",
+    "type": "文化中心",
+    "address": "白云区云城西路890号",
+    "transport": "地铁2号线白云公园站",
+    "fee": "免费",
+    "description": "白云区大型购物中心，有购物、餐饮、娱乐等设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "购物",
+      "餐饮",
+      "白云区"
+    ],
+    "status": "auto",
+    "id": "广州凯德广场"
+  },
+  {
+    "name": "广州白云万达广场",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "白云区",
+    "type": "文化中心",
+    "address": "白云区云城东路501号",
+    "transport": "地铁2号线飞翔公园站",
+    "fee": "免费",
+    "description": "大型商业综合体，有购物、餐饮、影院等设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "购物",
+      "餐饮",
+      "影院"
+    ],
+    "status": "auto",
+    "id": "广州白云万达广场"
+  },
+  {
+    "name": "广州越秀公园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "公园",
+    "address": "越秀区解放北路960号",
+    "transport": "地铁2号线越秀公园站",
+    "fee": "免费",
+    "description": "广州最大的综合性公园，有五羊雕像、镇海楼、金印游乐场等景点。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "五羊雕像",
+      "镇海楼",
+      "金印游乐场",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州越秀公园"
+  },
+  {
+    "name": "广州流花湖公园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "公园",
+    "address": "越秀区流花路100号",
+    "transport": "地铁2号线越秀公园站",
+    "fee": "免费",
+    "description": "以湖景为特色的公园，有流花湖、玫瑰园等景点，环境优美。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "湖景",
+      "玫瑰园",
+      "环境优美",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州流花湖公园"
+  },
+  {
+    "name": "广州海珠湖公园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "海珠区",
+    "type": "公园",
+    "address": "海珠区新滘中路",
+    "transport": "地铁3号线大塘站",
+    "fee": "免费",
+    "description": "海珠湿地公园内的湖景公园，有环湖步道和自然景观。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "湖景",
+      "环湖步道",
+      "自然",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州海珠湖公园"
+  },
+  {
+    "name": "广州天河公园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "公园",
+    "address": "天河区中山大道西270号",
+    "transport": "地铁21号线天河公园站",
+    "fee": "免费",
+    "description": "天河区大型公园，有湖景、草坪、游乐设施，适合亲子游玩。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "湖景",
+      "草坪",
+      "游乐设施",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州天河公园"
+  },
+  {
+    "name": "广州珠江公园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "公园",
+    "address": "天河区金穗路",
+    "transport": "地铁3号线体育西路站",
+    "fee": "免费",
+    "description": "珠江新城内的公园，有草坪、水景、雕塑，环境优美。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "草坪",
+      "水景",
+      "环境优美",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州珠江公园"
+  },
+  {
+    "name": "广州麓湖公园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "公园",
+    "address": "越秀区麓湖路11号",
+    "transport": "公交10路",
+    "fee": "免费",
+    "description": "位于白云山脚下的公园，有湖景和自然景观，环境清幽。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "湖景",
+      "白云山",
+      "清幽",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州麓湖公园"
+  },
+  {
+    "name": "广州东山湖公园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "公园",
+    "address": "越秀区东湖路123号",
+    "transport": "地铁6号线东湖站",
+    "fee": "免费",
+    "description": "位于东山的公园，有湖景和亭台楼阁，适合休闲散步。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "湖景",
+      "亭台楼阁",
+      "休闲",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州东山湖公园"
+  },
+  {
+    "name": "广州二沙岛",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "公园",
+    "address": "越秀区二沙岛",
+    "transport": "地铁6号线东湖站",
+    "fee": "免费",
+    "description": "珠江中的小岛，有大草坪、艺术公园、体育公园等，是广州塔最佳拍摄点。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "大草坪",
+      "广州塔拍摄",
+      "艺术公园",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州二沙岛"
+  },
+  {
+    "name": "广州沙面岛",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "荔湾区",
+    "type": "文化中心",
+    "address": "荔湾区沙面南街",
+    "transport": "地铁1号线黄沙站",
+    "fee": "免费",
+    "description": "珠江中的小岛，有欧式建筑和领事馆旧址，适合拍照打卡。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "欧式建筑",
+      "领事馆",
+      "拍照",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州沙面岛"
+  },
+  {
+    "name": "广州长隆野生动物世界",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "番禺区",
+    "type": "公园",
+    "address": "番禺区大石镇",
+    "transport": "地铁3号线汉溪长隆站",
+    "fee": "收费",
+    "description": "全球最大的动物园区之一，可以乘坐小火车或自驾游，近距离观赏野生动物。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "野生动物",
+      "小火车",
+      "自驾"
+    ],
+    "status": "auto",
+    "id": "广州长隆野生动物世界"
+  },
+  {
+    "name": "广州长隆欢乐世界",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "番禺区",
+    "type": "公园",
+    "address": "番禺区大石镇",
+    "transport": "地铁3号线汉溪长隆站",
+    "fee": "收费",
+    "description": "大型主题乐园，有刺激项目和儿童区，适合全年龄段游玩。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "主题乐园",
+      "刺激项目",
+      "儿童区"
+    ],
+    "status": "auto",
+    "id": "广州长隆欢乐世界"
+  },
+  {
+    "name": "广州长隆水上乐园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "番禺区",
+    "type": "公园",
+    "address": "番禺区大石镇",
+    "transport": "地铁3号线汉溪长隆站",
+    "fee": "收费",
+    "description": "大型水上乐园，有各种滑道、造浪池、漂流河等，夏季玩水好去处。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "水上乐园",
+      "滑道",
+      "造浪池"
+    ],
+    "status": "auto",
+    "id": "广州长隆水上乐园"
+  },
+  {
+    "name": "广州长隆飞鸟乐园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "番禺区",
+    "type": "公园",
+    "address": "番禺区大石镇",
+    "transport": "地铁3号线汉溪长隆站",
+    "fee": "收费",
+    "description": "以鸟类为主题的乐园，有各种珍稀鸟类和表演。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "鸟类",
+      "表演",
+      "珍稀动物"
+    ],
+    "status": "auto",
+    "id": "广州长隆飞鸟乐园"
+  },
+  {
+    "name": "广州融创雪世界",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "花都区",
+    "type": "公园",
+    "address": "花都区凤凰北路78号",
+    "transport": "地铁9号线花城路站",
+    "fee": "收费",
+    "description": "华南地区最大的室内滑雪场，一年四季都可以滑雪。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "室内滑雪",
+      "四季滑雪"
+    ],
+    "status": "auto",
+    "id": "广州融创雪世界"
+  },
+  {
+    "name": "广州融创水世界",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "花都区",
+    "type": "公园",
+    "address": "花都区凤凰北路78号",
+    "transport": "地铁9号线花城路站",
+    "fee": "收费",
+    "description": "四季恒温的室内水世界，有各种水上项目和儿童戏水区。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "室内水世界",
+      "四季恒温",
+      "儿童戏水"
+    ],
+    "status": "auto",
+    "id": "广州融创水世界"
+  },
+  {
+    "name": "广州融创体育世界",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "花都区",
+    "type": "公园",
+    "address": "花都区凤凰北路78号",
+    "transport": "地铁9号线花城路站",
+    "fee": "收费",
+    "description": "大型室内体育乐园，有各种运动项目和娱乐设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "体育乐园",
+      "运动项目"
+    ],
+    "status": "auto",
+    "id": "广州融创体育世界"
+  },
+  {
+    "name": "广州花都湖公园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "花都区",
+    "type": "公园",
+    "address": "花都区商业大道",
+    "transport": "地铁9号线花果山公园站",
+    "fee": "免费",
+    "description": "花都区大型公园，有湖景和绿道，适合骑行和散步。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "湖景",
+      "绿道",
+      "骑行",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州花都湖公园"
+  },
+  {
+    "name": "广州增城白水寨",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "增城区",
+    "type": "公园",
+    "address": "增城区派潭镇",
+    "transport": "自驾",
+    "fee": "收费",
+    "description": "有落差428.5米的白水仙瀑，是广东最大的瀑布，适合登山观景。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "瀑布",
+      "登山",
+      "观景"
+    ],
+    "status": "auto",
+    "id": "广州增城白水寨"
+  },
+  {
+    "name": "广州从化温泉",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "从化区",
+    "type": "公园",
+    "address": "从化区温泉镇",
+    "transport": "自驾",
+    "fee": "收费",
+    "description": "著名的温泉度假区，有各种温泉酒店和度假村。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "温泉",
+      "度假"
+    ],
+    "status": "auto",
+    "id": "广州从化温泉"
+  },
+  {
+    "name": "广州从化溪头村",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "从化区",
+    "type": "公园",
+    "address": "从化区良口镇",
+    "transport": "自驾",
+    "fee": "免费",
+    "description": "广州最美乡村之一，有溪流、竹林、田园风光，适合亲子游。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "乡村",
+      "溪流",
+      "田园风光",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州从化溪头村"
+  },
+  {
+    "name": "广州南沙湿地公园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "南沙区",
+    "type": "公园",
+    "address": "南沙区万顷沙镇",
+    "transport": "自驾",
+    "fee": "收费",
+    "description": "大型湿地公园，有红树林、芦苇荡、候鸟栖息地，适合观鸟。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "湿地",
+      "红树林",
+      "观鸟"
+    ],
+    "status": "auto",
+    "id": "广州南沙湿地公园"
+  },
+  {
+    "name": "广州南沙天后宫",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "南沙区",
+    "type": "文化中心",
+    "address": "南沙区大角山东南麓",
+    "transport": "自驾",
+    "fee": "收费",
+    "description": "东南亚最大的妈祖庙，有古建筑和海景，适合祈福和观光。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "妈祖庙",
+      "古建筑",
+      "海景"
+    ],
+    "status": "auto",
+    "id": "广州南沙天后宫"
+  },
+  {
+    "name": "广州黄埔军校旧址",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "黄埔区",
+    "type": "博物馆",
+    "address": "黄埔区长洲岛",
+    "transport": "公交383路",
+    "fee": "免费",
+    "description": "中国近代著名军事院校旧址，展示军校历史和文物。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "军校历史",
+      "文物",
+      "红色旅游",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州黄埔军校旧址"
+  },
+  {
+    "name": "广州南海神庙",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "黄埔区",
+    "type": "文化中心",
+    "address": "黄埔区庙头村",
+    "transport": "地铁13号线夏园站",
+    "fee": "收费",
+    "description": "中国古代海上丝绸之路的起点，有古建筑和庙会活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "海上丝绸之路",
+      "古建筑",
+      "庙会"
+    ],
+    "status": "auto",
+    "id": "广州南海神庙"
+  },
+  {
+    "name": "广州南越王宫博物馆",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "博物馆",
+    "address": "越秀区中山四路316号",
+    "transport": "地铁1号线农讲所站",
+    "fee": "免费",
+    "description": "展示南越王宫遗址和文物，了解南越国历史。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "王宫遗址",
+      "南越国",
+      "文物",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州南越王宫博物馆"
+  },
+  {
+    "name": "广州北京路千年古道遗址",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "博物馆",
+    "address": "越秀区北京路",
+    "transport": "地铁1号线公园前站",
+    "fee": "免费",
+    "description": "北京路地下的千年古道遗址，展示广州历史变迁。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "古道遗址",
+      "历史变迁",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州北京路千年古道遗址"
+  },
+  {
+    "name": "广州粤剧艺术博物馆",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "荔湾区",
+    "type": "博物馆",
+    "address": "荔湾区恩宁路127号",
+    "transport": "地铁1号线黄沙站",
+    "fee": "免费",
+    "description": "展示粤剧艺术和历史，有粤剧表演和展览。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "粤剧",
+      "表演",
+      "历史",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州粤剧艺术博物馆"
+  },
+  {
+    "name": "广州三二九起义指挥部旧址",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "博物馆",
+    "address": "越秀区越华路116号",
+    "transport": "地铁1号线公园前站",
+    "fee": "免费",
+    "description": "辛亥革命重要历史遗址，展示起义历史和文物。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "辛亥革命",
+      "历史遗址",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州三二九起义指挥部旧址"
+  },
+  {
+    "name": "广州起义烈士陵园",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "公园",
+    "address": "越秀区中山三路",
+    "transport": "地铁1号线烈士陵园站",
+    "fee": "免费",
+    "description": "纪念广州起义的烈士陵园，有纪念碑、纪念馆等。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "烈士陵园",
+      "纪念",
+      "红色旅游",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州起义烈士陵园"
+  },
+  {
+    "name": "广州鲁迅纪念馆",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "博物馆",
+    "address": "越秀区文明路215号",
+    "transport": "地铁1号线农讲所站",
+    "fee": "免费",
+    "description": "展示鲁迅先生在广州的生活和工作，有文物和文献。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "鲁迅",
+      "文物",
+      "文献",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州鲁迅纪念馆"
+  },
+  {
+    "name": "广州近代史博物馆",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "博物馆",
+    "address": "越秀区陵园西路2号",
+    "transport": "地铁1号线烈士陵园站",
+    "fee": "免费",
+    "description": "展示广州近代史，有文物和历史资料。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "近代史",
+      "文物",
+      "历史资料",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州近代史博物馆"
+  },
+  {
+    "name": "广州农民运动讲习所旧址",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "博物馆",
+    "address": "越秀区中山四路42号",
+    "transport": "地铁1号线农讲所站",
+    "fee": "免费",
+    "description": "第一次国内革命战争时期培养农民运动干部的学校旧址。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "农民运动",
+      "革命历史",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州农民运动讲习所旧址"
+  },
+  {
+    "name": "广州南越王墓博物馆",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "博物馆",
+    "address": "越秀区解放北路867号",
+    "transport": "地铁2号线越秀公园站",
+    "fee": "免费",
+    "description": "展示南越王墓出土文物，包括金缕玉衣等珍贵文物。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "南越王墓",
+      "金缕玉衣",
+      "文物",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "广州南越王墓博物馆"
+  },
+  {
+    "name": "广州北京路天河城",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "越秀区",
+    "type": "文化中心",
+    "address": "越秀区北京路",
+    "transport": "地铁1号线公园前站",
+    "fee": "免费",
+    "description": "北京路商圈的购物中心，有购物、餐饮等设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "购物",
+      "餐饮",
+      "北京路"
+    ],
+    "status": "auto",
+    "id": "广州北京路天河城"
+  },
+  {
+    "name": "广州天河城百货",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "文化中心",
+    "address": "天河区天河路208号",
+    "transport": "地铁3号线体育西路站",
+    "fee": "免费",
+    "description": "天河区的大型百货商场，有购物、餐饮等设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "购物",
+      "餐饮"
+    ],
+    "status": "auto",
+    "id": "广州天河城百货"
+  },
+  {
+    "name": "广州太古汇商场",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "文化中心",
+    "address": "天河区天河路383号",
+    "transport": "地铁3号线石牌桥站",
+    "fee": "免费",
+    "description": "高端购物中心，有奢侈品品牌和特色餐饮。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "高端购物",
+      "奢侈品"
+    ],
+    "status": "auto",
+    "id": "广州太古汇商场"
+  },
+  {
+    "name": "广州维多利广场",
+    "source": "广州本地宝",
+    "city": "guangzhou",
+    "district": "天河区",
+    "type": "文化中心",
+    "address": "天河区体育西路103号",
+    "transport": "地铁3号线体育西路站",
+    "fee": "免费",
+    "description": "天河商圈的购物中心，有购物、餐饮等设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "购物",
+      "餐饮"
+    ],
+    "status": "auto",
+    "id": "广州维多利广场"
+  },
+  {
+    "name": "深圳少年儿童图书馆",
+    "source": "sz_children_lib",
+    "city": "shenzhen",
+    "district": "福田区",
+    "type": "图书馆",
+    "address": "福田区红荔路1011号",
+    "transport": "地铁3号线通新岭站",
+    "fee": "免费",
+    "description": "专为少年儿童服务的公共图书馆，定期举办绘本故事会、阅读推广等活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "儿童阅读",
+      "绘本故事",
+      "暑期活动"
+    ],
+    "status": "curated",
+    "id": "深圳少年儿童图书馆"
+  },
+  {
+    "name": "深圳滨海艺术中心",
+    "source": "szbo",
+    "city": "shenzhen",
+    "district": "宝安区",
+    "type": "演出场馆",
+    "address": "宝安区宝兴路8号",
+    "transport": "地铁5号线宝华站",
+    "fee": "收费",
+    "description": "宝安滨海文化公园内的大型演艺中心，定期举办音乐会、音乐剧等演出。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "滨海演艺",
+      "音乐剧",
+      "交响乐"
+    ],
+    "status": "curated",
+    "id": "深圳滨海艺术中心"
+  },
+  {
+    "name": "深圳音乐厅",
+    "source": "szconcert",
+    "city": "shenzhen",
+    "district": "福田区",
+    "type": "演出场馆",
+    "address": "福田区福中一路2016号",
+    "transport": "地铁3/4号线少年宫站",
+    "fee": "收费",
+    "description": "深圳专业音乐演出场馆，定期举办交响乐、室内乐等音乐会。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "古典音乐",
+      "交响乐"
+    ],
+    "status": "curated",
+    "id": "深圳音乐厅"
+  },
+  {
+    "name": "深圳市当代艺术与城市规划馆",
+    "source": "szmocap",
+    "city": "shenzhen",
+    "district": "福田区",
+    "type": "美术馆",
+    "address": "福田区福中路184号",
+    "transport": "地铁3/4号线少年宫站",
+    "fee": "免费",
+    "description": "集当代艺术展览与城市规划展示于一体的综合性场馆。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "当代艺术",
+      "城市规划"
+    ],
+    "status": "curated",
+    "id": "深圳市当代艺术与城市规划馆"
+  },
+  {
+    "name": "深圳市体育中心",
+    "source": "szsports",
+    "city": "shenzhen",
+    "district": "福田区",
+    "type": "体育中心",
+    "address": "福田区笋岗西路",
+    "transport": "地铁7号线黄木岗站",
+    "fee": "收费",
+    "description": "深圳市级体育中心，含体育馆、游泳馆等设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "体育赛事",
+      "运动健身"
+    ],
+    "status": "curated",
+    "id": "深圳市体育中心"
+  },
+  {
+    "name": "深圳市文化馆",
+    "source": "szmassart",
+    "city": "shenzhen",
+    "district": "福田区",
+    "type": "文化馆",
+    "address": "福田区燕南路",
+    "transport": "地铁2号线燕南站",
+    "fee": "免费",
+    "description": "深圳市级文化馆，举办各类公益文化活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "公益文化",
+      "艺术培训"
+    ],
+    "status": "curated",
+    "id": "深圳市文化馆"
+  },
+  {
+    "name": "深圳自然博物馆",
+    "source": "sznm",
+    "city": "shenzhen",
+    "district": "坪山区",
+    "type": "博物馆",
+    "address": "坪山区石井街道",
+    "transport": "地铁16号线",
+    "fee": "免费",
+    "description": "深圳新建自然博物馆，展示自然历史、生态环境等内容。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "自然科学",
+      "生态环境"
+    ],
+    "status": "curated",
+    "id": "深圳自然博物馆"
+  },
+  {
+    "name": "南山图书馆",
+    "source": "nslib",
+    "city": "shenzhen",
+    "district": "南山区",
+    "type": "图书馆",
+    "address": "南山区常兴路176号",
+    "transport": "地铁1号线桃园站",
+    "fee": "免费",
+    "description": "南山区公共图书馆，定期举办阅读推广、讲座等活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "阅读推广",
+      "社区文化"
+    ],
+    "status": "curated",
+    "id": "南山图书馆"
+  },
+  {
+    "name": "南山博物馆",
+    "source": "nsmuseum",
+    "city": "shenzhen",
+    "district": "南山区",
+    "type": "博物馆",
+    "address": "南山区南山大道2093号",
+    "transport": "地铁12号线南头古城站",
+    "fee": "免费",
+    "description": "南山区综合性博物馆，常设古代南山、近代南山展览，定期举办特展。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "南山历史",
+      "特色特展"
+    ],
+    "status": "curated",
+    "id": "南山博物馆"
+  },
+  {
+    "name": "南山区文化馆",
+    "source": "nswhg",
+    "city": "shenzhen",
+    "district": "南山区",
+    "type": "文化馆",
+    "address": "南山区",
+    "transport": "",
+    "fee": "免费",
+    "description": "南山区文化馆，举办公益文化培训、演出等活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "公益培训",
+      "群众文化"
+    ],
+    "status": "curated",
+    "id": "南山区文化馆"
+  },
+  {
+    "name": "南山区青少年活动中心",
+    "source": "nsqsng",
+    "city": "shenzhen",
+    "district": "南山区",
+    "type": "青少年宫",
+    "address": "南山区",
+    "transport": "",
+    "fee": "免费",
+    "description": "南山区青少年校外活动场所，开展各类兴趣培训。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "青少年培训",
+      "兴趣课程"
+    ],
+    "status": "curated",
+    "id": "南山区青少年活动中心"
+  },
+  {
+    "name": "南山安全教育体验馆",
+    "source": "nsaqjy",
+    "city": "shenzhen",
+    "district": "南山区",
+    "type": "科普馆",
+    "address": "南山区",
+    "transport": "",
+    "fee": "免费需预约",
+    "description": "安全主题沉浸式体验展，含消防、交通、自然灾害等互动体验区。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "安全教育",
+      "互动体验"
+    ],
+    "status": "curated",
+    "id": "南山安全教育体验馆"
+  },
+  {
+    "name": "蛇口海洋科普馆",
+    "source": "skhykpg",
+    "city": "shenzhen",
+    "district": "南山区",
+    "type": "科普馆",
+    "address": "南山区蛇口",
+    "transport": "地铁2号线蛇口港站",
+    "fee": "免费",
+    "description": "蛇口海洋科普馆，展示海洋生物标本、珊瑚等。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "海洋生物",
+      "标本展览"
+    ],
+    "status": "curated",
+    "id": "蛇口海洋科普馆"
+  },
+  {
+    "name": "深爱人才馆",
+    "source": "sarc",
+    "city": "shenzhen",
+    "district": "南山区",
+    "type": "博物馆",
+    "address": "南山区",
+    "transport": "",
+    "fee": "免费",
+    "description": "展示深圳人才政策和科技创新成果。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "人才政策",
+      "科技创新"
+    ],
+    "status": "curated",
+    "id": "深爱人才馆"
+  },
+  {
+    "name": "南头古城博物馆群",
+    "source": "ntgc",
+    "city": "shenzhen",
+    "district": "南山区",
+    "type": "博物馆",
+    "address": "南山区南山大道3109号",
+    "transport": "地铁12号线南头古城站",
+    "fee": "免费",
+    "description": "南头古城内多个主题博物馆群，展示深圳1700年城市历史。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "古城历史",
+      "考古发现"
+    ],
+    "status": "curated",
+    "id": "南头古城博物馆群"
+  },
+  {
+    "name": "招商局历史博物馆",
+    "source": "zsjbwg",
+    "city": "shenzhen",
+    "district": "南山区",
+    "type": "博物馆",
+    "address": "南山区蛇口",
+    "transport": "地铁2号线蛇口港站",
+    "fee": "免费",
+    "description": "展示招商局150年发展历程和中国近代航运史。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "招商局历史",
+      "航运史"
+    ],
+    "status": "curated",
+    "id": "招商局历史博物馆"
+  },
+  {
+    "name": "南山书房",
+    "source": "nssxf",
+    "city": "shenzhen",
+    "district": "南山区",
+    "type": "图书馆",
+    "address": "南山区",
+    "transport": "",
+    "fee": "免费",
+    "description": "南山区社区阅读空间，提供自助阅览服务。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "社区阅读",
+      "自助阅览"
+    ],
+    "status": "curated",
+    "id": "南山书房"
+  },
+  {
+    "name": "华侨城湿地",
+    "source": "oct_wetland",
+    "city": "shenzhen",
+    "district": "南山区",
+    "type": "公园",
+    "address": "南山区白石路",
+    "transport": "地铁1号线侨城东站",
+    "fee": "免费需预约",
+    "description": "华侨城湿地公园，开展自然教育、观鸟等亲子活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "湿地生态",
+      "观鸟",
+      "自然教育"
+    ],
+    "status": "curated",
+    "id": "华侨城湿地"
+  },
+  {
+    "name": "欢乐港湾",
+    "source": "hlgw",
+    "city": "shenzhen",
+    "district": "宝安区",
+    "type": "文化中心",
+    "address": "宝安区海天路",
+    "transport": "地铁5号线临海站",
+    "fee": "免费",
+    "description": "宝安滨海文化公园，含摩天轮、商业综合体等。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "滨海休闲",
+      "摩天轮"
+    ],
+    "status": "curated",
+    "id": "欢乐港湾"
+  },
+  {
+    "name": "福田区文化馆",
+    "source": "ftwhg",
+    "city": "shenzhen",
+    "district": "福田区",
+    "type": "文化馆",
+    "address": "福田区",
+    "transport": "",
+    "fee": "免费",
+    "description": "福田区文化馆，举办公益文化培训、演出等活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "公益培训",
+      "群众文化"
+    ],
+    "status": "curated",
+    "id": "福田区文化馆"
+  },
+  {
+    "name": "福田美术馆",
+    "source": "ftart",
+    "city": "shenzhen",
+    "district": "福田区",
+    "type": "美术馆",
+    "address": "福田区",
+    "transport": "",
+    "fee": "免费",
+    "description": "福田区美术馆，展示当代艺术和本土艺术家作品。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "当代艺术",
+      "本土艺术"
+    ],
+    "status": "curated",
+    "id": "福田美术馆"
+  },
+  {
+    "name": "深圳古生物博物馆",
+    "source": "lh_paleo",
+    "city": "shenzhen",
+    "district": "罗湖区",
+    "type": "博物馆",
+    "address": "罗湖区仙湖植物园内",
+    "transport": "地铁2号线仙湖路站",
+    "fee": "免费",
+    "description": "展示恐龙化石、三叶虫等古生物标本，介绍地球生命演化历程。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "古生物化石",
+      "恐龙",
+      "生命演化"
+    ],
+    "status": "curated",
+    "id": "深圳古生物博物馆"
+  },
+  {
+    "name": "罗湖区图书馆",
+    "source": "lhlib",
+    "city": "shenzhen",
+    "district": "罗湖区",
+    "type": "图书馆",
+    "address": "罗湖区怡景路1014号",
+    "transport": "地铁5号线怡景站",
+    "fee": "免费",
+    "description": "罗湖区公共图书馆，定期举办阅读推广活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "阅读推广",
+      "社区文化"
+    ],
+    "status": "curated",
+    "id": "罗湖区图书馆"
+  },
+  {
+    "name": "罗湖区文化馆",
+    "source": "lhwhg2",
+    "city": "shenzhen",
+    "district": "罗湖区",
+    "type": "文化馆",
+    "address": "罗湖区",
+    "transport": "",
+    "fee": "免费",
+    "description": "罗湖区文化馆，举办公益文化培训、演出等活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "公益培训",
+      "群众文化"
+    ],
+    "status": "curated",
+    "id": "罗湖区文化馆"
+  },
+  {
+    "name": "深圳戏院",
+    "source": "lhtheatre",
+    "city": "shenzhen",
+    "district": "罗湖区",
+    "type": "演出场馆",
+    "address": "罗湖区新园路1号",
+    "transport": "地铁1/3号线老街站F出口",
+    "fee": "需购票",
+    "description": "深圳老牌演出场馆，定期举办京剧、儿童剧等演出。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "京剧",
+      "儿童剧",
+      "少儿演出季"
+    ],
+    "status": "curated",
+    "id": "深圳戏院"
+  },
+  {
+    "name": "深圳大剧院",
+    "source": "szdjy",
+    "city": "shenzhen",
+    "district": "罗湖区",
+    "type": "演出场馆",
+    "address": "罗湖区深南东路5018号",
+    "transport": "地铁1/2号线大剧院站",
+    "fee": "需购票",
+    "description": "深圳大剧院，举办音乐会、歌剧、芭蕾等高端演出。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "交响乐",
+      "歌剧",
+      "芭蕾"
+    ],
+    "status": "curated",
+    "id": "深圳大剧院"
+  },
+  {
+    "name": "宝安区博物馆",
+    "source": "bamuseum",
+    "city": "shenzhen",
+    "district": "宝安区",
+    "type": "博物馆",
+    "address": "宝安区",
+    "transport": "",
+    "fee": "免费",
+    "description": "宝安区博物馆，展示宝安历史文化。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "宝安历史",
+      "地方文化"
+    ],
+    "status": "curated",
+    "id": "宝安区博物馆"
+  },
+  {
+    "name": "宝安1990文化馆",
+    "source": "baoan_1990",
+    "city": "shenzhen",
+    "district": "宝安区",
+    "type": "文化馆",
+    "address": "宝安区",
+    "transport": "",
+    "fee": "免费",
+    "description": "宝安1990文化馆，含文化馆、博物馆、美术馆。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "公益培训",
+      "展览"
+    ],
+    "status": "curated",
+    "id": "宝安1990文化馆"
+  },
+  {
+    "name": "宝安科技馆",
+    "source": "baoan_kjg",
+    "city": "shenzhen",
+    "district": "宝安区",
+    "type": "科技馆",
+    "address": "宝安区",
+    "transport": "",
+    "fee": "免费",
+    "description": "宝安科技馆是位于深圳的科技馆，主打科学实验、互动体验等活动。场馆免费开放（部分特展可能另行收费），地址位于宝安区；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "科学实验",
+      "互动体验"
+    ],
+    "status": "curated",
+    "id": "宝安科技馆"
+  },
+  {
+    "name": "宝安体育中心",
+    "source": "baoan_ty",
+    "city": "shenzhen",
+    "district": "宝安区",
+    "type": "体育中心",
+    "address": "宝安区",
+    "transport": "",
+    "fee": "收费",
+    "description": "宝安区体育中心，含体育馆、游泳馆等。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "体育赛事",
+      "运动培训"
+    ],
+    "status": "curated",
+    "id": "宝安体育中心"
+  },
+  {
+    "name": "宝安区青少年宫",
+    "source": "baoan_qsng",
+    "city": "shenzhen",
+    "district": "宝安区",
+    "type": "青少年宫",
+    "address": "宝安区",
+    "transport": "",
+    "fee": "免费",
+    "description": "宝安区青少年宫是位于深圳的青少年宫，主打青少年培训、兴趣课程等活动。场馆免费开放（部分特展可能另行收费），地址位于宝安区；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "青少年培训",
+      "兴趣课程"
+    ],
+    "status": "curated",
+    "id": "宝安区青少年宫"
+  },
+  {
+    "name": "宝安城市规划展览馆",
+    "source": "baoan_guihua",
+    "city": "shenzhen",
+    "district": "宝安区",
+    "type": "博物馆",
+    "address": "宝安区",
+    "transport": "",
+    "fee": "免费",
+    "description": "宝安城市规划展览馆是位于深圳的博物馆，主打城市规划、建设成就等活动。场馆免费开放（部分特展可能另行收费），地址位于宝安区；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "城市规划",
+      "建设成就"
+    ],
+    "status": "curated",
+    "id": "宝安城市规划展览馆"
+  },
+  {
+    "name": "龙岗区图书馆",
+    "source": "lglib",
+    "city": "shenzhen",
+    "district": "龙岗区",
+    "type": "图书馆",
+    "address": "龙岗区中心城",
+    "transport": "地铁3号线龙城广场站",
+    "fee": "免费",
+    "description": "龙岗区公共图书馆，定期举办阅读推广活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "阅读推广",
+      "社区文化"
+    ],
+    "status": "curated",
+    "id": "龙岗区图书馆"
+  },
+  {
+    "name": "龙岗区博物馆",
+    "source": "lgmuseum",
+    "city": "shenzhen",
+    "district": "龙岗区",
+    "type": "博物馆",
+    "address": "龙岗区",
+    "transport": "",
+    "fee": "免费",
+    "description": "龙岗区博物馆，展示龙岗历史文化。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "龙岗历史",
+      "地方文化"
+    ],
+    "status": "curated",
+    "id": "龙岗区博物馆"
+  },
+  {
+    "name": "龙岗区文化馆",
+    "source": "lgwhg",
+    "city": "shenzhen",
+    "district": "龙岗区",
+    "type": "文化馆",
+    "address": "龙岗区",
+    "transport": "",
+    "fee": "免费",
+    "description": "龙岗区文化馆，举办公益文化培训、演出等活动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "公益培训",
+      "群众文化"
+    ],
+    "status": "curated",
+    "id": "龙岗区文化馆"
+  },
+  {
+    "name": "龙岗区青少年宫",
+    "source": "lgqsng",
+    "city": "shenzhen",
+    "district": "龙岗区",
+    "type": "青少年宫",
+    "address": "龙岗区",
+    "transport": "",
+    "fee": "免费",
+    "description": "龙岗区青少年宫是位于深圳的青少年宫，主打青少年培训、兴趣课程等活动。场馆免费开放（部分特展可能另行收费），地址位于龙岗区；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "青少年培训",
+      "兴趣课程"
+    ],
+    "status": "curated",
+    "id": "龙岗区青少年宫"
+  },
+  {
+    "name": "龙岗体育中心",
+    "source": "lgtyzx",
+    "city": "shenzhen",
+    "district": "龙岗区",
+    "type": "体育中心",
+    "address": "龙岗区",
+    "transport": "",
+    "fee": "收费",
+    "description": "龙岗体育中心是位于深圳的体育中心，主打体育赛事、运动培训等活动。门票收费，地址位于龙岗区；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "体育赛事",
+      "运动培训"
+    ],
+    "status": "curated",
+    "id": "龙岗体育中心"
+  },
+  {
+    "name": "深圳龙岗国际艺术中心",
+    "source": "lg_arts",
+    "city": "shenzhen",
+    "district": "龙岗区",
+    "type": "演出场馆",
+    "address": "龙岗区",
+    "transport": "",
+    "fee": "收费",
+    "description": "龙岗区国际艺术中心，举办高端演出。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "国际演出",
+      "艺术交流"
+    ],
+    "status": "curated",
+    "id": "深圳龙岗国际艺术中心"
+  },
+  {
+    "name": "龙岗区科技馆",
+    "source": "lgkjg",
+    "city": "shenzhen",
+    "district": "龙岗区",
+    "type": "科技馆",
+    "address": "龙岗区",
+    "transport": "",
+    "fee": "免费",
+    "description": "龙岗区科技馆是位于深圳的科技馆，主打科学实验、互动体验等活动。场馆免费开放（部分特展可能另行收费），地址位于龙岗区；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "科学实验",
+      "互动体验"
+    ],
+    "status": "curated",
+    "id": "龙岗区科技馆"
+  },
+  {
+    "name": "龙岗儿童公园",
+    "source": "lgpark",
+    "city": "shenzhen",
+    "district": "龙岗区",
+    "type": "公园",
+    "address": "龙岗区",
+    "transport": "",
+    "fee": "免费",
+    "description": "龙岗区儿童主题公园，适合亲子游玩。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "亲子游乐",
+      "无动力乐园"
+    ],
+    "status": "curated",
+    "id": "龙岗儿童公园"
+  },
+  {
+    "name": "浙江省博物馆",
+    "source": "zjam",
+    "city": "hangzhou",
+    "district": "西湖区",
+    "type": "博物馆",
+    "address": "西湖区孤山路",
+    "transport": "",
+    "fee": "免费",
+    "description": "浙江省博物馆是位于杭州的博物馆，主打浙江历史等活动。场馆免费开放（部分特展可能另行收费），地址位于西湖区孤山路；建议出行前通过官方渠道确认开放时间与预约要求。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "浙江历史"
+    ],
+    "status": "curated",
+    "id": "浙江省博物馆"
+  },
+  {
     "name": "浙江省博物馆（之江馆）",
     "source": "杭州本地宝",
     "city": "hangzhou",
@@ -8394,6 +6948,27 @@ module.exports = [
     ],
     "status": "auto",
     "id": "浙江省博物馆（孤山馆）"
+  },
+  {
+    "name": "浙江自然博物院（杭州馆）",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "拱墅区",
+    "type": "博物馆",
+    "address": "拱墅区西湖文化广场6号",
+    "transport": "地铁1号线西湖文化广场站",
+    "fee": "免费",
+    "description": "以自然生命人为主题，有恐龙骨架、生物标本等展陈，适合亲子自然探索。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "恐龙骨架",
+      "生物标本",
+      "自然探索",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "浙江自然博物院（杭州馆）"
   },
   {
     "name": "浙江省科技馆",
@@ -8542,6 +7117,27 @@ module.exports = [
     "id": "良渚博物院"
   },
   {
+    "name": "中国丝绸博物馆",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "西湖区",
+    "type": "博物馆",
+    "address": "西湖区玉皇山路73-1号",
+    "transport": "公交12路",
+    "fee": "免费",
+    "description": "世界上最大的丝绸博物馆，收藏丝绸之路沿线出土的丝绸文物，展示丝绸发展脉络。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "丝绸文化",
+      "丝绸之路",
+      "文物",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "中国丝绸博物馆"
+  },
+  {
     "name": "中国水利博物馆",
     "source": "杭州本地宝",
     "city": "hangzhou",
@@ -8603,6 +7199,48 @@ module.exports = [
     ],
     "status": "auto",
     "id": "中国湿地博物馆"
+  },
+  {
+    "name": "中国动漫博物馆",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "滨江区",
+    "type": "博物馆",
+    "address": "滨江区白马湖路375号",
+    "transport": "公交137路",
+    "fee": "免费",
+    "description": "动漫专题博物馆，沿着动漫发展史，问候曾经陪伴过的荧屏伙伴，寻找一起度过的岁月。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "动漫历史",
+      "荧屏伙伴",
+      "互动体验",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "中国动漫博物馆"
+  },
+  {
+    "name": "杭州博物馆",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "上城区",
+    "type": "博物馆",
+    "address": "上城区粮道山18号",
+    "transport": "公交Y2路",
+    "fee": "免费",
+    "description": "反映杭州历史变迁的人文类综合性博物馆，馆内陈列丰富，有杭州出土文物精品陈列。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "杭州历史",
+      "出土文物",
+      "人文",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "杭州博物馆"
   },
   {
     "name": "良渚古城遗址公园",
@@ -8829,6 +7467,27 @@ module.exports = [
     ],
     "status": "auto",
     "id": "杭州京杭大运河博物馆"
+  },
+  {
+    "name": "杭州工艺美术博物馆",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "拱墅区",
+    "type": "博物馆",
+    "address": "拱墅区小河路334号",
+    "transport": "公交151路",
+    "fee": "免费",
+    "description": "展示杭州传统工艺美术，有陶瓷、刺绣、木雕等展品，适合传统文化启蒙。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "传统工艺",
+      "陶瓷刺绣",
+      "木雕",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "杭州工艺美术博物馆"
   },
   {
     "name": "杭州中国湿地博物馆",
@@ -9322,6 +7981,26 @@ module.exports = [
     "id": "杭州涌金公园"
   },
   {
+    "name": "杭州钱王祠",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "上城区",
+    "type": "博物馆",
+    "address": "上城区钱王祠路",
+    "transport": "公交Y2路",
+    "fee": "收费",
+    "description": "纪念吴越国王钱镠的祠堂，展示吴越历史文化。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "吴越历史",
+      "钱镠",
+      "文化"
+    ],
+    "status": "auto",
+    "id": "杭州钱王祠"
+  },
+  {
     "name": "杭州鼓楼",
     "source": "杭州本地宝",
     "city": "hangzhou",
@@ -9588,6 +8267,168 @@ module.exports = [
     "id": "杭州极地海洋世界"
   },
   {
+    "name": "杭州跨湖桥遗址博物馆",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "萧山区",
+    "type": "博物馆",
+    "address": "萧山区湘湖路978号",
+    "transport": "地铁1号线湘湖站",
+    "fee": "免费",
+    "description": "展示跨湖桥遗址文物，包括8000年前的独木舟。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "独木舟",
+      "8000年历史",
+      "文物",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "杭州跨湖桥遗址博物馆"
+  },
+  {
+    "name": "杭州奥体中心",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "滨江区",
+    "type": "体育中心",
+    "address": "滨江区奥体街",
+    "transport": "地铁6号线奥体中心站",
+    "fee": "收费",
+    "description": "杭州2022年亚运会主会场，有体育场、体育馆等设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "亚运会",
+      "体育场",
+      "地标"
+    ],
+    "status": "auto",
+    "id": "杭州奥体中心"
+  },
+  {
+    "name": "杭州滨江公园",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "滨江区",
+    "type": "公园",
+    "address": "滨江区闻涛路",
+    "transport": "地铁6号线江汉路站",
+    "fee": "免费",
+    "description": "位于钱塘江畔的公园，有江景和绿道，适合骑行和散步。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "江景",
+      "绿道",
+      "骑行",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "杭州滨江公园"
+  },
+  {
+    "name": "杭州梦想小镇",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "余杭区",
+    "type": "文化中心",
+    "address": "余杭区仓前街道",
+    "transport": "地铁5号线良睦路站",
+    "fee": "免费",
+    "description": "杭州的创业创新小镇，有创业孵化和文化设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "创业创新",
+      "文化",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "杭州梦想小镇"
+  },
+  {
+    "name": "杭州未来科技城",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "余杭区",
+    "type": "文化中心",
+    "address": "余杭区文一西路",
+    "transport": "地铁5号线良睦路站",
+    "fee": "免费",
+    "description": "杭州的科技新城，有现代化建筑和科技企业。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "科技",
+      "现代化",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "杭州未来科技城"
+  },
+  {
+    "name": "杭州临平新城",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "临平区",
+    "type": "文化中心",
+    "address": "临平区迎宾路",
+    "transport": "地铁9号线临平站",
+    "fee": "免费",
+    "description": "杭州临平区的新城，有商业和文化设施。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "商业",
+      "文化",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "杭州临平新城"
+  },
+  {
+    "name": "杭州九堡大桥",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "江干区",
+    "type": "文化中心",
+    "address": "江干区九堡",
+    "transport": "地铁1号线九堡站",
+    "fee": "免费",
+    "description": "横跨钱塘江的大桥，适合观赏江景。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "大桥",
+      "江景",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "杭州九堡大桥"
+  },
+  {
+    "name": "杭州钱江新城",
+    "source": "杭州本地宝",
+    "city": "hangzhou",
+    "district": "江干区",
+    "type": "文化中心",
+    "address": "江干区富春路",
+    "transport": "地铁4号线市民中心站",
+    "fee": "免费",
+    "description": "杭州的新城区，有现代化建筑和城市景观。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "现代化",
+      "城市景观",
+      "免费"
+    ],
+    "status": "auto",
+    "id": "杭州钱江新城"
+  },
+  {
     "name": "三圣花乡",
     "source": "成都本地宝",
     "city": "chengdu",
@@ -9602,6 +8443,38 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "三圣花乡"
+  },
+  {
+    "name": "天府人文艺术图书馆",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "金牛区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "亲子手工，结合阅读主题做手工，动手又动脑。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "天府人文艺术图书馆"
+  },
+  {
+    "name": "成都武侯祠博物馆",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "武侯区",
+    "type": "研学",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "三国兵器展研学，了解古代兵器与冷兵器战争。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "成都武侯祠博物馆"
   },
   {
     "name": "成都金沙遗址博物馆",
@@ -9652,6 +8525,22 @@ module.exports = [
     "id": "成都蹦床馆"
   },
   {
+    "name": "街子古镇",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "崇州市",
+    "type": "研学",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "光严禅院探秘，访无漏秋山古寺，了解禅宗文化。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "街子古镇"
+  },
+  {
     "name": "成都IFS国际金融中心",
     "source": "成都本地宝",
     "city": "chengdu",
@@ -9666,6 +8555,22 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "成都IFS国际金融中心"
+  },
+  {
+    "name": "成都环球中心",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "高新区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "亲子冰场，环球中心真冰场，全家滑冰欢乐时光。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "成都环球中心"
   },
   {
     "name": "成都大悦城",
@@ -9684,6 +8589,22 @@ module.exports = [
     "id": "成都大悦城"
   },
   {
+    "name": "成都博物馆",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "青羊区",
+    "type": "研学",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "探索古蜀青铜器奥秘，了解青铜铸造工艺与纹饰含义。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "成都博物馆"
+  },
+  {
     "name": "四川科技馆",
     "source": "成都本地宝",
     "city": "chengdu",
@@ -9698,6 +8619,70 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "四川科技馆"
+  },
+  {
+    "name": "环球中心天堂岛海洋乐园",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "高新区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "海洋乐园科普日，了解海洋生态，亲子戏水学知识。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "环球中心天堂岛海洋乐园"
+  },
+  {
+    "name": "青龙湖湿地公园",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "龙泉驿区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "皮划艇体验，在青龙湖上划艇，感受水上运动乐趣。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "青龙湖湿地公园"
+  },
+  {
+    "name": "成都植物园",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "新都区",
+    "type": "研学",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "药用植物探秘，了解身边的中草药，学习传统药理。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "成都植物园"
+  },
+  {
+    "name": "成都欢乐谷",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "金牛区",
+    "type": "演出",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "夏日电音节，DJ现场打碟，灯光舞美震撼演出。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "成都欢乐谷"
   },
   {
     "name": "成都融创水世界",
@@ -9732,6 +8717,38 @@ module.exports = [
     "id": "成都国色天乡乐园"
   },
   {
+    "name": "成都海昌极地海洋公园",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "天府新区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "亲子嘉年华，海洋知识闯关与亲子游戏相结合。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "成都海昌极地海洋公园"
+  },
+  {
+    "name": "国际非遗博览园",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "青羊区",
+    "type": "研学",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "非遗博览园蜀绣研学，深度了解蜀绣传承与针法。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "国际非遗博览园"
+  },
+  {
     "name": "成都图书馆",
     "source": "成都本地宝",
     "city": "chengdu",
@@ -9762,6 +8779,22 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "成都杜甫草堂博物馆"
+  },
+  {
+    "name": "四川省体育馆",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "武侯区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "网球培训营，学习网球基本功，体验网球运动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "四川省体育馆"
   },
   {
     "name": "成都跆拳道馆",
@@ -9810,6 +8843,22 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "洛带古镇"
+  },
+  {
+    "name": "平乐古镇",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "邛崃市",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "竹海探秘，游览芦沟竹海，感受川西竹乡清幽。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "平乐古镇"
   },
   {
     "name": "成都来福士广场",
@@ -10628,6 +9677,38 @@ module.exports = [
     "id": "重庆园博园"
   },
   {
+    "name": "重庆少年儿童图书馆",
+    "source": "重庆本地宝",
+    "city": "chongqing",
+    "district": "渝中区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "每周开展折纸、黏土、剪纸等手工活动，培养孩子动手能力与创造力。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "重庆少年儿童图书馆"
+  },
+  {
+    "name": "重庆科技馆",
+    "source": "重庆本地宝",
+    "city": "chongqing",
+    "district": "江北区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "学习基础图形化编程，操控机器人完成指定任务，启蒙计算思维能力。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "重庆科技馆"
+  },
+  {
     "name": "重庆动物园",
     "source": "重庆本地宝",
     "city": "chongqing",
@@ -10642,6 +9723,22 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "重庆动物园"
+  },
+  {
+    "name": "洪崖洞",
+    "source": "重庆本地宝",
+    "city": "chongqing",
+    "district": "渝中区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "川剧演员现场演示变脸绝技，讲解脸谱色彩寓意，指导绘制脸谱。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "洪崖洞"
   },
   {
     "name": "重庆图书馆",
@@ -11636,6 +10733,102 @@ module.exports = [
     "id": "重庆沙坪坝区图书馆"
   },
   {
+    "name": "金佛山",
+    "source": "重庆本地宝",
+    "city": "chongqing",
+    "district": "南川区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "在金佛山原始森林漫步呼吸负氧离子，开展森林疗愈与自然冥想。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "金佛山"
+  },
+  {
+    "name": "南滨路",
+    "source": "重庆本地宝",
+    "city": "chongqing",
+    "district": "南岸区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "漫步南滨路江边步道，对岸渝中半岛灯火辉煌，是观赏夜景绝佳位置。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "南滨路"
+  },
+  {
+    "name": "重庆南岸区图书馆",
+    "source": "重庆本地宝",
+    "city": "chongqing",
+    "district": "南岸区",
+    "type": "体育赛事",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "重庆南岸区的精彩体育赛事节，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "重庆南岸区图书馆"
+  },
+  {
+    "name": "重庆两江新区青少年宫",
+    "source": "重庆本地宝",
+    "city": "chongqing",
+    "district": "两江新区",
+    "type": "科普活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "重庆两江新区的周末科普活动活动，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "重庆两江新区青少年宫"
+  },
+  {
+    "name": "重庆武隆区文化馆",
+    "source": "重庆本地宝",
+    "city": "chongqing",
+    "district": "武隆区",
+    "type": "展览",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "重庆武隆区的周末展览活动，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "重庆武隆区文化馆"
+  },
+  {
+    "name": "重庆沙坪坝区剧院",
+    "source": "重庆本地宝",
+    "city": "chongqing",
+    "district": "沙坪坝区",
+    "type": "讲座阅读",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "重庆沙坪坝区的家庭讲座阅读研学营，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "重庆沙坪坝区剧院"
+  },
+  {
     "name": "江苏省科学技术馆",
     "source": "南京本地宝",
     "city": "nanjing",
@@ -11650,6 +10843,22 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "江苏省科学技术馆"
+  },
+  {
+    "name": "玄武湖公园",
+    "source": "南京本地宝",
+    "city": "nanjing",
+    "district": "玄武区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "玄武湖环湖绿道亲子骑行活动，沿湖欣赏湖光山色，全程约10公里，适合家庭休闲运动。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "玄武湖公园"
   },
   {
     "name": "红山森林动物园",
@@ -11668,6 +10877,22 @@ module.exports = [
     "id": "红山森林动物园"
   },
   {
+    "name": "玛雅海滩水公园",
+    "source": "南京本地宝",
+    "city": "nanjing",
+    "district": "栖霞区",
+    "type": "演出",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "每周末水上电音节邀请知名DJ现场打碟，搭配激光灯光与水幕秀，打造夏日最潮水上派对。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "玛雅海滩水公园"
+  },
+  {
     "name": "秦淮非遗馆",
     "source": "南京本地宝",
     "city": "nanjing",
@@ -11682,6 +10907,22 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "秦淮非遗馆"
+  },
+  {
+    "name": "夫子庙秦淮风光带",
+    "source": "南京本地宝",
+    "city": "nanjing",
+    "district": "秦淮区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "南京鸭文化体验在夫子庙老字号店铺讲述南京人食鸭千年历史，亲子家庭可观摩盐水鸭制作。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "夫子庙秦淮风光带"
   },
   {
     "name": "南京图书馆",
@@ -11892,6 +11133,22 @@ module.exports = [
     "id": "南京市博物馆"
   },
   {
+    "name": "六朝博物馆",
+    "source": "南京本地宝",
+    "city": "nanjing",
+    "district": "玄武区",
+    "type": "研学",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "六朝博物馆面向9-12岁学生招募小小讲解员，培训六朝历史知识与讲解礼仪，结业后可周末上岗。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "六朝博物馆"
+  },
+  {
     "name": "莫愁湖公园",
     "source": "南京本地宝",
     "city": "nanjing",
@@ -11906,6 +11163,22 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "莫愁湖公园"
+  },
+  {
+    "name": "银杏湖乐园",
+    "source": "南京本地宝",
+    "city": "nanjing",
+    "district": "江宁区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "银杏湖主题夏令营结合游乐与自然探索，白天玩项目，夜晚观星露营，丰富孩子暑期生活。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "银杏湖乐园"
   },
   {
     "name": "五台山体育中心",
@@ -12468,6 +11741,33 @@ module.exports = [
     "id": "南京江宁区会展中心"
   },
   {
+    "name": "南京博物院",
+    "source": "南京本地宝",
+    "city": "nanjing",
+    "district": "玄武区",
+    "type": "研学",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "南京博物院坐落于南京市紫金山南麓中山门内，是我国第一座由国家投资兴建的大型综合类博物馆，国家一级博物馆、首批中央与地方共建国家级博物馆。前身为1933年蔡元培先生倡导筹建的国立中央博物院，馆藏文物逾43万件，设历史馆、特展馆、艺术馆、数字馆、非遗馆、民国馆六大场馆，是长三角亲子历史文化研学的重要地标。",
+    "official_url": "https://www.njmuseum.com",
+    "links": [
+      {
+        "url": "https://www.njmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "中国第一座国家级大型综合博物馆",
+      "六大场馆（历史/特展/艺术/数字/非遗/民国）",
+      "馆藏43万余件",
+      "民国馆实景体验",
+      "国家一级博物馆"
+    ],
+    "status": "auto",
+    "id": "南京博物院"
+  },
+  {
     "name": "南京雨花台区文化中心",
     "source": "南京本地宝",
     "city": "nanjing",
@@ -12740,6 +12040,38 @@ module.exports = [
     "id": "南京栖霞区公园"
   },
   {
+    "name": "南京秦淮区会展中心",
+    "source": "南京本地宝",
+    "city": "nanjing",
+    "district": "秦淮区",
+    "type": "演出",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "南京秦淮区的互动演出科普，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "南京秦淮区会展中心"
+  },
+  {
+    "name": "南京平山森林公园",
+    "source": "南京本地宝",
+    "city": "nanjing",
+    "district": "六合区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "平山森林公园徒步穿越水杉林与茶园，山中翠茗湖倒映山林，亲子享受天然氧吧的清新。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "南京平山森林公园"
+  },
+  {
     "name": "湖北省科学技术馆",
     "source": "武汉本地宝",
     "city": "wuhan",
@@ -12756,6 +12088,22 @@ module.exports = [
     "id": "湖北省科学技术馆"
   },
   {
+    "name": "盘龙城遗址博物院",
+    "source": "武汉本地宝",
+    "city": "wuhan",
+    "district": "黄陂区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "模拟青铜冶炼与铸造过程，了解商代青铜工艺。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "盘龙城遗址博物院"
+  },
+  {
     "name": "武汉科技馆",
     "source": "武汉本地宝",
     "city": "wuhan",
@@ -12770,6 +12118,22 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "武汉科技馆"
+  },
+  {
+    "name": "中科院武汉植物园",
+    "source": "武汉本地宝",
+    "city": "wuhan",
+    "district": "武昌区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "夜间走进植物园，观察夜开植物与夜行昆虫。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "中科院武汉植物园"
   },
   {
     "name": "后官湖湿地公园",
@@ -12850,6 +12214,38 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "木兰清凉寨"
+  },
+  {
+    "name": "武汉博物馆",
+    "source": "武汉本地宝",
+    "city": "wuhan",
+    "district": "江汉区",
+    "type": "研学",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "以江汉揽胜图为线索，解读明清时期武汉三镇繁华景象。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "武汉博物馆"
+  },
+  {
+    "name": "武汉欢乐谷",
+    "source": "武汉本地宝",
+    "city": "wuhan",
+    "district": "武昌区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "亲子过山车与家庭游乐项目，适合全家共享欢乐。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "武汉欢乐谷"
   },
   {
     "name": "湖北美术馆",
@@ -12978,6 +12374,22 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "武汉江夏区博物馆"
+  },
+  {
+    "name": "湖北省博物馆",
+    "source": "武汉本地宝",
+    "city": "wuhan",
+    "district": "武昌区",
+    "type": "研学",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "通过模拟探方发掘与文物拼对，让孩子化身考古小达人。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "湖北省博物馆"
   },
   {
     "name": "东湖风景区",
@@ -13892,6 +13304,70 @@ module.exports = [
     "id": "武汉江夏区公园"
   },
   {
+    "name": "锦里沟",
+    "source": "武汉本地宝",
+    "city": "wuhan",
+    "district": "黄陂区",
+    "type": "演出",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "土家风情体验，土家歌舞与吊脚楼文化。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "锦里沟"
+  },
+  {
+    "name": "西安碑林博物馆",
+    "source": "西安本地宝",
+    "city": "xian",
+    "district": "碑林区",
+    "type": "研学",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "在碑林研学开成石经与颜柳名碑，临摹名作完成研学手册，感受书法艺术。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "西安碑林博物馆"
+  },
+  {
+    "name": "大唐西市博物馆",
+    "source": "西安本地宝",
+    "city": "xian",
+    "district": "莲湖区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "扮演唐代西市商人，使用开元通宝模拟交易丝绸、香料与瓷器，体验古代市井商贸。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "大唐西市博物馆"
+  },
+  {
+    "name": "陕西科技馆",
+    "source": "西安本地宝",
+    "city": "xian",
+    "district": "新城区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "通过天文望远镜观测太阳黑子、月球环形山，聆听夏季星空与银河的科普讲解。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "陕西科技馆"
+  },
+  {
     "name": "兴庆宫公园",
     "source": "西安本地宝",
     "city": "xian",
@@ -13908,6 +13384,38 @@ module.exports = [
     "id": "兴庆宫公园"
   },
   {
+    "name": "大唐不夜城",
+    "source": "西安本地宝",
+    "city": "xian",
+    "district": "雁塔区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "学习唐代煎茶法与茶器辨识，碾茶、煮茶、分茶完整体验唐人吃茶的雅趣。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "大唐不夜城"
+  },
+  {
+    "name": "曲江书城",
+    "source": "西安本地宝",
+    "city": "xian",
+    "district": "雁塔区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "读绘本做手工，把绘本里的故事场景用黏土与彩纸立体再现，阅读创作两不误。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "曲江书城"
+  },
+  {
     "name": "西安奥体中心",
     "source": "西安本地宝",
     "city": "xian",
@@ -13922,6 +13430,22 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "西安奥体中心"
+  },
+  {
+    "name": "黑河国家森林公园",
+    "source": "西安本地宝",
+    "city": "xian",
+    "district": "周至县",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "黑河峡谷亲子橡皮艇漂流，穿越激流险滩，在青山绿水间清凉一夏。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "黑河国家森林公园"
   },
   {
     "name": "昆明池七夕公园",
@@ -14146,6 +13670,33 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "易俗社文化街区"
+  },
+  {
+    "name": "陕西历史博物馆",
+    "source": "西安本地宝",
+    "city": "xian",
+    "district": "雁塔区",
+    "type": "研学",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "陕西历史博物馆位于西安小寨东路91号，是中国改革开放后建享有“古都明珠 华夏宝库”美誉的大型现代化国家级博物馆。馆藏逾170万件（组），从史前石器到商周青铜、历代陶俑、唐墓壁画、唐代金银器，系统呈现周、秦、汉、唐的盛世文明。现形成本馆与秦汉馆“一馆两区”格局，是了解中华文明根脉的必访之地（免费不免票，需提前预约）。",
+    "official_url": "https://www.sxhm.com",
+    "links": [
+      {
+        "url": "https://www.sxhm.com",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "古都明珠 华夏宝库",
+      "馆藏170余万件",
+      "何家村窖藏大唐遗宝",
+      "唐墓壁画珍品",
+      "本馆+秦汉馆一馆两区"
+    ],
+    "status": "auto",
+    "id": "陕西历史博物馆"
   },
   {
     "name": "汉城湖公园",
@@ -14932,6 +14483,129 @@ module.exports = [
     "id": "西安阎良区剧院"
   },
   {
+    "name": "西安高陵区博物馆",
+    "source": "西安本地宝",
+    "city": "xian",
+    "district": "高陵区",
+    "type": "展览",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "西安高陵区的互动展览科普，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "西安高陵区博物馆"
+  },
+  {
+    "name": "西安高陵区体育场",
+    "source": "西安本地宝",
+    "city": "xian",
+    "district": "高陵区",
+    "type": "影视放映",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "西安高陵区的走进影视放映日，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "西安高陵区体育场"
+  },
+  {
+    "name": "西安莲湖区艺术中心",
+    "source": "西安本地宝",
+    "city": "xian",
+    "district": "莲湖区",
+    "type": "亲子活动",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "西安莲湖区的探索亲子活动演出，适合亲子家庭参与。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "西安莲湖区艺术中心"
+  },
+  {
+    "name": "珠海市图书馆",
+    "source": "zhlib",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "type": "图书馆",
+    "address": "香洲区梅华街道迎宾北路3061号",
+    "transport": "公交9/55/B10路市工人文化宫站",
+    "fee": "免费",
+    "description": "珠海中心图书馆，周二至周日9:00-21:00开放，逢周一闭馆，提供阅览、借阅、讲座等服务。",
+    "official_url": "https://www.zhlib.gov.cn",
+    "links": [
+      {
+        "url": "https://www.zhlib.gov.cn",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "阅读推广",
+      "讲座展览",
+      "暑期活动"
+    ],
+    "status": "auto",
+    "id": "珠海市图书馆"
+  },
+  {
+    "name": "珠海市文化馆",
+    "source": "zhwhg",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "type": "文化馆",
+    "address": "香洲区兰埔路164号",
+    "transport": "公交1/13/25/60/62/69/991/992/B7/G991路圆明新园站",
+    "fee": "免费",
+    "description": "中国古典式四合院建筑风格，八大公共服务空间免费开放，含多功能厅、展览厅、免费阅读空间。",
+    "official_url": "https://www.zhwhg.com",
+    "links": [
+      {
+        "url": "https://www.zhwhg.com",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "艺术培训",
+      "展览演出",
+      "公益课程"
+    ],
+    "status": "auto",
+    "id": "珠海市文化馆"
+  },
+  {
+    "name": "古元美术馆",
+    "source": "gymuseum",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "type": "美术馆",
+    "address": "香洲区梅华东路388号",
+    "transport": "公交至梅华东路站",
+    "fee": "免费",
+    "description": "坐落于凤凰山南麓，常设版画、油画、雕塑等多元展览，从齐白石真迹到当代艺术作品。",
+    "official_url": "https://www.gymuseum.cn",
+    "links": [
+      {
+        "url": "https://www.gymuseum.cn",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "版画收藏",
+      "当代艺术",
+      "网红楼梯"
+    ],
+    "status": "auto",
+    "id": "古元美术馆"
+  },
+  {
     "name": "珠海大剧院",
     "source": "zhtheatre",
     "city": "zhuhai",
@@ -14955,6 +14629,26 @@ module.exports = [
     ],
     "status": "auto",
     "id": "珠海大剧院"
+  },
+  {
+    "name": "香山文化艺术中心",
+    "source": "xsart",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "type": "文化中心",
+    "address": "香洲区建民路868号",
+    "transport": "公交46/B10/B9/Z16路香山文化艺术中心站",
+    "fee": "免费",
+    "description": "综合性文化场馆，09:00-21:00开放，含展览、演出、培训等功能。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "艺术展览",
+      "演出活动",
+      "文化培训"
+    ],
+    "status": "auto",
+    "id": "香山文化艺术中心"
   },
   {
     "name": "珠海市青少年妇女儿童活动中心",
@@ -14997,6 +14691,71 @@ module.exports = [
     "id": "珠海市工人文化宫"
   },
   {
+    "name": "圆明新园",
+    "source": "ymxy",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "type": "主题公园",
+    "address": "香洲区兰埔路",
+    "transport": "公交1/13/25/60/62/69路圆明新园站",
+    "fee": "免费",
+    "description": "以北京圆明园为原型的大型主题公园，免费开放，含皇家建筑、江南园林等景观。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "皇家建筑",
+      "江南园林",
+      "免费开放"
+    ],
+    "status": "auto",
+    "id": "圆明新园"
+  },
+  {
+    "name": "梅溪牌坊",
+    "source": "mxpf",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "type": "文物保护单位",
+    "address": "香洲区前山镇梅溪村",
+    "transport": "公交至梅溪牌坊站",
+    "fee": "收费",
+    "description": "光绪帝赐建的首任驻外大使陈芳故居，珠海重要历史人文景观。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "历史人文",
+      "陈芳故居",
+      "牌坊建筑"
+    ],
+    "status": "auto",
+    "id": "梅溪牌坊"
+  },
+  {
+    "name": "珠海国际会展中心",
+    "source": "zhcec",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "type": "会展中心",
+    "address": "香洲区湾仔南湾南路",
+    "transport": "公交至会展中心站",
+    "fee": "视展览而定",
+    "description": "珠海大型国际会展中心，承办各类展览、会议、活动。",
+    "official_url": "https://www.zicec.com",
+    "links": [
+      {
+        "url": "https://www.zicec.com",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "国际展览",
+      "会议承办",
+      "大型活动"
+    ],
+    "status": "auto",
+    "id": "珠海国际会展中心"
+  },
+  {
     "name": "华发商都",
     "source": "hfsd",
     "city": "zhuhai",
@@ -15017,6 +14776,46 @@ module.exports = [
     "id": "华发商都"
   },
   {
+    "name": "珠海海滨公园",
+    "source": "hbgy",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "type": "公园",
+    "address": "香洲区海滨南路",
+    "transport": "公交至海滨公园站",
+    "fee": "免费",
+    "description": "情侣路沿线标志性公园，海景优美，适合休闲散步。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "海景",
+      "休闲散步",
+      "亲子游玩"
+    ],
+    "status": "auto",
+    "id": "珠海海滨公园"
+  },
+  {
+    "name": "金湾区文化馆",
+    "source": "jwwhg",
+    "city": "zhuhai",
+    "district": "金湾区",
+    "type": "文化馆",
+    "address": "金湾区三灶镇",
+    "transport": "公交K9/Z102/Z103路金岛路东站",
+    "fee": "免费",
+    "description": "展示三灶鹤舞、竹草编织、狮舞民歌等12个非遗项目，9:00-21:00开放。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "非遗展示",
+      "青少儿艺术",
+      "公益培训"
+    ],
+    "status": "auto",
+    "id": "金湾区文化馆"
+  },
+  {
     "name": "金湾艺术中心",
     "source": "jwart",
     "city": "zhuhai",
@@ -15035,6 +14834,31 @@ module.exports = [
     ],
     "status": "auto",
     "id": "金湾艺术中心"
+  },
+  {
+    "name": "汤臣倍健透明工厂",
+    "source": "tcbj",
+    "city": "zhuhai",
+    "district": "金湾区",
+    "type": "工业旅游",
+    "address": "金湾区三灶镇星汉路19号",
+    "transport": "公交Z106路汤臣倍健站",
+    "fee": "部分免费",
+    "description": "生产车间参观免费，营养探索馆互动体验收费，工作日9:00-17:00，周末9:00-17:30。",
+    "official_url": "https://www.by-health.com",
+    "links": [
+      {
+        "url": "https://www.by-health.com",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "工业旅游",
+      "营养科普",
+      "互动体验"
+    ],
+    "status": "auto",
+    "id": "汤臣倍健透明工厂"
   },
   {
     "name": "珠海航展馆",
@@ -15060,6 +14884,31 @@ module.exports = [
     ],
     "status": "auto",
     "id": "珠海航展馆"
+  },
+  {
+    "name": "珠海海泉湾度假区",
+    "source": "hqw",
+    "city": "zhuhai",
+    "district": "金湾区",
+    "type": "度假区",
+    "address": "金湾区平沙镇海泉湾路",
+    "transport": "公交至海泉湾站",
+    "fee": "收费",
+    "description": "海洋温泉主题度假区，含温泉、酒店、主题乐园等。",
+    "official_url": "https://www.hotspringbay.com",
+    "links": [
+      {
+        "url": "https://www.hotspringbay.com",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "海洋温泉",
+      "主题乐园",
+      "度假休闲"
+    ],
+    "status": "auto",
+    "id": "珠海海泉湾度假区"
   },
   {
     "name": "金湾体育中心",
@@ -15122,6 +14971,26 @@ module.exports = [
     "id": "金海岸文化艺术中心"
   },
   {
+    "name": "斗门区图书馆",
+    "source": "dmlib",
+    "city": "zhuhai",
+    "district": "斗门区",
+    "type": "图书馆",
+    "address": "斗门区江湾中路2号",
+    "transport": "公交303/306/405/502/503/504/510/601/B37/K5/T12/Z278路尖峰站",
+    "fee": "免费",
+    "description": "斗门区公共图书馆，周二至周五9:00-21:00，周六至周日9:00-18:00。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "图书借阅",
+      "阅读推广",
+      "暑期活动"
+    ],
+    "status": "auto",
+    "id": "斗门区图书馆"
+  },
+  {
     "name": "斗门区文化馆",
     "source": "dmwhg",
     "city": "zhuhai",
@@ -15140,6 +15009,71 @@ module.exports = [
     ],
     "status": "auto",
     "id": "斗门区文化馆"
+  },
+  {
+    "name": "斗门旧街",
+    "source": "dmjj",
+    "city": "zhuhai",
+    "district": "斗门区",
+    "type": "历史文化街区",
+    "address": "斗门区斗门镇",
+    "transport": "公交至斗门旧街站",
+    "fee": "免费",
+    "description": "珠海保存最完整的骑楼街之一，中西合璧建筑风格，充满历史韵味。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "骑楼建筑",
+      "历史文化",
+      "特色美食"
+    ],
+    "status": "auto",
+    "id": "斗门旧街"
+  },
+  {
+    "name": "金台寺",
+    "source": "jts",
+    "city": "zhuhai",
+    "district": "斗门区",
+    "type": "寺庙",
+    "address": "斗门区乾务镇黄杨山",
+    "transport": "公交至金台寺站",
+    "fee": "免费",
+    "description": "黄杨山风景区著名寺庙，环境清幽，香火旺盛。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "佛教文化",
+      "黄杨山景",
+      "祈福圣地"
+    ],
+    "status": "auto",
+    "id": "金台寺"
+  },
+  {
+    "name": "御温泉",
+    "source": "ywq",
+    "city": "zhuhai",
+    "district": "斗门区",
+    "type": "温泉度假",
+    "address": "斗门区斗门镇",
+    "transport": "公交至御温泉站",
+    "fee": "收费",
+    "description": "日式温泉度假村，含多种温泉池、日式住宿、美食等。",
+    "official_url": "https://www.yuwengquan.com",
+    "links": [
+      {
+        "url": "https://www.yuwengquan.com",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "日式温泉",
+      "度假休闲",
+      "特色美食"
+    ],
+    "status": "auto",
+    "id": "御温泉"
   },
   {
     "name": "斗门体育中心",
@@ -15222,6 +15156,101 @@ module.exports = [
     "id": "斗门非遗展示馆"
   },
   {
+    "name": "横琴文化艺术中心",
+    "source": "hqwhys",
+    "city": "zhuhai",
+    "district": "横琴新区",
+    "type": "文化中心",
+    "address": "横琴新区琴朗路与琴政路交叉口东南角",
+    "transport": "公交Z50/Z56路横琴文化艺术中心站",
+    "fee": "免费",
+    "description": "横琴新区综合性文化场馆，周二至周日10:00-18:00开放，周一闭馆。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "艺术展览",
+      "文化培训",
+      "演出活动"
+    ],
+    "status": "auto",
+    "id": "横琴文化艺术中心"
+  },
+  {
+    "name": "珠海长隆海洋王国",
+    "source": "zhlh",
+    "city": "zhuhai",
+    "district": "横琴新区",
+    "type": "主题乐园",
+    "address": "香洲区横琴镇环岛路长隆大道1号",
+    "transport": "公交至长隆站",
+    "fee": "收费",
+    "description": "世界级海洋主题乐园，八大主题园区，含海洋动物、游乐设备、大型演艺，10:00-20:00。",
+    "official_url": "https://www.chimelong.com",
+    "links": [
+      {
+        "url": "https://www.chimelong.com",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "海洋动物",
+      "大型演艺",
+      "烟花秀"
+    ],
+    "status": "auto",
+    "id": "珠海长隆海洋王国"
+  },
+  {
+    "name": "珠海长隆飞船乐园",
+    "source": "zhfclc",
+    "city": "zhuhai",
+    "district": "横琴新区",
+    "type": "主题乐园",
+    "address": "香洲区环岛东路与长隆大道交叉口西南1500米",
+    "transport": "公交至长隆飞船乐园站",
+    "fee": "收费",
+    "description": "15大主题区域，含宇宙世界、峡谷星球、星际站台、珊瑚秘境等，10:00-18:00。",
+    "official_url": "https://www.chimelong.com",
+    "links": [
+      {
+        "url": "https://www.chimelong.com",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "宇宙主题",
+      "互动体验",
+      "亲子乐园"
+    ],
+    "status": "auto",
+    "id": "珠海长隆飞船乐园"
+  },
+  {
+    "name": "珠海长隆横琴剧院",
+    "source": "zhhqtj",
+    "city": "zhuhai",
+    "district": "横琴新区",
+    "type": "剧院",
+    "address": "香洲区环岛路富祥海湾长隆度假区内",
+    "transport": "公交至长隆站",
+    "fee": "收费",
+    "description": "国际顶尖团队打造的大马戏节目《长隆秀》，常规开演时间17:00。",
+    "official_url": "https://www.chimelong.com",
+    "links": [
+      {
+        "url": "https://www.chimelong.com",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "国际马戏",
+      "长隆秀",
+      "演艺盛宴"
+    ],
+    "status": "auto",
+    "id": "珠海长隆横琴剧院"
+  },
+  {
     "name": "横琴国际网球中心",
     "source": "hqwlqzx",
     "city": "zhuhai",
@@ -15245,6 +15274,31 @@ module.exports = [
     ],
     "status": "auto",
     "id": "横琴国际网球中心"
+  },
+  {
+    "name": "星乐度露营小镇",
+    "source": "xld",
+    "city": "zhuhai",
+    "district": "横琴新区",
+    "type": "露营度假",
+    "address": "横琴新区环岛北路",
+    "transport": "公交至星乐度站",
+    "fee": "收费",
+    "description": "户外露营主题度假小镇，含房车、木屋、星空露营等住宿体验。",
+    "official_url": "https://www.starryland.cn",
+    "links": [
+      {
+        "url": "https://www.starryland.cn",
+        "label": "官方网站"
+      }
+    ],
+    "highlights": [
+      "户外露营",
+      "房车体验",
+      "亲子活动"
+    ],
+    "status": "auto",
+    "id": "星乐度露营小镇"
   },
   {
     "name": "横琴湿地公园",
@@ -15305,6 +15359,26 @@ module.exports = [
     ],
     "status": "auto",
     "id": "横琴口岸"
+  },
+  {
+    "name": "横琴金融岛",
+    "source": "hqjrd",
+    "city": "zhuhai",
+    "district": "横琴新区",
+    "type": "商务区",
+    "address": "横琴新区金融岛",
+    "transport": "公交至金融岛站",
+    "fee": "免费",
+    "description": "横琴新区金融商务核心区，现代建筑景观，海景优美。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "金融商务",
+      "现代建筑",
+      "海景风光"
+    ],
+    "status": "auto",
+    "id": "横琴金融岛"
   },
   {
     "name": "珠海渔女景区",
@@ -15574,6 +15648,27 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "横琴粤澳深度合作区富华紫檀博物馆"
+  },
+  {
+    "name": "珠海市古元美术馆",
+    "source": "zhuhai_gov_msg_guyuan",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "type": "美术馆",
+    "address": "香洲区梅华东路388号",
+    "transport": "",
+    "fee": "免费",
+    "description": "以中国杰出的人民美术家、美术教育家古元先生名字命名的珠海市第一座市立公益美术馆，主要履行典藏、研究、展览、教育、服务、交流等功能。",
+    "official_url": "",
+    "links": [
+      {
+        "url": "https://wgltj.zhuhai.gov.cn/ggfw/cx/msg/content/post_3900642.html",
+        "label": "珠海政府·场馆详情"
+      }
+    ],
+    "highlights": [],
+    "status": "auto",
+    "id": "珠海市古元美术馆"
   },
   {
     "name": "斗门区体育馆",
