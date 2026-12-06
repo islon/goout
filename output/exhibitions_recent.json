@@ -1,711 +1,5 @@
 [
   {
-    "title": "墨韵文脉——八大山人与17世纪以来中国写意艺术展",
-    "name": "墨韵文脉——八大山人与17世纪以来中国写意艺术展",
-    "venue": "中国美术馆",
-    "city": "beijing",
-    "start_date": "2026-09-10",
-    "end_date": "2026-12-06",
-    "link": "https://xinwen.bjd.com.cn/content/s6a4b3aded5de3eb735033ab8.html",
-    "url": "https://xinwen.bjd.com.cn/content/s6a4b3aded5de3eb735033ab8.html",
-    "description": "系统梳理17世纪以来写意文脉，扬州八怪到齐白石黄宾虹。免费参观。地铁8号线中国美术馆站。",
-    "category": "展览",
-    "fee": "免费",
-    "contact": "",
-    "family_friendly": false,
-    "source": "北京本地宝",
-    "is_family_friendly": false,
-    "booking_method": {
-      "type": "city_aggregated",
-      "app_name": "首都教育",
-      "app_type": "wechat_official_account",
-      "search_hint": "微信搜索「首都教育」公众号→看展指南",
-      "platform_url": null,
-      "city": "北京",
-      "matched_venue_type": "美术馆"
-    },
-    "verification": {
-      "status": "auto_checked",
-      "link_reachable": true,
-      "http_status": 200,
-      "source_type": "media",
-      "verified_at": "2026-07-18",
-      "verified_by": "http_check"
-    },
-    "verified": true,
-    "district": "东城区",
-    "links": [
-      {
-        "url": "https://xinwen.bjd.com.cn/content/s6a4b3aded5de3eb735033ab8.html",
-        "label": "活动详情"
-      }
-    ]
-  },
-  {
-    "title": "观妙入真——永乐宫的建筑艺术与传承",
-    "name": "观妙入真——永乐宫的建筑艺术与传承",
-    "venue": "四川博物院（一层临展二三四厅）",
-    "city": "chengdu",
-    "start_date": "2026-07-09",
-    "end_date": "2026-12-06",
-    "link": "https://cd.bendibao.com/xiuxian/huodongditu",
-    "url": "https://cd.bendibao.com/xiuxian/huodongditu",
-    "description": "永乐宫历次巡展中文物品类最丰富的一站，汇聚125件（套）珍贵文物，早鸟票29元。",
-    "category": "展览",
-    "fee": "收费",
-    "contact": "",
-    "family_friendly": true,
-    "source": "成都本地宝",
-    "booking_method": {
-      "type": "city_aggregated",
-      "app_name": "成都本地宝",
-      "app_type": "wechat_mini_program",
-      "search_hint": "微信搜索「成都本地宝」公众号→活动汇总",
-      "platform_url": null,
-      "city": "成都",
-      "matched_venue_type": "博物馆"
-    },
-    "verification": {
-      "status": "auto_checked",
-      "link_reachable": true,
-      "http_status": 200,
-      "source_type": "aggregator",
-      "verified_at": "2026-07-19",
-      "verified_by": "http_check"
-    },
-    "verified": true,
-    "venue_url": "https://www.scmuseum.cn/",
-    "district": "其他",
-    "links": [
-      {
-        "url": "https://cd.bendibao.com/xiuxian/huodongditu",
-        "label": "活动详情"
-      }
-    ]
-  },
-  {
-    "name": "成都IFS熊猫打卡活动",
-    "venue": "成都IFS国际金融中心",
-    "district": "其他",
-    "start_date": "2026-10-06",
-    "end_date": "2026-12-06",
-    "fee": "免费",
-    "description": "IFS熊猫打卡，与巨型爬墙熊猫合影，成都地标打卡。",
-    "highlights": [
-      "熊猫",
-      "打卡",
-      "地标"
-    ],
-    "type": "亲子活动",
-    "city": "chengdu",
-    "source": "成都本地宝",
-    "is_family_friendly": false,
-    "title": "成都IFS熊猫打卡活动",
-    "booking_method": {
-      "type": "city_aggregated",
-      "app_name": "安逸学艺",
-      "app_type": "wechat_mini_program",
-      "search_hint": "微信搜索「安逸学艺」小程序→四川省文化馆",
-      "platform_url": null,
-      "city": "成都"
-    },
-    "verification": {
-      "status": "auto_checked",
-      "link_reachable": null,
-      "http_status": null,
-      "source_type": "unknown",
-      "verified_at": "2026-07-18",
-      "verified_by": "source_crawl"
-    },
-    "verified": true,
-    "category": "其他"
-  },
-  {
-    "name": "两江夜游船",
-    "venue": "朝天门广场",
-    "city": "chongqing",
-    "district": "其他",
-    "start_date": "2026-10-06",
-    "end_date": "2026-12-06",
-    "fee": "收费",
-    "description": "从朝天门登船夜游长江嘉陵江，船上欣赏两岸灯火与山城立体夜景。",
-    "source": "重庆本地宝",
-    "highlights": [
-      "两江夜游",
-      "游船",
-      "夜景"
-    ],
-    "type": "亲子活动",
-    "is_family_friendly": false,
-    "title": "两江夜游船",
-    "booking_method": {
-      "type": "city_aggregated",
-      "app_name": "重庆群众文化云",
-      "app_type": "web",
-      "search_hint": "访问 cqqyg.cn 重庆群众文化云→所在区县文化馆→培训报名",
-      "platform_url": "https://www.cqqyg.cn/",
-      "city": "重庆"
-    },
-    "verification": {
-      "status": "auto_checked",
-      "link_reachable": null,
-      "http_status": null,
-      "source_type": "unknown",
-      "verified_at": "2026-07-18",
-      "verified_by": "source_crawl"
-    },
-    "verified": true,
-    "category": "其他"
-  },
-  {
-    "title": "广州图书馆暑期系列活动",
-    "name": "广州图书馆暑期系列活动",
-    "venue": "广州图书馆",
-    "city": "guangzhou",
-    "start_date": "2026-10-06",
-    "end_date": "2026-12-06",
-    "link": "https://www.gzlib.org.cn",
-    "url": "https://www.gzlib.org.cn",
-    "description": "暑期公益讲座、绘本故事会、手工制作、科普课堂等系列活动，周三全天闭馆，周一至周二、周四至周日09:00-21:00开放。",
-    "category": "亲子活动",
-    "fee": "免费",
-    "contact": "",
-    "family_friendly": true,
-    "source": "广州本地宝",
-    "is_family_friendly": true,
-    "booking_method": {
-      "type": "city_aggregated",
-      "app_name": "育文游",
-      "app_type": "wechat_mini_program",
-      "search_hint": "微信搜索「育文游」小程序→向美而行",
-      "platform_url": null,
-      "city": "广州",
-      "matched_venue_type": "图书馆"
-    },
-    "verification": {
-      "status": "auto_checked",
-      "link_reachable": true,
-      "http_status": 200,
-      "source_type": "venue",
-      "verified_at": "2026-07-18",
-      "verified_by": "http_check"
-    },
-    "verified": true,
-    "district": "天河区",
-    "links": [
-      {
-        "url": "https://www.gzlib.org.cn",
-        "label": "活动详情"
-      }
-    ]
-  },
-  {
-    "title": "广州海洋馆暑期活动",
-    "name": "广州海洋馆暑期活动",
-    "venue": "广州海洋馆",
-    "city": "guangzhou",
-    "start_date": "2026-10-06",
-    "end_date": "2026-12-06",
-    "link": "https://www.gzocean.com",
-    "url": "https://www.gzocean.com",
-    "description": "暑期推出海底探秘研学活动，包括潜水体验、海洋生物知识讲座、海底隧道夜宿等，2026届考生享专属门票优惠。",
-    "category": "讲座阅读",
-    "fee": "收费",
-    "contact": "",
-    "family_friendly": true,
-    "source": "广州本地宝",
-    "is_family_friendly": true,
-    "booking_method": {
-      "type": "city_aggregated",
-      "app_name": "育文游",
-      "app_type": "wechat_mini_program",
-      "search_hint": "微信搜索「育文游」小程序→向美而行",
-      "platform_url": null,
-      "city": "广州"
-    },
-    "verification": {
-      "status": "auto_checked",
-      "link_reachable": true,
-      "http_status": 200,
-      "source_type": "venue",
-      "verified_at": "2026-07-18",
-      "verified_by": "http_check"
-    },
-    "verified": true,
-    "district": "越秀区",
-    "links": [
-      {
-        "url": "https://www.gzocean.com",
-        "label": "活动详情"
-      }
-    ]
-  },
-  {
-    "name": "固城湖湿地观鸟",
-    "venue": "固城湖",
-    "city": "nanjing",
-    "district": "其他",
-    "start_date": "2026-10-11",
-    "end_date": "2026-12-06",
-    "fee": "免费",
-    "description": "固城湖湿地观鸟活动由观鸟爱好者带领，使用望远镜观察白鹭、苍鹭等水鸟，了解湿地生态。",
-    "source": "南京本地宝",
-    "highlights": [
-      "固城湖",
-      "观鸟",
-      "白鹭"
-    ],
-    "type": "亲子活动",
-    "is_family_friendly": false,
-    "title": "固城湖湿地观鸟",
-    "booking_method": {
-      "type": "city_aggregated",
-      "app_name": "江苏公共文化云",
-      "app_type": "wechat_mini_program",
-      "search_hint": "微信搜索「江苏公共文化云」平台→南京",
-      "platform_url": null,
-      "city": "南京"
-    },
-    "verification": {
-      "status": "auto_checked",
-      "link_reachable": null,
-      "http_status": null,
-      "source_type": "unknown",
-      "verified_at": "2026-07-18",
-      "verified_by": "source_crawl"
-    },
-    "verified": true,
-    "category": "其他"
-  },
-  {
-    "title": "塑我此生 贾科梅蒂艺术大展",
-    "name": "塑我此生 贾科梅蒂艺术大展",
-    "venue": "上海民生现代美术馆",
-    "city": "shanghai",
-    "start_date": "2026-07-17",
-    "end_date": "2026-12-06",
-    "link": "https://sh.bendibao.com/xiuxian/huodongditu",
-    "url": "https://sh.bendibao.com/xiuxian/huodongditu",
-    "description": "中法文化之春重磅大展，恰逢贾科梅蒂逝世六十周年，两百余件原作全覆盖，票价58元起。",
-    "category": "展览",
-    "fee": "收费",
-    "contact": "",
-    "family_friendly": true,
-    "source": "上海本地宝",
-    "booking_method": {
-      "type": "city_aggregated",
-      "app_name": "上海本地宝",
-      "app_type": "wechat_mini_program",
-      "search_hint": "微信搜索「上海本地宝」公众号→活动汇总",
-      "platform_url": null,
-      "city": "上海",
-      "matched_venue_type": "美术馆"
-    },
-    "verification": {
-      "status": "auto_checked",
-      "link_reachable": true,
-      "http_status": 200,
-      "source_type": "aggregator",
-      "verified_at": "2026-07-19",
-      "verified_by": "http_check"
-    },
-    "verified": true,
-    "venue_url": "https://minshengart.com/",
-    "district": "松江区",
-    "links": [
-      {
-        "url": "https://sh.bendibao.com/xiuxian/huodongditu",
-        "label": "活动详情"
-      }
-    ]
-  },
-  {
-    "title": "上海乐高乐园一周年庆典",
-    "name": "上海乐高乐园一周年庆典",
-    "venue": "上海乐高乐园",
-    "city": "shanghai",
-    "start_date": "2026-10-10",
-    "end_date": "2026-12-06",
-    "link": "https://www.legoland.com/shanghai",
-    "url": "https://www.legoland.com/shanghai",
-    "description": "一周年庆典推出乐高玩乐节，开辟约4000㎡全新区域，携手FIFA世界杯和F1两大IP，无人机互动夜光大派对贯穿周五六日。",
-    "category": "其他",
-    "fee": "收费",
-    "contact": "",
-    "family_friendly": true,
-    "source": "上海本地宝",
-    "is_family_friendly": false,
-    "booking_method": {
-      "type": "city_aggregated",
-      "app_name": "沪小游",
-      "app_type": "wechat_mini_program",
-      "search_hint": "微信搜索「沪小游」小程序",
-      "platform_url": null,
-      "city": "上海"
-    },
-    "verification": {
-      "status": "suspicious",
-      "link_reachable": false,
-      "http_status": 404,
-      "source_type": "unknown",
-      "verified_at": "2026-07-18",
-      "verified_by": "http_check"
-    },
-    "verified": false,
-    "district": "金山区",
-    "links": [
-      {
-        "url": "https://www.legoland.com/shanghai",
-        "label": "活动详情"
-      }
-    ]
-  },
-  {
-    "title": "DMP大湾区工业博览会",
-    "name": "DMP大湾区工业博览会",
-    "venue": "深圳国际会展中心",
-    "city": "shenzhen",
-    "start_date": "2026-12-03",
-    "end_date": "2026-12-06",
-    "link": "https://www.dmpsz.com/",
-    "url": "https://www.dmpsz.com/",
-    "links": [
-      {
-        "url": "https://www.dmpsz.com/",
-        "label": "活动详情"
-      }
-    ],
-    "description": "DMP大湾区工业博览会，2026-12-03至2026-12-06，深圳国际会展中心。主办方：讯通展览公司、深圳讯通展览有限公司。联系方式：翁先生  13560369448。",
-    "category": "展览",
-    "fee": "免费",
-    "contact": "翁先生  13560369448",
-    "family_friendly": false,
-    "source": "shenzhen_world",
-    "district": "宝安区"
-  },
-  {
-    "title": "2026第十四届小金话筒少儿语言才艺大赛决赛",
-    "name": "2026第十四届小金话筒少儿语言才艺大赛决赛",
-    "venue": "深圳图书馆 (深圳图书馆中心馆)",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "link": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=667858&year=2026&month=12&customizedUrl=salon",
-    "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=667858&year=2026&month=12&customizedUrl=salon",
-    "links": [
-      {
-        "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=667858&year=2026&month=12&customizedUrl=salon",
-        "label": "活动详情"
-      }
-    ],
-    "description": "主办方：深圳图书馆\n地点：中心馆 五楼报告厅\n地址：福田区福中一路2001号深圳图书馆五楼报告厅\n需预约",
-    "category": "亲子活动",
-    "fee": "免费",
-    "contact": "",
-    "family_friendly": true,
-    "source": "[福田区]szlib",
-    "city": "shenzhen",
-    "district": "福田区"
-  },
-  {
-    "title": "书海探底——智慧书库参观体验活动第724场",
-    "name": "书海探底——智慧书库参观体验活动第724场",
-    "venue": "深圳图书馆 (深圳图书馆北馆)",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "link": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=667159&year=2026&month=12&customizedUrl=salon",
-    "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=667159&year=2026&month=12&customizedUrl=salon",
-    "links": [
-      {
-        "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=667159&year=2026&month=12&customizedUrl=salon",
-        "label": "活动详情"
-      }
-    ],
-    "description": "主办方：深圳图书馆\n地点：北馆 智慧书库\n地址：深圳市龙华区腾龙路30号\n需预约",
-    "category": "讲座阅读",
-    "fee": "免费",
-    "contact": "",
-    "family_friendly": false,
-    "source": "[福田区]szlib",
-    "city": "shenzhen",
-    "district": "福田区"
-  },
-  {
-    "title": "蝶恋花 · 梁祝——沉浸式民乐聆赏会",
-    "name": "蝶恋花 · 梁祝——沉浸式民乐聆赏会",
-    "venue": "深圳图书馆 (深圳图书馆中心馆)",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "link": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=664361&year=2026&month=12&customizedUrl=salon",
-    "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=664361&year=2026&month=12&customizedUrl=salon",
-    "links": [
-      {
-        "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=664361&year=2026&month=12&customizedUrl=salon",
-        "label": "活动详情"
-      }
-    ],
-    "description": "主办方：深圳图书馆\n地点：中心馆 五楼聚艺厅\n地址：福田区福中一路2001号深圳图书馆五楼聚艺厅\n备注：9:30即可入场，同步播放暖场导赏视频。专业级高保真音响 + CD纯聆听模式，邀您沉浸式感受纯粹音质。活动免费开放，无需预约，现场签到，依序入场。",
-    "category": "演出",
-    "fee": "免费",
-    "contact": "",
-    "family_friendly": false,
-    "source": "[福田区]szlib",
-    "city": "shenzhen",
-    "district": "福田区"
-  },
-  {
-    "title": "山海乘风·阅见亚太——深圳图书馆馆藏APEC主题文献展”参观活动第34场",
-    "name": "山海乘风·阅见亚太——深圳图书馆馆藏APEC主题文献展”参观活动第34场",
-    "venue": "深圳图书馆 (深圳图书馆北馆)",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "link": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=667332&year=2026&month=12&customizedUrl=salon",
-    "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=667332&year=2026&month=12&customizedUrl=salon",
-    "links": [
-      {
-        "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=667332&year=2026&month=12&customizedUrl=salon",
-        "label": "活动详情"
-      }
-    ],
-    "description": "主办方：深圳图书馆\n地点：北馆 1F悦读大厅\n地址：深圳市龙华区腾龙路30号\n需预约\n备注：1.预约面向携带6-12岁少儿读者的成人读者，预约成功后最多可携带两位6-12岁儿童；2.成人读者个人观展无需预约；3.签到处位于深圳图书馆北馆1F正门右侧入口处，请提前十分钟到达集合点签到，参观讲解准时开始，过时不候；4.参观过程请自觉遵守本馆各项规章制度，参观区域仅限该展览区域。",
-    "category": "展览",
-    "fee": "免费",
-    "contact": "",
-    "family_friendly": true,
-    "source": "[福田区]szlib",
-    "city": "shenzhen",
-    "district": "福田区"
-  },
-  {
-    "title": "天籁 · 戏梦 · 归途——《何以为家》",
-    "name": "天籁 · 戏梦 · 归途——《何以为家》",
-    "venue": "深圳图书馆 (深圳图书馆中心馆)",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "link": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=664513&year=2026&month=12&customizedUrl=salon",
-    "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=664513&year=2026&month=12&customizedUrl=salon",
-    "links": [
-      {
-        "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=664513&year=2026&month=12&customizedUrl=salon",
-        "label": "活动详情"
-      }
-    ],
-    "description": "主办方：深圳图书馆\n地点：中心馆 五楼聚艺厅\n地址：福田区福中一路2001号深圳图书馆五楼聚艺厅\n备注：免费开放，无需预约，现场签到，依序入场。",
-    "category": "其他",
-    "fee": "免费",
-    "contact": "",
-    "family_friendly": false,
-    "source": "[福田区]szlib",
-    "city": "shenzhen",
-    "district": "福田区"
-  },
-  {
-    "title": "书海探底——智慧书库参观体验活动第725场",
-    "name": "书海探底——智慧书库参观体验活动第725场",
-    "venue": "深圳图书馆 (深圳图书馆北馆)",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "link": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=667162&year=2026&month=12&customizedUrl=salon",
-    "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=667162&year=2026&month=12&customizedUrl=salon",
-    "links": [
-      {
-        "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=667162&year=2026&month=12&customizedUrl=salon",
-        "label": "活动详情"
-      }
-    ],
-    "description": "主办方：深圳图书馆\n地点：北馆 智慧书库\n地址：深圳市龙华区腾龙路30号\n需预约",
-    "category": "讲座阅读",
-    "fee": "免费",
-    "contact": "",
-    "family_friendly": false,
-    "source": "[福田区]szlib",
-    "city": "shenzhen",
-    "district": "福田区"
-  },
-  {
-    "title": "中文分级故事会：去野餐",
-    "name": "中文分级故事会：去野餐",
-    "venue": "深圳图书馆 (深圳图书馆北馆)",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "link": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=666858&year=2026&month=12&customizedUrl=salon",
-    "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=666858&year=2026&month=12&customizedUrl=salon",
-    "links": [
-      {
-        "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=666858&year=2026&month=12&customizedUrl=salon",
-        "label": "活动详情"
-      }
-    ],
-    "description": "主办方：深圳图书馆\n地点：北馆 1F少儿区洞洞剧场\n地址：深圳市龙华区腾龙路30号\n需预约",
-    "category": "亲子活动",
-    "fee": "免费",
-    "contact": "",
-    "family_friendly": true,
-    "source": "[福田区]szlib",
-    "city": "shenzhen",
-    "district": "福田区"
-  },
-  {
-    "title": "六人-泰坦尼克上的中国幸存者",
-    "name": "六人-泰坦尼克上的中国幸存者",
-    "venue": "深圳图书馆 (深圳图书馆北馆)",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "link": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=667009&year=2026&month=12&customizedUrl=salon",
-    "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=667009&year=2026&month=12&customizedUrl=salon",
-    "links": [
-      {
-        "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=667009&year=2026&month=12&customizedUrl=salon",
-        "label": "活动详情"
-      }
-    ],
-    "description": "主办方：深圳图书馆\n地点：北馆 3F观影厅\n地址：龙华区腾龙路30号\n备注：年龄要求：年满12周岁以上。\n参与方式：观影座位不指定，影厅提供38个座位（包括28个标准座椅+10个坐垫），按排队顺序进厅入座，先到先得。",
-    "category": "影视放映",
-    "fee": "免费",
-    "contact": "",
-    "family_friendly": false,
-    "source": "[福田区]szlib",
-    "city": "shenzhen",
-    "district": "福田区"
-  },
-  {
-    "title": "“深读”读书沙龙 | 不被年龄定义，不被生活设限——女性终身成长的底层逻辑",
-    "name": "“深读”读书沙龙 | 不被年龄定义，不被生活设限——女性终身成长的底层逻辑",
-    "venue": "深圳图书馆 (深圳图书馆中心馆)",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "link": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=639658&year=2026&month=12&customizedUrl=salon",
-    "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=639658&year=2026&month=12&customizedUrl=salon",
-    "links": [
-      {
-        "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=639658&year=2026&month=12&customizedUrl=salon",
-        "label": "活动详情"
-      }
-    ],
-    "description": "主办方：深圳图书馆\n地点：中心馆 一楼南书房\n地址：福田区福中一路2001号深圳图书馆一楼南书房",
-    "category": "讲座阅读",
-    "fee": "免费",
-    "contact": "",
-    "family_friendly": false,
-    "source": "[福田区]szlib",
-    "city": "shenzhen",
-    "district": "福田区"
-  },
-  {
-    "title": "阅见南山·探索成长丨2026年度总结会·走读收官场",
-    "name": "阅见南山·探索成长丨2026年度总结会·走读收官场",
-    "venue": "南山图书馆",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "link": "https://activity.nslib.cn/activity/info/12161",
-    "url": "https://activity.nslib.cn/activity/info/12161",
-    "links": [
-      {
-        "url": "https://activity.nslib.cn/activity/info/12161",
-        "label": "活动详情"
-      }
-    ],
-    "description": "需预约报名。阅见南山·探索成长丨2026年度总结会·走读收官场",
-    "category": "科普活动",
-    "fee": "免费",
-    "contact": "0755-26520380",
-    "family_friendly": true,
-    "source": "[南山区]nslib",
-    "city": "shenzhen",
-    "district": "南山区"
-  },
-  {
-    "title": "南图创客空间丨VR眼镜",
-    "name": "南图创客空间丨VR眼镜",
-    "venue": "南山图书馆",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "link": "https://activity.nslib.cn/activity/info/12173",
-    "url": "https://activity.nslib.cn/activity/info/12173",
-    "links": [
-      {
-        "url": "https://activity.nslib.cn/activity/info/12173",
-        "label": "活动详情"
-      }
-    ],
-    "description": "需预约报名。南图创客空间丨VR眼镜",
-    "category": "科普活动",
-    "fee": "免费",
-    "contact": "0755-26520380",
-    "family_friendly": true,
-    "source": "[南山区]nslib",
-    "city": "shenzhen",
-    "district": "南山区"
-  },
-  {
-    "title": "悦读乐学——南图&amp;学爱学习困难知识科普公益行丨从发火到回应——接住情绪，靠近孩子",
-    "name": "悦读乐学——南图&amp;学爱学习困难知识科普公益行丨从发火到回应——接住情绪，靠近孩子",
-    "venue": "南山图书馆",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "link": "https://activity.nslib.cn/activity/info/12172",
-    "url": "https://activity.nslib.cn/activity/info/12172",
-    "links": [
-      {
-        "url": "https://activity.nslib.cn/activity/info/12172",
-        "label": "活动详情"
-      }
-    ],
-    "description": "需预约报名。悦读乐学——南图&amp;学爱学习困难知识科普公益行丨从发火到回应——接住情绪，靠近孩子",
-    "category": "讲座阅读",
-    "fee": "免费",
-    "contact": "0755-26520380",
-    "family_friendly": true,
-    "source": "[南山区]nslib",
-    "city": "shenzhen",
-    "district": "南山区"
-  },
-  {
-    "title": "法律咨询",
-    "name": "法律咨询",
-    "venue": "南山图书馆",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "link": "https://activity.nslib.cn/activity/info/12166",
-    "url": "https://activity.nslib.cn/activity/info/12166",
-    "links": [
-      {
-        "url": "https://activity.nslib.cn/activity/info/12166",
-        "label": "活动详情"
-      }
-    ],
-    "description": "需预约报名。南山图书馆公益法律咨询服务，由专业律师提供免费法律问题解答与建议，需提前预约报名。",
-    "category": "讲座阅读",
-    "fee": "免费",
-    "contact": "0755-26520380",
-    "family_friendly": true,
-    "source": "[南山区]nslib",
-    "city": "shenzhen",
-    "district": "南山区"
-  },
-  {
-    "title": "绘本半小时《百鸟羽衣》",
-    "name": "绘本半小时《百鸟羽衣》",
-    "venue": "深圳图书馆 (深圳图书馆北馆)",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "link": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=666372&year=2026&month=12&customizedUrl=salon",
-    "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=666372&year=2026&month=12&customizedUrl=salon",
-    "links": [
-      {
-        "url": "https://www.szlib.org.cn/m/activity/lectureInfo.jsp?id=666372&year=2026&month=12&customizedUrl=salon",
-        "label": "活动详情"
-      }
-    ],
-    "description": "主办方：深圳图书馆\n地点：北馆 1F少儿区洞洞剧场\n地址：深圳市龙华区腾龙路30号\n需预约",
-    "category": "亲子活动",
-    "fee": "免费",
-    "contact": "",
-    "family_friendly": true,
-    "source": "[福田区]szlib",
-    "city": "shenzhen",
-    "district": "福田区"
-  },
-  {
     "title": "森林研学与无动力乐园",
     "name": "森林研学与无动力乐园",
     "venue": "城市绿心森林公园",
@@ -135991,6 +135285,29 @@
     "district": "南山区"
   },
   {
+    "title": "科普小讲堂丨高铁和地铁有什么亲缘关系",
+    "name": "科普小讲堂丨高铁和地铁有什么亲缘关系",
+    "venue": "南山图书馆",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "link": "https://activity.nslib.cn/activity/info/12201",
+    "url": "https://activity.nslib.cn/activity/info/12201",
+    "links": [
+      {
+        "url": "https://activity.nslib.cn/activity/info/12201",
+        "label": "活动详情"
+      }
+    ],
+    "description": "需预约报名。科普小讲堂丨高铁和地铁有什么亲缘关系",
+    "category": "讲座阅读",
+    "fee": "免费",
+    "contact": "0755-26520380",
+    "family_friendly": true,
+    "source": "[南山区]nslib",
+    "city": "shenzhen",
+    "district": "南山区"
+  },
+  {
     "title": "书海探底——智慧书库参观体验活动第728场",
     "name": "书海探底——智慧书库参观体验活动第728场",
     "venue": "深圳图书馆 (深圳图书馆北馆)",
@@ -136681,6 +135998,29 @@
     "district": "福田区"
   },
   {
+    "title": "心理咨询",
+    "name": "心理咨询",
+    "venue": "南山图书馆",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-18",
+    "link": "https://activity.nslib.cn/activity/info/12164",
+    "url": "https://activity.nslib.cn/activity/info/12164",
+    "links": [
+      {
+        "url": "https://activity.nslib.cn/activity/info/12164",
+        "label": "活动详情"
+      }
+    ],
+    "description": "需预约报名。南山图书馆公益心理咨询服务，由专业心理咨询师提供一对一心理辅导，需提前预约报名。",
+    "category": "讲座阅读",
+    "fee": "免费",
+    "contact": "0755-26520380",
+    "family_friendly": true,
+    "source": "[南山区]nslib",
+    "city": "shenzhen",
+    "district": "南山区"
+  },
+  {
     "title": "书海探底——智慧书库参观体验活动第730场",
     "name": "书海探底——智慧书库参观体验活动第730场",
     "venue": "深圳图书馆 (深圳图书馆北馆)",
@@ -136932,6 +136272,29 @@
     "source": "[福田区]szlib",
     "city": "shenzhen",
     "district": "福田区"
+  },
+  {
+    "title": "如何提升你的心理韧性---《心理韧性-在压力与不确定中成长》新书分享会",
+    "name": "如何提升你的心理韧性---《心理韧性-在压力与不确定中成长》新书分享会",
+    "venue": "南山图书馆",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-19",
+    "link": "https://activity.nslib.cn/activity/info/12171",
+    "url": "https://activity.nslib.cn/activity/info/12171",
+    "links": [
+      {
+        "url": "https://activity.nslib.cn/activity/info/12171",
+        "label": "活动详情"
+      }
+    ],
+    "description": "需预约报名。如何提升你的心理韧性---《心理韧性-在压力与不确定中成长》新书分享会",
+    "category": "讲座阅读",
+    "fee": "免费",
+    "contact": "0755-26520380",
+    "family_friendly": true,
+    "source": "[南山区]nslib",
+    "city": "shenzhen",
+    "district": "南山区"
   },
   {
     "title": "书海探底——智慧书库参观体验活动第731场",
@@ -137208,6 +136571,29 @@
     "source": "[福田区]szlib",
     "city": "shenzhen",
     "district": "福田区"
+  },
+  {
+    "title": "法律咨询",
+    "name": "法律咨询",
+    "venue": "南山图书馆",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-20",
+    "link": "https://activity.nslib.cn/activity/info/12168",
+    "url": "https://activity.nslib.cn/activity/info/12168",
+    "links": [
+      {
+        "url": "https://activity.nslib.cn/activity/info/12168",
+        "label": "活动详情"
+      }
+    ],
+    "description": "需预约报名。南山图书馆公益法律咨询服务，由专业律师提供免费法律问题解答与建议，需提前预约报名。",
+    "category": "讲座阅读",
+    "fee": "免费",
+    "contact": "0755-26520380",
+    "family_friendly": true,
+    "source": "[南山区]nslib",
+    "city": "shenzhen",
+    "district": "南山区"
   },
   {
     "title": "“2026WE纪录 · 终评入围作品展映”01风过故土 心有归处",

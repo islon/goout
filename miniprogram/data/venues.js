@@ -524,27 +524,6 @@ module.exports = [
     "id": "上海博物馆人民广场馆"
   },
   {
-    "name": "上海民生现代美术馆",
-    "source": "shanghai_gov_art_22",
-    "city": "shanghai",
-    "district": "黄浦区",
-    "type": "美术馆",
-    "address": "黄浦区威海路48号5-6F",
-    "transport": "",
-    "fee": "收费",
-    "description": "上海民生现代美术馆是位于上海的美术馆，面向亲子家庭与青少年常态化开展活动。门票收费，地址位于黄浦区威海路48号5-6F；建议出行前通过官方渠道确认开放时间与预约要求。",
-    "official_url": "",
-    "links": [
-      {
-        "url": "https://whlyj.sh.gov.cn/msg/20250928/db0cbc0a1edf478f99c4900522a56e3b.html",
-        "label": "上海政府·场馆目录"
-      }
-    ],
-    "highlights": [],
-    "status": "auto",
-    "id": "上海民生现代美术馆"
-  },
-  {
     "name": "广东省博物馆",
     "source": "gdmuseum",
     "city": "guangzhou",
@@ -1568,22 +1547,6 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "成都金牛区青少年宫"
-  },
-  {
-    "name": "四川博物院",
-    "source": "成都本地宝",
-    "city": "chengdu",
-    "district": "武侯区",
-    "type": "研学",
-    "address": "",
-    "transport": "",
-    "fee": "免费",
-    "description": "巴蜀青铜文化探秘，了解古蜀文明与青铜礼器。",
-    "official_url": "",
-    "links": [],
-    "highlights": [],
-    "status": "auto",
-    "id": "四川博物院"
   },
   {
     "name": "人民公园",
@@ -4632,6 +4595,25 @@ module.exports = [
     ],
     "status": "auto",
     "id": "上海野生动物园步行区"
+  },
+  {
+    "name": "上海海昌海洋公园虎鲸馆",
+    "source": "上海本地宝",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "type": "科普馆",
+    "address": "浦东新区银飞路166号",
+    "transport": "地铁16号线临港大道站",
+    "fee": "收费",
+    "description": "海昌海洋公园的虎鲸馆，有虎鲸表演和科普展示。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "虎鲸表演",
+      "科普"
+    ],
+    "status": "auto",
+    "id": "上海海昌海洋公园虎鲸馆"
   },
   {
     "name": "广州图书馆",
@@ -8875,6 +8857,22 @@ module.exports = [
     "highlights": [],
     "status": "auto",
     "id": "成都来福士广场"
+  },
+  {
+    "name": "四川博物院",
+    "source": "成都本地宝",
+    "city": "chengdu",
+    "district": "武侯区",
+    "type": "研学",
+    "address": "",
+    "transport": "",
+    "fee": "免费",
+    "description": "巴蜀青铜文化探秘，了解古蜀文明与青铜礼器。",
+    "official_url": "",
+    "links": [],
+    "highlights": [],
+    "status": "auto",
+    "id": "四川博物院"
   },
   {
     "name": "锦里",

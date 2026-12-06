@@ -1021,90 +1021,6 @@ module.exports = [
     ]
   },
   {
-    "title": "观妙入真——永乐宫的建筑艺术与传承",
-    "name": "观妙入真——永乐宫的建筑艺术与传承",
-    "venue": "四川博物院（一层临展二三四厅）",
-    "city": "chengdu",
-    "start_date": "2026-07-09",
-    "end_date": "2026-12-06",
-    "link": "https://cd.bendibao.com/xiuxian/huodongditu",
-    "url": "https://cd.bendibao.com/xiuxian/huodongditu",
-    "description": "永乐宫历次巡展中文物品类最丰富的一站，汇聚125件（套）珍贵文物，早鸟票29元。",
-    "category": "展览",
-    "fee": "收费",
-    "contact": "",
-    "family_friendly": true,
-    "source": "成都本地宝",
-    "booking_method": {
-      "type": "city_aggregated",
-      "app_name": "成都本地宝",
-      "app_type": "wechat_mini_program",
-      "search_hint": "微信搜索「成都本地宝」公众号→活动汇总",
-      "platform_url": null,
-      "city": "成都",
-      "matched_venue_type": "博物馆"
-    },
-    "verification": {
-      "status": "auto_checked",
-      "link_reachable": true,
-      "http_status": 200,
-      "source_type": "aggregator",
-      "verified_at": "2026-07-19",
-      "verified_by": "http_check"
-    },
-    "verified": true,
-    "venue_url": "https://www.scmuseum.cn/",
-    "district": "其他",
-    "links": [
-      {
-        "url": "https://cd.bendibao.com/xiuxian/huodongditu",
-        "label": "活动详情"
-      }
-    ]
-  },
-  {
-    "title": "塑我此生 贾科梅蒂艺术大展",
-    "name": "塑我此生 贾科梅蒂艺术大展",
-    "venue": "上海民生现代美术馆",
-    "city": "shanghai",
-    "start_date": "2026-07-17",
-    "end_date": "2026-12-06",
-    "link": "https://sh.bendibao.com/xiuxian/huodongditu",
-    "url": "https://sh.bendibao.com/xiuxian/huodongditu",
-    "description": "中法文化之春重磅大展，恰逢贾科梅蒂逝世六十周年，两百余件原作全覆盖，票价58元起。",
-    "category": "展览",
-    "fee": "收费",
-    "contact": "",
-    "family_friendly": true,
-    "source": "上海本地宝",
-    "booking_method": {
-      "type": "city_aggregated",
-      "app_name": "上海本地宝",
-      "app_type": "wechat_mini_program",
-      "search_hint": "微信搜索「上海本地宝」公众号→活动汇总",
-      "platform_url": null,
-      "city": "上海",
-      "matched_venue_type": "美术馆"
-    },
-    "verification": {
-      "status": "auto_checked",
-      "link_reachable": true,
-      "http_status": 200,
-      "source_type": "aggregator",
-      "verified_at": "2026-07-19",
-      "verified_by": "http_check"
-    },
-    "verified": true,
-    "venue_url": "https://minshengart.com/",
-    "district": "松江区",
-    "links": [
-      {
-        "url": "https://sh.bendibao.com/xiuxian/huodongditu",
-        "label": "活动详情"
-      }
-    ]
-  },
-  {
     "name": "儿童北京大兴区演出课程",
     "venue": "北京大兴区动物园",
     "city": "beijing",
@@ -22813,6 +22729,84 @@ module.exports = [
     "links": [
       {
         "url": "https://wtl.sz.gov.cn/",
+        "label": "活动详情"
+      }
+    ]
+  },
+  {
+    "title": "茂盛世居客家民俗展厅",
+    "name": "茂盛世居客家民俗展厅",
+    "venue": "茂盛世居客家民俗展厅",
+    "city": "shenzhen",
+    "district": "龙岗区",
+    "type": "客家围屋展馆",
+    "start_date": "2026-07-19",
+    "end_date": "2026-12-31",
+    "link": "https://wtl.sz.gov.cn/ggfw/whl/bwgylb/index.html",
+    "url": "https://wtl.sz.gov.cn/ggfw/whl/bwgylb/index.html",
+    "venue_url": "https://wtl.sz.gov.cn/ggfw/whl/bwgylb/index.html",
+    "description": "百年客家围屋、农耕器具、客家生活科普",
+    "category": "展览",
+    "fee": "免费",
+    "contact": "",
+    "family_friendly": true,
+    "source": "other_shenzhen",
+    "booking_method": "免预约",
+    "address": "龙岗区横岗街道四联社区",
+    "metro": "14号线四联站",
+    "opening_hours": "9:00-17:00，周一闭馆",
+    "age_range": "4-15岁",
+    "verification": {
+      "status": "verified",
+      "link_reachable": true,
+      "http_status": 200,
+      "source_type": "government",
+      "verified_at": "2026-07-19",
+      "verified_by": "domain_check"
+    },
+    "verified": false,
+    "links": [
+      {
+        "url": "https://wtl.sz.gov.cn/ggfw/whl/bwgylb/index.html",
+        "label": "活动详情"
+      }
+    ]
+  },
+  {
+    "title": "大运地铁站科普通道",
+    "name": "大运地铁站科普通道",
+    "venue": "大运地铁站科普通道",
+    "city": "shenzhen",
+    "district": "其他",
+    "type": "地铁科普长廊",
+    "start_date": "2026-07-19",
+    "end_date": "2026-12-31",
+    "link": "https://www.lg.gov.cn",
+    "url": "https://www.lg.gov.cn",
+    "venue_url": "https://www.lg.gov.cn",
+    "description": "地铁建设、轨道安全、模拟驾驶图文科普",
+    "category": "科普活动",
+    "fee": "免费",
+    "contact": "",
+    "family_friendly": true,
+    "source": "other_shenzhen",
+    "booking_method": "免预约",
+    "address": "14号线大运站内",
+    "metro": "",
+    "opening_hours": "地铁运营时段",
+    "age_range": "4-14岁",
+    "verification": {
+      "status": "verified",
+      "link_reachable": true,
+      "http_status": 200,
+      "source_type": "government",
+      "verified_at": "2026-07-19",
+      "verified_by": "domain_check"
+    },
+    "verified": false,
+    "links": [
+      {
+        "url": "https://www.lg.gov.cn",
         "label": "活动详情"
       }
     ]
