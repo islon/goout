@@ -79,8 +79,10 @@ def enrich_exhibitions():
         print('  "其他" 来源：无')
 
 
-# 网页版只读分城市文件 output/exhibitions_{city}.json，必须同步补齐 district，否则网页区县筛选与小程序不一致
-CITY_CODES = ['shenzhen', 'guangzhou', 'shanghai', 'beijing', 'hangzhou']
+# 网页版只读分城市文件 output/exhibitions_{city}.json，必须同步补齐 district，否则网页区县筛选与小程序不一致。
+# 覆盖全部 11 城：历史上只列 5 城，导致成都/重庆/南京/武汉/西安/珠海等城市网页版区县筛选拿不到补齐结果。
+CITY_CODES = ['shenzhen', 'guangzhou', 'shanghai', 'beijing', 'hangzhou',
+              'chengdu', 'chongqing', 'nanjing', 'wuhan', 'xian', 'zhuhai']
 
 
 def enrich_city_files():

@@ -33,7 +33,7 @@
     },
     "verified": true,
     "venue_url": "https://www.hubeimuseum.net/",
-    "district": "其他",
+    "district": "江汉区",
     "links": [
       {
         "url": "https://wh.bendibao.com/xiuxian/huodongditu",
@@ -75,7 +75,7 @@
     },
     "verified": true,
     "venue_url": "https://www.hubeimuseum.net/",
-    "district": "其他",
+    "district": "武昌区",
     "links": [
       {
         "url": "https://wh.bendibao.com/xiuxian/huodongditu",
@@ -116,7 +116,7 @@
       "verified_by": "http_check"
     },
     "verified": true,
-    "district": "其他",
+    "district": "江汉区",
     "links": [
       {
         "url": "https://wh.bendibao.com/xiuxian/huodongditu",
@@ -158,7 +158,7 @@
     },
     "verified": true,
     "venue_url": "https://wh.happyvalley.cn/",
-    "district": "其他",
+    "district": "武昌区",
     "links": [
       {
         "url": "https://wh.bendibao.com/xiuxian/huodongditu",
@@ -170,7 +170,7 @@
     "name": "湖北省科学技术馆机器人竞技赛",
     "venue": "湖北省科学技术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "洪山区",
     "start_date": "2026-07-17",
     "end_date": "2026-07-18",
     "fee": "收费",
@@ -207,7 +207,7 @@
     "name": "盘龙城遗址博物院青铜冶炼体验",
     "venue": "盘龙城遗址博物院",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-07-18",
     "end_date": "2026-07-18",
     "fee": "收费",
@@ -244,7 +244,7 @@
     "name": "武汉科技馆机器人体验夏令营",
     "venue": "武汉科技馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-07-18",
     "end_date": "2026-07-22",
     "fee": "收费",
@@ -282,7 +282,7 @@
     "name": "中科院武汉植物园夜探",
     "venue": "中科院武汉植物园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-30",
     "fee": "收费",
@@ -313,13 +313,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "后官湖湿地公园观鸟营",
     "venue": "后官湖湿地公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "蔡甸区",
     "start_date": "2026-07-18",
     "end_date": "2026-07-18",
     "fee": "免费",
@@ -351,13 +351,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "武汉海昌极地海洋公园极地探险营",
     "venue": "武汉海昌极地海洋公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "东西湖区",
     "start_date": "2026-07-18",
     "end_date": "2026-07-19",
     "fee": "收费",
@@ -395,7 +395,7 @@
     "name": "汉秀剧场亲子专场",
     "venue": "汉秀剧场",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-18",
     "end_date": "2026-07-18",
     "fee": "需购票",
@@ -432,7 +432,7 @@
     "name": "武汉市少年儿童图书馆亲子阅读营",
     "venue": "武汉市少年儿童图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-07-18",
     "end_date": "2026-07-18",
     "fee": "免费",
@@ -470,7 +470,7 @@
     "name": "木兰清凉寨萤火虫夜观",
     "venue": "木兰清凉寨",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-15",
     "fee": "收费",
@@ -501,13 +501,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "黎黄陂路夜游",
     "venue": "黎黄陂路",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-07-18",
     "end_date": "2027-01-17",
     "fee": "免费",
@@ -610,7 +610,7 @@
       "verified_by": "http_check"
     },
     "verified": true,
-    "district": "其他",
+    "district": "江汉区",
     "links": [
       {
         "url": "https://wh.bendibao.com/xiuxian/huodongditu",
@@ -622,7 +622,7 @@
     "name": "武汉博物馆江汉揽胜展厅课堂",
     "venue": "武汉博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-07-19",
     "end_date": "2026-07-19",
     "fee": "免费",
@@ -660,7 +660,7 @@
     "name": "武汉科技馆物理实验秀",
     "venue": "武汉科技馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-07-19",
     "end_date": "2026-07-19",
     "fee": "免费需预约",
@@ -736,7 +736,7 @@
     "name": "武汉欢乐谷亲子过山车体验",
     "venue": "武汉欢乐谷",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-19",
     "end_date": "2026-09-18",
     "fee": "需购票",
@@ -773,7 +773,7 @@
     "name": "湖北美术馆亲子导览",
     "venue": "湖北美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-19",
     "end_date": "2026-07-19",
     "fee": "免费",
@@ -811,7 +811,7 @@
     "name": "湖北省图书馆亲子共读营",
     "venue": "湖北省图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-19",
     "end_date": "2026-07-19",
     "fee": "免费",
@@ -849,7 +849,7 @@
     "name": "武汉图书馆公益书法班",
     "venue": "武汉图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-07-19",
     "end_date": "2026-08-23",
     "fee": "免费",
@@ -887,7 +887,7 @@
     "name": "武汉体育中心田径体验",
     "venue": "武汉体育中心",
     "city": "wuhan",
-    "district": "其他",
+    "district": "蔡甸区",
     "start_date": "2026-07-19",
     "end_date": "2026-07-19",
     "fee": "免费",
@@ -924,7 +924,7 @@
     "name": "武汉全民健身中心亲子瑜伽",
     "venue": "武汉全民健身中心",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-07-19",
     "end_date": "2026-07-19",
     "fee": "收费",
@@ -961,7 +961,7 @@
     "name": "木兰草原热气球体验",
     "venue": "木兰草原",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-07-19",
     "end_date": "2026-08-18",
     "fee": "收费",
@@ -998,7 +998,7 @@
     "name": "互动武汉东西湖区体育赛事科普",
     "venue": "武汉东西湖区美术馆",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-07-19",
     "end_date": "2027-01-18",
     "fee": "收费",
@@ -1074,7 +1074,7 @@
     "name": "湖北省博物馆考古小达人体验",
     "venue": "湖北省博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-20",
     "end_date": "2026-07-24",
     "fee": "免费需预约",
@@ -1112,7 +1112,7 @@
     "name": "东湖落雁景区观鸟",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-20",
     "end_date": "2026-07-20",
     "fee": "免费",
@@ -1144,13 +1144,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "武汉欢乐谷儿童剧专场",
     "venue": "武汉欢乐谷",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-20",
     "end_date": "2026-07-20",
     "fee": "需购票",
@@ -1187,7 +1187,7 @@
     "name": "武汉美术馆暑期艺术夏令营",
     "venue": "武汉美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-07-20",
     "end_date": "2026-07-24",
     "fee": "收费",
@@ -1225,7 +1225,7 @@
     "name": "黄鹤楼公园登楼揽胜课堂",
     "venue": "黄鹤楼公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-20",
     "end_date": "2026-07-20",
     "fee": "收费",
@@ -1263,7 +1263,7 @@
     "name": "木兰草原夏令营",
     "venue": "木兰草原",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-07-20",
     "end_date": "2026-07-24",
     "fee": "收费",
@@ -1330,7 +1330,7 @@
     },
     "verified": true,
     "venue_url": "https://www.hubeimuseum.net/",
-    "district": "其他",
+    "district": "武昌区",
     "links": [
       {
         "url": "https://wh.bendibao.com/xiuxian/huodongditu",
@@ -1342,7 +1342,7 @@
     "name": "中山舰博物馆舰艇模型制作",
     "venue": "中山舰博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江夏区",
     "start_date": "2026-07-21",
     "end_date": "2026-07-21",
     "fee": "收费",
@@ -1380,7 +1380,7 @@
     "name": "湖北省科学技术馆暑期科学营",
     "venue": "湖北省科学技术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "洪山区",
     "start_date": "2026-07-21",
     "end_date": "2026-07-25",
     "fee": "收费",
@@ -1417,7 +1417,7 @@
     "name": "武汉图书馆童书漂流",
     "venue": "武汉图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-07-21",
     "end_date": "2026-09-20",
     "fee": "免费",
@@ -1449,13 +1449,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "辛亥革命武昌起义纪念馆历史课堂",
     "venue": "辛亥革命武昌起义纪念馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-21",
     "end_date": "2026-07-21",
     "fee": "免费",
@@ -1492,7 +1492,7 @@
     "name": "武汉体育馆篮球训练营",
     "venue": "武汉体育馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "硚口区",
     "start_date": "2026-07-21",
     "end_date": "2026-07-27",
     "fee": "收费",
@@ -1530,7 +1530,7 @@
     "name": "木兰草原滑草嘉年华",
     "venue": "木兰草原",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-07-21",
     "end_date": "2026-09-03",
     "fee": "收费",
@@ -1561,13 +1561,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "木兰清凉寨古寨探秘",
     "venue": "木兰清凉寨",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-07-21",
     "end_date": "2026-09-20",
     "fee": "收费",
@@ -1598,7 +1598,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "走进武汉黄陂区演出日",
@@ -1718,7 +1718,7 @@
     "name": "湖北省博物馆元青花四爱图梅瓶鉴赏",
     "venue": "湖北省博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-22",
     "end_date": "2026-07-22",
     "fee": "免费需预约",
@@ -1756,7 +1756,7 @@
     "name": "武汉动物园小小饲养员体验",
     "venue": "武汉动物园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "汉阳区",
     "start_date": "2026-07-22",
     "end_date": "2026-07-22",
     "fee": "收费",
@@ -1793,7 +1793,7 @@
     "name": "武汉玛雅海滩水公园亲子水寨",
     "venue": "武汉玛雅海滩水公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-22",
     "end_date": "2026-09-21",
     "fee": "需购票",
@@ -1831,7 +1831,7 @@
     "name": "辛亥革命博物馆近代史课堂",
     "venue": "辛亥革命博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-22",
     "end_date": "2026-07-22",
     "fee": "免费",
@@ -1869,7 +1869,7 @@
     "name": "武汉体育中心网球培训",
     "venue": "武汉体育中心",
     "city": "wuhan",
-    "district": "其他",
+    "district": "蔡甸区",
     "start_date": "2026-07-22",
     "end_date": "2026-09-16",
     "fee": "收费",
@@ -1906,7 +1906,7 @@
     "name": "木兰天池森林夏令营",
     "venue": "木兰天池",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-07-22",
     "end_date": "2026-07-26",
     "fee": "收费",
@@ -1937,13 +1937,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "汉口江滩灯光秀夜游",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-07-22",
     "end_date": "2026-09-16",
     "fee": "免费",
@@ -2019,7 +2019,7 @@
     "name": "江汉关博物馆钟楼探秘",
     "venue": "江汉关博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-07-23",
     "end_date": "2026-07-23",
     "fee": "免费",
@@ -2057,7 +2057,7 @@
     "name": "武汉科技馆科学实验秀暑期专场",
     "venue": "武汉科技馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-07-23",
     "end_date": "2026-09-18",
     "fee": "免费需预约",
@@ -2095,7 +2095,7 @@
     "name": "武汉海昌极地海洋公园海豚互动",
     "venue": "武汉海昌极地海洋公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "东西湖区",
     "start_date": "2026-07-23",
     "end_date": "2026-09-22",
     "fee": "收费",
@@ -2133,7 +2133,7 @@
     "name": "武汉海昌极地海洋公园海底隧道",
     "venue": "武汉海昌极地海洋公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "东西湖区",
     "start_date": "2026-07-23",
     "end_date": "2026-09-22",
     "fee": "需购票",
@@ -2165,13 +2165,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "展览"
   },
   {
     "name": "粮道街夜市",
     "venue": "粮道街",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-23",
     "end_date": "2026-11-22",
     "fee": "部分免费",
@@ -2202,7 +2202,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "儿童武汉江岸区影视放映课程",
@@ -2282,7 +2282,7 @@
     "name": "盘龙城遗址博物院商代历史课堂",
     "venue": "盘龙城遗址博物院",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-07-24",
     "end_date": "2026-07-24",
     "fee": "免费",
@@ -2349,7 +2349,7 @@
     },
     "verified": true,
     "venue_url": "http://www.wniecm.com.cn/",
-    "district": "其他",
+    "district": "江汉区",
     "links": [
       {
         "url": "https://wh.bendibao.com/xiuxian/huodongditu",
@@ -2361,7 +2361,7 @@
     "name": "武汉自然博物馆贝林大河展厅课堂",
     "venue": "武汉自然博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "东西湖区",
     "start_date": "2026-07-25",
     "end_date": "2026-07-25",
     "fee": "免费需预约",
@@ -2399,7 +2399,7 @@
     "name": "武汉科技馆宇宙展厅研学",
     "venue": "武汉科技馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-07-25",
     "end_date": "2026-07-25",
     "fee": "免费需预约",
@@ -2437,7 +2437,7 @@
     "name": "东湖皮划艇亲子营",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-25",
     "end_date": "2026-07-25",
     "fee": "收费",
@@ -2475,7 +2475,7 @@
     "name": "武汉市少年儿童图书馆童话剧表演",
     "venue": "武汉市少年儿童图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-07-25",
     "end_date": "2026-07-25",
     "fee": "免费",
@@ -2543,7 +2543,7 @@
     },
     "verified": true,
     "venue_url": "http://www.covcec.com/",
-    "district": "其他",
+    "district": "江汉区",
     "links": [
       {
         "url": "https://wh.bendibao.com/xiuxian/huodongditu",
@@ -2555,7 +2555,7 @@
     "name": "武汉科技馆VR虚拟现实体验",
     "venue": "武汉科技馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-07-26",
     "end_date": "2026-07-26",
     "fee": "免费需预约",
@@ -2593,7 +2593,7 @@
     "name": "解放公园亲子草坪露营",
     "venue": "解放公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-07-26",
     "end_date": "2026-07-26",
     "fee": "免费",
@@ -2631,7 +2631,7 @@
     "name": "湖北美术馆水墨画课堂",
     "venue": "湖北美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-26",
     "end_date": "2026-07-26",
     "fee": "收费",
@@ -2663,13 +2663,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "武汉图书馆非遗故事会",
     "venue": "武汉图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-07-26",
     "end_date": "2026-07-26",
     "fee": "免费",
@@ -2707,7 +2707,7 @@
     "name": "东湖帆船亲子体验营",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-26",
     "end_date": "2026-07-26",
     "fee": "收费",
@@ -2745,7 +2745,7 @@
     "name": "木兰天池瀑布观光",
     "venue": "木兰天池",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-07-26",
     "end_date": "2026-09-25",
     "fee": "收费",
@@ -2776,7 +2776,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "展览"
   },
   {
     "name": "沉浸式武汉硚口区演出探索",
@@ -2896,7 +2896,7 @@
     "name": "武汉欢乐谷卡通巡游",
     "venue": "武汉欢乐谷",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-27",
     "end_date": "2026-09-26",
     "fee": "需购票",
@@ -2927,13 +2927,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "湖北省图书馆国学经典诵读",
     "venue": "湖北省图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-27",
     "end_date": "2026-07-27",
     "fee": "免费",
@@ -2965,13 +2965,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "黄鹤楼公园书法体验",
     "venue": "黄鹤楼公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-27",
     "end_date": "2026-07-27",
     "fee": "收费",
@@ -3083,7 +3083,7 @@
     "name": "湖北省科学技术馆新能源课堂",
     "venue": "湖北省科学技术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "洪山区",
     "start_date": "2026-07-28",
     "end_date": "2026-07-28",
     "fee": "免费需预约",
@@ -3120,7 +3120,7 @@
     "name": "盘龙城遗址博物院考古夏令营",
     "venue": "盘龙城遗址博物院",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-07-28",
     "end_date": "2026-07-30",
     "fee": "收费",
@@ -3269,7 +3269,7 @@
     "name": "武汉美术馆油画体验",
     "venue": "武汉美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-07-29",
     "end_date": "2026-07-29",
     "fee": "收费",
@@ -3513,7 +3513,7 @@
     "name": "武汉杂技厅暑期杂技专场",
     "venue": "武汉杂技厅",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-07-31",
     "end_date": "2026-09-30",
     "fee": "需购票",
@@ -3550,7 +3550,7 @@
     "name": "武汉体育馆游泳培训班",
     "venue": "武汉体育馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "硚口区",
     "start_date": "2026-07-31",
     "end_date": "2026-09-30",
     "fee": "收费",
@@ -3588,7 +3588,7 @@
     "name": "武昌江滩灯光秀观赏",
     "venue": "武昌江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-07-31",
     "end_date": "2026-09-30",
     "fee": "免费",
@@ -3620,7 +3620,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "体验武汉江夏区科普活动嘉年华",
@@ -3664,7 +3664,7 @@
     "name": "梦幻武汉东西湖区亲子活动之旅",
     "venue": "武汉东西湖区文化馆",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-07-31",
     "end_date": "2027-01-30",
     "fee": "收费",
@@ -3814,7 +3814,7 @@
     "name": "盘龙城遗址博物院小小考古家",
     "venue": "盘龙城遗址博物院",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-01",
     "end_date": "2026-08-01",
     "fee": "收费",
@@ -3845,13 +3845,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "武汉科技馆生命展厅探秘",
     "venue": "武汉科技馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-01",
     "end_date": "2026-08-01",
     "fee": "免费需预约",
@@ -3889,7 +3889,7 @@
     "name": "中科院武汉植物园药草园探秘",
     "venue": "中科院武汉植物园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-01",
     "end_date": "2026-08-01",
     "fee": "收费",
@@ -3920,13 +3920,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "后官湖湿地公园骑行",
     "venue": "后官湖湿地公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "蔡甸区",
     "start_date": "2026-08-01",
     "end_date": "2026-08-01",
     "fee": "免费",
@@ -3958,13 +3958,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "武汉欢乐谷水上乐园派对",
     "venue": "武汉欢乐谷",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-01",
     "end_date": "2026-09-11",
     "fee": "需购票",
@@ -3995,13 +3995,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "武汉玛雅海滩水公园电音泼水节",
     "venue": "武汉玛雅海滩水公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-01",
     "end_date": "2026-08-31",
     "fee": "需购票",
@@ -4033,13 +4033,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "武汉杂技厅魔术表演",
     "venue": "武汉杂技厅",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-08-01",
     "end_date": "2026-08-02",
     "fee": "需购票",
@@ -4070,13 +4070,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "武汉市少年儿童图书馆手工绘本制作",
     "venue": "武汉市少年儿童图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-01",
     "end_date": "2026-08-01",
     "fee": "免费",
@@ -4114,7 +4114,7 @@
     "name": "木兰草原草原音乐节",
     "venue": "木兰草原",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-01",
     "end_date": "2026-08-03",
     "fee": "收费",
@@ -4145,13 +4145,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "木兰清凉寨观星营",
     "venue": "木兰清凉寨",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-01",
     "end_date": "2026-08-31",
     "fee": "收费",
@@ -4182,13 +4182,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "木兰清凉寨露营烧烤",
     "venue": "木兰清凉寨",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-01",
     "end_date": "2026-09-26",
     "fee": "收费",
@@ -4225,7 +4225,7 @@
     "name": "武昌江滩夜市",
     "venue": "武昌江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-01",
     "end_date": "2026-10-01",
     "fee": "部分免费",
@@ -4257,13 +4257,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "江滩夜跑嘉年华",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-01",
     "end_date": "2026-08-01",
     "fee": "免费",
@@ -4295,13 +4295,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "解读武汉东西湖区展览周",
     "venue": "武汉东西湖区植物园",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-08-01",
     "end_date": "2027-01-31",
     "fee": "免费",
@@ -4376,7 +4376,7 @@
     "name": "互动武汉东西湖区演出科普",
     "venue": "武汉东西湖区会展中心",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-08-01",
     "end_date": "2027-01-31",
     "fee": "收费",
@@ -4442,7 +4442,7 @@
       "verified_by": "http_check"
     },
     "verified": true,
-    "district": "其他",
+    "district": "江汉区",
     "links": [
       {
         "url": "https://wh.bendibao.com/xiuxian/huodongditu",
@@ -4454,7 +4454,7 @@
     "name": "湖北省博物馆楚国漆器手工坊",
     "venue": "湖北省博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-02",
     "end_date": "2026-08-06",
     "fee": "收费",
@@ -4492,7 +4492,7 @@
     "name": "东湖樱花园夏日养护课堂",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-02",
     "end_date": "2026-08-02",
     "fee": "免费",
@@ -4524,7 +4524,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "中山公园花卉科普",
@@ -4568,7 +4568,7 @@
     "name": "武汉图书馆亲子手工坊",
     "venue": "武汉图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-08-02",
     "end_date": "2026-08-02",
     "fee": "免费",
@@ -4606,7 +4606,7 @@
     "name": "武汉体育中心击剑体验",
     "venue": "武汉体育中心",
     "city": "wuhan",
-    "district": "其他",
+    "district": "蔡甸区",
     "start_date": "2026-08-02",
     "end_date": "2026-08-02",
     "fee": "收费",
@@ -4643,7 +4643,7 @@
     "name": "武汉全民健身中心街舞",
     "venue": "武汉全民健身中心",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-02",
     "end_date": "2026-08-02",
     "fee": "收费",
@@ -4697,7 +4697,7 @@
     "name": "湖北省科学技术馆人工智能体验",
     "venue": "湖北省科学技术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "洪山区",
     "start_date": "2026-08-03",
     "end_date": "2026-08-03",
     "fee": "免费需预约",
@@ -4734,7 +4734,7 @@
     "name": "湖北省科学技术馆地质科普展",
     "venue": "湖北省科学技术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "洪山区",
     "start_date": "2026-08-03",
     "end_date": "2026-10-29",
     "fee": "免费",
@@ -4771,7 +4771,7 @@
     "name": "武汉海昌极地海洋公园白鲸表演",
     "venue": "武汉海昌极地海洋公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "东西湖区",
     "start_date": "2026-08-03",
     "end_date": "2026-10-03",
     "fee": "需购票",
@@ -4803,13 +4803,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "湖北省图书馆少儿编程公益课",
     "venue": "湖北省图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-03",
     "end_date": "2026-08-03",
     "fee": "免费",
@@ -4847,7 +4847,7 @@
     "name": "黄鹤楼公园楚文化研学",
     "venue": "黄鹤楼公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-03",
     "end_date": "2026-08-03",
     "fee": "收费",
@@ -4885,7 +4885,7 @@
     "name": "东湖OP级帆船培训",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-03",
     "end_date": "2026-08-07",
     "fee": "收费",
@@ -4961,7 +4961,7 @@
     "name": "中山舰博物馆抗战历史课堂",
     "venue": "中山舰博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江夏区",
     "start_date": "2026-08-04",
     "end_date": "2026-08-04",
     "fee": "免费",
@@ -4999,7 +4999,7 @@
     "name": "辛亥革命武昌起义纪念馆革命文物探秘",
     "venue": "辛亥革命武昌起义纪念馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-04",
     "end_date": "2026-08-04",
     "fee": "免费",
@@ -5030,13 +5030,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "武汉体育馆乒乓球培训",
     "venue": "武汉体育馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "硚口区",
     "start_date": "2026-08-04",
     "end_date": "2026-08-10",
     "fee": "收费",
@@ -5225,7 +5225,7 @@
     "name": "武汉博物馆近代汉口商埠研学",
     "venue": "武汉博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-08-05",
     "end_date": "2026-08-05",
     "fee": "免费",
@@ -5263,7 +5263,7 @@
     "name": "武汉科技馆化学魔术秀",
     "venue": "武汉科技馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-05",
     "end_date": "2026-08-05",
     "fee": "免费需预约",
@@ -5301,7 +5301,7 @@
     "name": "武汉动物园鸟类展区研学",
     "venue": "武汉动物园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "汉阳区",
     "start_date": "2026-08-05",
     "end_date": "2026-08-05",
     "fee": "收费",
@@ -5338,7 +5338,7 @@
     "name": "武汉玛雅海滩水公园儿童戏水区",
     "venue": "武汉玛雅海滩水公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-05",
     "end_date": "2026-10-05",
     "fee": "需购票",
@@ -5376,7 +5376,7 @@
     "name": "辛亥革命博物馆暑期研学营",
     "venue": "辛亥革命博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-05",
     "end_date": "2026-08-07",
     "fee": "免费",
@@ -5489,7 +5489,7 @@
     "name": "武汉自然博物馆昆虫标本制作",
     "venue": "武汉自然博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "东西湖区",
     "start_date": "2026-08-06",
     "end_date": "2026-08-06",
     "fee": "收费",
@@ -5527,7 +5527,7 @@
     "name": "武汉玛雅海滩水公园戏水狂欢",
     "venue": "武汉玛雅海滩水公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-06",
     "end_date": "2026-10-06",
     "fee": "需购票",
@@ -5559,13 +5559,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "武汉美术馆儿童画创作营",
     "venue": "武汉美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-06",
     "end_date": "2026-08-08",
     "fee": "收费",
@@ -5603,7 +5603,7 @@
     "name": "梦幻武汉东西湖区演出之旅",
     "venue": "武汉东西湖区文化中心",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-08-06",
     "end_date": "2027-02-05",
     "fee": "收费",
@@ -5678,7 +5678,7 @@
     "name": "东湖帆船体验",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-07",
     "end_date": "2026-09-23",
     "fee": "收费",
@@ -5716,7 +5716,7 @@
     "name": "湖北省图书馆绘本故事会",
     "venue": "湖北省图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-07",
     "end_date": "2026-10-02",
     "fee": "免费",
@@ -5754,7 +5754,7 @@
     "name": "盘龙城遗址博物院田野考古体验",
     "venue": "盘龙城遗址博物院",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-07",
     "end_date": "2026-08-07",
     "fee": "收费",
@@ -5791,7 +5791,7 @@
     "name": "东湖龙舟体验",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-07",
     "end_date": "2026-10-02",
     "fee": "收费",
@@ -5829,7 +5829,7 @@
     "name": "江汉关博物馆近代航运课堂",
     "venue": "江汉关博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-08",
     "end_date": "2026-08-08",
     "fee": "免费",
@@ -5867,7 +5867,7 @@
     "name": "武汉科技馆水展厅互动课堂",
     "venue": "武汉科技馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-08",
     "end_date": "2026-08-08",
     "fee": "免费需预约",
@@ -5905,7 +5905,7 @@
     "name": "中科院武汉植物园水生植物课堂",
     "venue": "中科院武汉植物园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-08",
     "end_date": "2026-08-08",
     "fee": "收费",
@@ -5942,7 +5942,7 @@
     "name": "武汉海昌极地海洋公园海洋科普营",
     "venue": "武汉海昌极地海洋公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "东西湖区",
     "start_date": "2026-08-08",
     "end_date": "2026-08-09",
     "fee": "收费",
@@ -5980,7 +5980,7 @@
     "name": "武汉市少年儿童图书馆国学启蒙",
     "venue": "武汉市少年儿童图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-08",
     "end_date": "2026-08-08",
     "fee": "免费",
@@ -6018,7 +6018,7 @@
     "name": "木兰天池星空观测",
     "venue": "木兰天池",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-08",
     "end_date": "2026-08-09",
     "fee": "收费",
@@ -6049,13 +6049,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "江滩广场音乐会",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-08",
     "end_date": "2026-08-08",
     "fee": "免费",
@@ -6130,7 +6130,7 @@
     "name": "解读武汉东西湖区演出周",
     "venue": "武汉东西湖区艺术中心",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-08-08",
     "end_date": "2027-02-07",
     "fee": "收费",
@@ -6244,7 +6244,7 @@
     "name": "湖北省博物馆文物拓印体验",
     "venue": "湖北省博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-09",
     "end_date": "2026-08-13",
     "fee": "收费",
@@ -6282,7 +6282,7 @@
     "name": "武汉科技馆科普剧表演",
     "venue": "武汉科技馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-09",
     "end_date": "2026-08-09",
     "fee": "免费需预约",
@@ -6320,7 +6320,7 @@
     "name": "东湖绿道亲子定向越野",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-09",
     "end_date": "2026-08-09",
     "fee": "收费",
@@ -6358,7 +6358,7 @@
     "name": "解放公园鸽子广场互动",
     "venue": "解放公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-09",
     "end_date": "2026-08-09",
     "fee": "免费",
@@ -6396,7 +6396,7 @@
     "name": "湖北美术馆版画制作",
     "venue": "湖北美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-09",
     "end_date": "2026-08-09",
     "fee": "收费",
@@ -6434,7 +6434,7 @@
     "name": "湖北省图书馆公益培训课",
     "venue": "湖北省图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-09",
     "end_date": "2026-09-24",
     "fee": "免费",
@@ -6472,7 +6472,7 @@
     "name": "武汉图书馆小读者沙龙",
     "venue": "武汉图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-08-09",
     "end_date": "2026-08-09",
     "fee": "免费",
@@ -6510,7 +6510,7 @@
     "name": "武汉市少年儿童图书馆绘本故事会",
     "venue": "武汉市少年儿童图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-09",
     "end_date": "2026-10-04",
     "fee": "免费",
@@ -6548,7 +6548,7 @@
     "name": "武汉体育中心武术夏令营",
     "venue": "武汉体育中心",
     "city": "wuhan",
-    "district": "其他",
+    "district": "蔡甸区",
     "start_date": "2026-08-09",
     "end_date": "2026-08-15",
     "fee": "收费",
@@ -6585,7 +6585,7 @@
     "name": "汉口江滩亲子运动会",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-09",
     "end_date": "2026-08-09",
     "fee": "免费",
@@ -6623,7 +6623,7 @@
     "name": "锦里沟土家风情体验",
     "venue": "锦里沟",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-09",
     "end_date": "2026-10-09",
     "fee": "收费",
@@ -6698,7 +6698,7 @@
     "name": "湖北省科学技术馆航天器模型制作",
     "venue": "湖北省科学技术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "洪山区",
     "start_date": "2026-08-10",
     "end_date": "2026-08-10",
     "fee": "收费",
@@ -6735,7 +6735,7 @@
     "name": "湖北省图书馆英语角",
     "venue": "湖北省图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-10",
     "end_date": "2026-08-10",
     "fee": "免费",
@@ -6773,7 +6773,7 @@
     "name": "黄鹤楼公园小小讲解员",
     "venue": "黄鹤楼公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-10",
     "end_date": "2026-08-12",
     "fee": "收费",
@@ -6811,7 +6811,7 @@
     "name": "东湖皮划艇培训",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-10",
     "end_date": "2026-08-14",
     "fee": "收费",
@@ -6924,7 +6924,7 @@
     "name": "辛亥革命武昌起义纪念馆红色研学营",
     "venue": "辛亥革命武昌起义纪念馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-11",
     "end_date": "2026-08-13",
     "fee": "免费",
@@ -6955,13 +6955,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "武汉体育馆足球夏令营",
     "venue": "武汉体育馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "硚口区",
     "start_date": "2026-08-11",
     "end_date": "2026-08-17",
     "fee": "收费",
@@ -6999,7 +6999,7 @@
     "name": "木兰草原蒙古包住宿",
     "venue": "木兰草原",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-11",
     "end_date": "2026-10-11",
     "fee": "收费",
@@ -7036,7 +7036,7 @@
     "name": "楚河汉街夜游",
     "venue": "楚河汉街",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-11",
     "end_date": "2027-02-10",
     "fee": "免费",
@@ -7067,7 +7067,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "title": "2026赵传武汉演唱会购票入口（门票价格+观演指南）",
@@ -7090,7 +7090,7 @@
     "name": "武汉博物馆陶瓷修复体验",
     "venue": "武汉博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-08-12",
     "end_date": "2026-08-12",
     "fee": "收费",
@@ -7128,7 +7128,7 @@
     "name": "武汉科技馆3D打印创客营",
     "venue": "武汉科技馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-12",
     "end_date": "2026-08-14",
     "fee": "收费",
@@ -7166,7 +7166,7 @@
     "name": "武汉美术馆水彩画课堂",
     "venue": "武汉美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-12",
     "end_date": "2026-08-12",
     "fee": "收费",
@@ -7198,13 +7198,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "汉口江滩夜跑活动",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-12",
     "end_date": "2026-10-08",
     "fee": "免费",
@@ -7236,13 +7236,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "武汉夜景Citywalk",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-12",
     "end_date": "2026-09-30",
     "fee": "免费",
@@ -7274,7 +7274,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "漫游武汉青山区影视放映季",
@@ -7392,7 +7392,7 @@
     "name": "武汉动物园夜行动物观察",
     "venue": "武汉动物园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "汉阳区",
     "start_date": "2026-08-13",
     "end_date": "2026-08-13",
     "fee": "收费",
@@ -7423,13 +7423,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "武汉海昌极地海洋公园水母宫",
     "venue": "武汉海昌极地海洋公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "东西湖区",
     "start_date": "2026-08-13",
     "end_date": "2026-10-13",
     "fee": "需购票",
@@ -7461,7 +7461,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "展览"
   },
   {
     "name": "暑期武汉青山区演出体验营",
@@ -7541,7 +7541,7 @@
     "name": "盘龙城遗址博物院商代玉器研学",
     "venue": "盘龙城遗址博物院",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-14",
     "end_date": "2026-08-14",
     "fee": "收费",
@@ -7578,7 +7578,7 @@
     "name": "武汉自然博物馆夜宿奇妙夜",
     "venue": "武汉自然博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "东西湖区",
     "start_date": "2026-08-15",
     "end_date": "2026-08-16",
     "fee": "收费",
@@ -7616,7 +7616,7 @@
     "name": "武汉科技馆信息展厅体验",
     "venue": "武汉科技馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-15",
     "end_date": "2026-08-15",
     "fee": "免费需预约",
@@ -7654,7 +7654,7 @@
     "name": "湖北省科学技术馆科普电影周",
     "venue": "湖北省科学技术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "洪山区",
     "start_date": "2026-08-15",
     "end_date": "2026-08-21",
     "fee": "收费",
@@ -7691,7 +7691,7 @@
     "name": "后官湖湿地公园湿地生态探秘",
     "venue": "后官湖湿地公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "蔡甸区",
     "start_date": "2026-08-15",
     "end_date": "2026-08-15",
     "fee": "免费",
@@ -7723,13 +7723,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "武汉杂技厅亲子互动专场",
     "venue": "武汉杂技厅",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-08-15",
     "end_date": "2026-08-16",
     "fee": "需购票",
@@ -7766,7 +7766,7 @@
     "name": "武汉市少年儿童图书馆科学实验小课堂",
     "venue": "武汉市少年儿童图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-15",
     "end_date": "2026-08-15",
     "fee": "免费",
@@ -7804,7 +7804,7 @@
     "name": "武汉全民健身中心攀岩",
     "venue": "武汉全民健身中心",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-15",
     "end_date": "2026-10-03",
     "fee": "收费",
@@ -7841,7 +7841,7 @@
     "name": "木兰草原亲子骑马体验",
     "venue": "木兰草原",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-15",
     "end_date": "2026-10-15",
     "fee": "收费",
@@ -7878,7 +7878,7 @@
     "name": "木兰草原那达慕大会",
     "venue": "木兰草原",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-15",
     "end_date": "2026-08-17",
     "fee": "收费",
@@ -7909,13 +7909,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "木兰天池亲子采摘",
     "venue": "木兰天池",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-15",
     "end_date": "2026-08-16",
     "fee": "收费",
@@ -7952,7 +7952,7 @@
     "name": "江滩露天瑜伽",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-15",
     "end_date": "2026-08-15",
     "fee": "免费",
@@ -8028,7 +8028,7 @@
     "name": "家庭武汉东西湖区科普活动研学营",
     "venue": "武汉东西湖区体育馆",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-08-15",
     "end_date": "2027-02-14",
     "fee": "免费",
@@ -8066,7 +8066,7 @@
     "name": "湖北省博物馆青铜器铭文探秘",
     "venue": "湖北省博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-16",
     "end_date": "2026-08-20",
     "fee": "免费需预约",
@@ -8104,7 +8104,7 @@
     "name": "中科院武汉植物园昆虫夜观",
     "venue": "中科院武汉植物园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-16",
     "end_date": "2026-08-16",
     "fee": "收费",
@@ -8141,7 +8141,7 @@
     "name": "湖北美术馆漆艺体验",
     "venue": "湖北美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-16",
     "end_date": "2026-08-16",
     "fee": "收费",
@@ -8179,7 +8179,7 @@
     "name": "武汉图书馆科普读书会",
     "venue": "武汉图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-08-16",
     "end_date": "2026-08-16",
     "fee": "免费",
@@ -8217,7 +8217,7 @@
     "name": "武汉体育中心跆拳道培训",
     "venue": "武汉体育中心",
     "city": "wuhan",
-    "district": "其他",
+    "district": "蔡甸区",
     "start_date": "2026-08-16",
     "end_date": "2026-08-22",
     "fee": "收费",
@@ -8254,7 +8254,7 @@
     "name": "武汉全民健身中心跳绳比赛",
     "venue": "武汉全民健身中心",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-16",
     "end_date": "2026-08-16",
     "fee": "免费",
@@ -8291,7 +8291,7 @@
     "name": "木兰草原星空露营节",
     "venue": "木兰草原",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-16",
     "end_date": "2026-10-11",
     "fee": "收费",
@@ -8345,7 +8345,7 @@
     "name": "湖北省科学技术馆数学奥秘探秘",
     "venue": "湖北省科学技术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "洪山区",
     "start_date": "2026-08-17",
     "end_date": "2026-08-17",
     "fee": "免费需预约",
@@ -8382,7 +8382,7 @@
     "name": "湖北省图书馆暑期阅读挑战",
     "venue": "湖北省图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-17",
     "end_date": "2026-10-17",
     "fee": "免费",
@@ -8420,7 +8420,7 @@
     "name": "湖北省图书馆图书修复体验",
     "venue": "湖北省图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-17",
     "end_date": "2026-08-17",
     "fee": "免费",
@@ -8458,7 +8458,7 @@
     "name": "黄鹤楼公园古琴雅集",
     "venue": "黄鹤楼公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-17",
     "end_date": "2026-08-17",
     "fee": "收费",
@@ -8490,13 +8490,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "东湖桨板体验",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-17",
     "end_date": "2026-08-21",
     "fee": "收费",
@@ -8572,7 +8572,7 @@
     "name": "汉秀剧场水舞秀演出",
     "venue": "汉秀剧场",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-18",
     "end_date": "2026-10-18",
     "fee": "需购票",
@@ -8609,7 +8609,7 @@
     "name": "盘龙城遗址博物院夏商周文明展",
     "venue": "盘龙城遗址博物院",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-18",
     "end_date": "2026-12-18",
     "fee": "免费",
@@ -8797,7 +8797,7 @@
     "name": "武汉博物馆小小策展人训练营",
     "venue": "武汉博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-08-19",
     "end_date": "2026-08-23",
     "fee": "收费",
@@ -8835,7 +8835,7 @@
     "name": "武汉科技馆编程启蒙课",
     "venue": "武汉科技馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-19",
     "end_date": "2026-08-21",
     "fee": "收费",
@@ -8873,7 +8873,7 @@
     "name": "汉秀剧场七夕浪漫专场",
     "venue": "汉秀剧场",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-19",
     "end_date": "2026-08-19",
     "fee": "需购票",
@@ -8910,7 +8910,7 @@
     "name": "辛亥革命博物馆革命精神讲座",
     "venue": "辛亥革命博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-19",
     "end_date": "2026-08-19",
     "fee": "免费",
@@ -8948,7 +8948,7 @@
     "name": "户部巷夜市美食",
     "venue": "户部巷",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-19",
     "end_date": "2026-12-19",
     "fee": "部分免费",
@@ -8979,13 +8979,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "长江灯光秀七夕专场",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-19",
     "end_date": "2026-08-19",
     "fee": "免费",
@@ -9017,7 +9017,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "探索武汉新洲区体育赛事演出",
@@ -9097,7 +9097,7 @@
     "name": "东湖磨山荷花赏花会",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-20",
     "end_date": "2026-10-04",
     "fee": "收费",
@@ -9129,13 +9129,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "展览"
   },
   {
     "name": "木兰山登山祈福",
     "venue": "木兰山",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-20",
     "end_date": "2026-12-20",
     "fee": "收费",
@@ -9166,13 +9166,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "武汉两江四岸灯光秀",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-20",
     "end_date": "2027-02-19",
     "fee": "免费",
@@ -9204,7 +9204,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "梦幻武汉新洲区讲座阅读之旅",
@@ -9248,7 +9248,7 @@
     "name": "盘龙城遗址博物院青铜器研学",
     "venue": "盘龙城遗址博物院",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-21",
     "end_date": "2026-08-21",
     "fee": "免费",
@@ -9285,7 +9285,7 @@
     "name": "东湖帆船夏令营",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-21",
     "end_date": "2026-08-27",
     "fee": "收费",
@@ -9317,7 +9317,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "漫游武汉江夏区体育赛事季",
@@ -9415,7 +9415,7 @@
     "name": "湖北省博物馆小小讲解员夏令营",
     "venue": "湖北省博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-22",
     "end_date": "2026-08-28",
     "fee": "免费需预约",
@@ -9453,7 +9453,7 @@
     "name": "盘龙城遗址博物院陶器修复工坊",
     "venue": "盘龙城遗址博物院",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-22",
     "end_date": "2026-08-22",
     "fee": "收费",
@@ -9490,7 +9490,7 @@
     "name": "武汉科技馆航空航天梦工场",
     "venue": "武汉科技馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-22",
     "end_date": "2026-08-22",
     "fee": "免费需预约",
@@ -9528,7 +9528,7 @@
     "name": "武汉市少年儿童图书馆英语绘本课",
     "venue": "武汉市少年儿童图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-22",
     "end_date": "2026-08-22",
     "fee": "免费",
@@ -9566,7 +9566,7 @@
     "name": "木兰天池亲子溯溪",
     "venue": "木兰天池",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-22",
     "end_date": "2026-10-08",
     "fee": "收费",
@@ -9603,7 +9603,7 @@
     "name": "木兰天池缆车观景",
     "venue": "木兰天池",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-22",
     "end_date": "2026-10-22",
     "fee": "收费",
@@ -9634,7 +9634,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "暑期武汉青山区亲子活动体验营",
@@ -9715,7 +9715,7 @@
     "name": "湖北省博物馆郧县人头骨化石探秘",
     "venue": "湖北省博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-23",
     "end_date": "2026-08-23",
     "fee": "免费需预约",
@@ -9753,7 +9753,7 @@
     "name": "湖北省科学技术馆科技馆奇妙夜",
     "venue": "湖北省科学技术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "洪山区",
     "start_date": "2026-08-23",
     "end_date": "2026-08-23",
     "fee": "收费",
@@ -9790,7 +9790,7 @@
     "name": "中科院武汉植物园亲子农耕体验",
     "venue": "中科院武汉植物园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-23",
     "end_date": "2026-08-23",
     "fee": "收费",
@@ -9827,7 +9827,7 @@
     "name": "解放公园园艺课堂",
     "venue": "解放公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-23",
     "end_date": "2026-08-23",
     "fee": "免费",
@@ -9865,7 +9865,7 @@
     "name": "湖北美术馆雕塑鉴赏",
     "venue": "湖北美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-23",
     "end_date": "2026-08-23",
     "fee": "免费",
@@ -9897,13 +9897,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "展览"
   },
   {
     "name": "武汉图书馆历史讲堂",
     "venue": "武汉图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-08-23",
     "end_date": "2026-08-23",
     "fee": "免费",
@@ -9941,7 +9941,7 @@
     "name": "湖北省科学技术馆地震体验课堂",
     "venue": "湖北省科学技术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "洪山区",
     "start_date": "2026-08-24",
     "end_date": "2026-08-24",
     "fee": "免费需预约",
@@ -9978,7 +9978,7 @@
     "name": "湖北省图书馆暑期电影周",
     "venue": "湖北省图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-24",
     "end_date": "2026-08-28",
     "fee": "免费",
@@ -10016,7 +10016,7 @@
     "name": "黄鹤楼公园非遗市集",
     "venue": "黄鹤楼公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-24",
     "end_date": "2026-08-24",
     "fee": "部分免费",
@@ -10129,7 +10129,7 @@
     "name": "家庭武汉东西湖区体育赛事研学营",
     "venue": "武汉东西湖区科技馆",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-08-24",
     "end_date": "2027-02-23",
     "fee": "收费",
@@ -10242,7 +10242,7 @@
     "name": "家庭武汉东西湖区讲座阅读研学营",
     "venue": "武汉东西湖区剧院",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-08-25",
     "end_date": "2027-02-24",
     "fee": "免费",
@@ -10431,7 +10431,7 @@
     "name": "武汉海昌极地海洋公园企鹅馆探秘",
     "venue": "武汉海昌极地海洋公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "东西湖区",
     "start_date": "2026-08-26",
     "end_date": "2026-10-26",
     "fee": "需购票",
@@ -10463,13 +10463,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "展览"
   },
   {
     "name": "武汉美术馆装置艺术体验",
     "venue": "武汉美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-26",
     "end_date": "2026-08-26",
     "fee": "收费",
@@ -10507,7 +10507,7 @@
     "name": "汉口江滩太极晨练",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-26",
     "end_date": "2026-10-26",
     "fee": "免费",
@@ -10582,7 +10582,7 @@
     "name": "武汉长江大桥夜景打卡",
     "venue": "武汉长江大桥",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-08-27",
     "end_date": "2027-02-26",
     "fee": "免费",
@@ -10613,7 +10613,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "经典武汉武昌区亲子活动探秘",
@@ -10656,7 +10656,7 @@
     "name": "互动武汉东西湖区科普活动科普",
     "venue": "武汉东西湖区体育场",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-08-27",
     "end_date": "2027-02-26",
     "fee": "免费",
@@ -10844,7 +10844,7 @@
     "name": "武汉科技馆暑期科普夏令营",
     "venue": "武汉科技馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-29",
     "end_date": "2026-09-02",
     "fee": "收费",
@@ -10882,7 +10882,7 @@
     "name": "武汉市少年儿童图书馆暑期打卡挑战",
     "venue": "武汉市少年儿童图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-29",
     "end_date": "2026-10-29",
     "fee": "免费",
@@ -10920,7 +10920,7 @@
     "name": "木兰天池避暑纳凉节",
     "venue": "木兰天池",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-29",
     "end_date": "2026-10-29",
     "fee": "收费",
@@ -10951,13 +10951,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "木兰清凉寨徒步登山",
     "venue": "木兰清凉寨",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-29",
     "end_date": "2026-10-29",
     "fee": "收费",
@@ -10988,7 +10988,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "周末武汉江岸区影视放映活动",
@@ -11162,7 +11162,7 @@
     "name": "武汉图书馆诗词大会",
     "venue": "武汉图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-08-30",
     "end_date": "2026-08-30",
     "fee": "免费",
@@ -11238,7 +11238,7 @@
     "name": "湖北省科学技术馆气象观测体验",
     "venue": "湖北省科学技术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "洪山区",
     "start_date": "2026-08-31",
     "end_date": "2026-08-31",
     "fee": "免费需预约",
@@ -11275,7 +11275,7 @@
     "name": "汉口江滩广场舞",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-08-31",
     "end_date": "2026-10-31",
     "fee": "免费",
@@ -11313,7 +11313,7 @@
     "name": "木兰天池森林氧吧徒步",
     "venue": "木兰天池",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-08-31",
     "end_date": "2026-10-26",
     "fee": "收费",
@@ -11344,13 +11344,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "汉江夜游船观光",
     "venue": "硚口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "硚口区",
     "start_date": "2026-08-31",
     "end_date": "2026-11-30",
     "fee": "收费",
@@ -11382,7 +11382,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "漫游武汉青山区体育赛事季",
@@ -11501,7 +11501,7 @@
     "name": "武汉海昌极地海洋公园海洋剧场",
     "venue": "武汉海昌极地海洋公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "东西湖区",
     "start_date": "2026-09-01",
     "end_date": "2026-11-01",
     "fee": "需购票",
@@ -11539,7 +11539,7 @@
     "name": "武汉杂技厅国际杂技精品展演",
     "venue": "武汉杂技厅",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-09-01",
     "end_date": "2026-09-06",
     "fee": "需购票",
@@ -11576,7 +11576,7 @@
     "name": "湖北美术馆摄影展",
     "venue": "湖北美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-09-01",
     "end_date": "2026-10-31",
     "fee": "免费",
@@ -11689,7 +11689,7 @@
     "name": "武汉海昌极地海洋公园北极熊观赏",
     "venue": "武汉海昌极地海洋公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "东西湖区",
     "start_date": "2026-09-02",
     "end_date": "2026-11-02",
     "fee": "需购票",
@@ -11839,7 +11839,7 @@
     "name": "武汉玛雅海滩水公园冲浪体验",
     "venue": "武汉玛雅海滩水公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-09-03",
     "end_date": "2026-10-17",
     "fee": "需购票",
@@ -11914,7 +11914,7 @@
     "name": "盘龙城遗址博物院陶器研学",
     "venue": "盘龙城遗址博物院",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-09-04",
     "end_date": "2026-09-04",
     "fee": "免费",
@@ -11945,13 +11945,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "武汉体育馆羽毛球夏令营",
     "venue": "武汉体育馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "硚口区",
     "start_date": "2026-09-04",
     "end_date": "2026-09-10",
     "fee": "收费",
@@ -12139,7 +12139,7 @@
     "name": "汉阳江滩文创市集",
     "venue": "汉阳江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "汉阳区",
     "start_date": "2026-09-05",
     "end_date": "2026-10-24",
     "fee": "部分免费",
@@ -12171,7 +12171,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "沉浸式武汉洪山区影视放映探索",
@@ -12403,7 +12403,7 @@
     "name": "湖北省科学技术馆生物多样性课堂",
     "venue": "湖北省科学技术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "洪山区",
     "start_date": "2026-09-07",
     "end_date": "2026-09-07",
     "fee": "免费需预约",
@@ -12440,7 +12440,7 @@
     "name": "木兰草原射箭体验",
     "venue": "木兰草原",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-09-07",
     "end_date": "2026-11-07",
     "fee": "收费",
@@ -12477,7 +12477,7 @@
     "name": "木兰清凉寨避暑度假",
     "venue": "木兰清凉寨",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-09-07",
     "end_date": "2026-11-07",
     "fee": "收费",
@@ -12508,7 +12508,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "家庭武汉汉阳区影视放映研学营",
@@ -12606,7 +12606,7 @@
     "name": "湖北美术馆当代艺术展",
     "venue": "湖北美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-09-08",
     "end_date": "2026-12-08",
     "fee": "免费",
@@ -12644,7 +12644,7 @@
     "name": "武汉图书馆暑期阅读季",
     "venue": "武汉图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-09-08",
     "end_date": "2026-11-08",
     "fee": "免费",
@@ -12682,7 +12682,7 @@
     "name": "武汉市少年儿童图书馆公益围棋班",
     "venue": "武汉市少年儿童图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-09-08",
     "end_date": "2026-10-27",
     "fee": "免费",
@@ -12870,7 +12870,7 @@
     "name": "探索武汉东西湖区讲座阅读演出",
     "venue": "武汉东西湖区海洋馆",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-09-09",
     "end_date": "2027-03-11",
     "fee": "免费",
@@ -12944,7 +12944,7 @@
     "name": "武汉欢乐谷夏日狂欢节",
     "venue": "武汉欢乐谷",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-09-10",
     "end_date": "2026-11-10",
     "fee": "需购票",
@@ -13019,7 +13019,7 @@
     "name": "武汉海昌极地海洋公园夜宿",
     "venue": "武汉海昌极地海洋公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "东西湖区",
     "start_date": "2026-09-11",
     "end_date": "2026-10-30",
     "fee": "收费",
@@ -13057,7 +13057,7 @@
     "name": "长江夜游船观光",
     "venue": "武汉港码头",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-09-11",
     "end_date": "2027-01-11",
     "fee": "收费",
@@ -13088,13 +13088,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "鹦鹉洲大桥夜景",
     "venue": "鹦鹉洲长江大桥",
     "city": "wuhan",
-    "district": "其他",
+    "district": "汉阳区",
     "start_date": "2026-09-11",
     "end_date": "2027-03-13",
     "fee": "免费",
@@ -13125,13 +13125,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "万松园夜市",
     "venue": "万松园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-09-11",
     "end_date": "2027-01-11",
     "fee": "部分免费",
@@ -13162,7 +13162,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "家庭武汉汉阳区演出研学营",
@@ -13281,7 +13281,7 @@
     "name": "解读武汉东西湖区影视放映周",
     "venue": "武汉东西湖区青少年宫",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-09-11",
     "end_date": "2027-03-13",
     "fee": "收费",
@@ -13319,7 +13319,7 @@
     "name": "武汉动物园大熊猫馆探秘",
     "venue": "武汉动物园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "汉阳区",
     "start_date": "2026-09-12",
     "end_date": "2026-11-09",
     "fee": "收费",
@@ -13356,7 +13356,7 @@
     "name": "武汉美术馆亲子艺术市集",
     "venue": "武汉美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-09-12",
     "end_date": "2026-09-12",
     "fee": "免费",
@@ -13657,7 +13657,7 @@
     "name": "湖北省科学技术馆创客工坊",
     "venue": "湖北省科学技术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "洪山区",
     "start_date": "2026-09-14",
     "end_date": "2026-09-14",
     "fee": "收费",
@@ -13694,7 +13694,7 @@
     "name": "汉口江滩骑行",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-09-14",
     "end_date": "2026-11-02",
     "fee": "免费",
@@ -13808,7 +13808,7 @@
     "name": "武汉欢乐谷中秋主题夜",
     "venue": "武汉欢乐谷",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-09-15",
     "end_date": "2026-09-17",
     "fee": "需购票",
@@ -13839,13 +13839,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "黄鹤楼公园中秋诗会",
     "venue": "黄鹤楼公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-09-15",
     "end_date": "2026-09-17",
     "fee": "收费",
@@ -13877,13 +13877,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "长江灯光秀中秋专场",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-09-15",
     "end_date": "2026-09-17",
     "fee": "免费",
@@ -13915,7 +13915,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "周末武汉武昌区科普活动活动",
@@ -14014,7 +14014,7 @@
     "name": "武汉全民健身中心轮滑",
     "venue": "武汉全民健身中心",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-09-16",
     "end_date": "2026-11-16",
     "fee": "收费",
@@ -14202,7 +14202,7 @@
     "name": "梦幻武汉东西湖区展览之旅",
     "venue": "武汉东西湖区公园",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-09-17",
     "end_date": "2027-03-19",
     "fee": "免费",
@@ -14278,7 +14278,7 @@
     "name": "盘龙城遗址博物院文物修复研学",
     "venue": "盘龙城遗址博物院",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-09-18",
     "end_date": "2026-09-18",
     "fee": "收费",
@@ -14465,7 +14465,7 @@
     "name": "武汉美术馆连环画展",
     "venue": "武汉美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-09-20",
     "end_date": "2026-10-20",
     "fee": "免费",
@@ -14578,7 +14578,7 @@
     "name": "木兰天池高山滑草",
     "venue": "木兰天池",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-09-21",
     "end_date": "2026-11-21",
     "fee": "收费",
@@ -14609,13 +14609,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "汉口江滩夜游市集",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-09-21",
     "end_date": "2026-11-17",
     "fee": "部分免费",
@@ -14647,13 +14647,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "探索武汉东西湖区展览演出",
     "venue": "武汉东西湖区动物园",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-09-21",
     "end_date": "2027-03-23",
     "fee": "免费",
@@ -14728,7 +14728,7 @@
     "name": "江汉关夜景打卡",
     "venue": "江汉关博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-09-22",
     "end_date": "2027-03-24",
     "fee": "免费",
@@ -14760,7 +14760,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "探索武汉汉阳区亲子活动演出",
@@ -14842,7 +14842,7 @@
     "name": "探索武汉东西湖区体育赛事演出",
     "venue": "武汉东西湖区博物馆",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-09-22",
     "end_date": "2027-03-24",
     "fee": "收费",
@@ -14880,7 +14880,7 @@
     "name": "木兰清凉寨茶园体验",
     "venue": "木兰清凉寨",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-09-24",
     "end_date": "2026-11-12",
     "fee": "收费",
@@ -14917,7 +14917,7 @@
     "name": "汉口江滩露天电影",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-09-24",
     "end_date": "2026-11-12",
     "fee": "免费",
@@ -15030,7 +15030,7 @@
     "name": "武汉玛雅海滩水公园造浪派对",
     "venue": "武汉玛雅海滩水公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-09-25",
     "end_date": "2026-11-20",
     "fee": "需购票",
@@ -15062,7 +15062,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "梦幻武汉新洲区影视放映之旅",
@@ -15199,7 +15199,7 @@
     "name": "武汉玛雅海滩水公园漂流探险",
     "venue": "武汉玛雅海滩水公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-09-26",
     "end_date": "2026-11-26",
     "fee": "需购票",
@@ -15231,7 +15231,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "漫游武汉江汉区亲子活动季",
@@ -15311,7 +15311,7 @@
     "name": "武汉欢乐谷夜场电音节",
     "venue": "武汉欢乐谷",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-09-27",
     "end_date": "2026-11-22",
     "fee": "需购票",
@@ -15342,13 +15342,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "湖北美术馆暑期儿童工作坊",
     "venue": "湖北美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-09-27",
     "end_date": "2026-11-17",
     "fee": "免费需预约",
@@ -15610,7 +15610,7 @@
     "name": "江汉路夜游步行街",
     "venue": "江汉路步行街",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-09-29",
     "end_date": "2027-03-31",
     "fee": "免费",
@@ -15641,7 +15641,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "趣味武汉硚口区体育赛事展览",
@@ -15777,7 +15777,7 @@
     "name": "武汉玛雅海滩水公园夜场嗨玩",
     "venue": "武汉玛雅海滩水公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-09-30",
     "end_date": "2026-11-26",
     "fee": "需购票",
@@ -15809,13 +15809,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "武汉长江灯光秀观赏",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-09-30",
     "end_date": "2026-11-30",
     "fee": "免费",
@@ -15847,7 +15847,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "亲子武汉硚口区演出工作坊",
@@ -15928,7 +15928,7 @@
     "name": "湖北省科学技术馆科学嘉年华",
     "venue": "湖北省科学技术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "洪山区",
     "start_date": "2026-10-01",
     "end_date": "2026-10-07",
     "fee": "部分免费",
@@ -15965,7 +15965,7 @@
     "name": "武汉欢乐谷国庆欢乐周",
     "venue": "武汉欢乐谷",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-10-01",
     "end_date": "2026-10-07",
     "fee": "需购票",
@@ -15996,13 +15996,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "汉秀剧场国庆主题演出",
     "venue": "汉秀剧场",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-10-01",
     "end_date": "2026-10-07",
     "fee": "需购票",
@@ -16039,7 +16039,7 @@
     "name": "武汉杂技厅马戏表演",
     "venue": "武汉杂技厅",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2026-10-01",
     "end_date": "2026-10-03",
     "fee": "需购票",
@@ -16070,13 +16070,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "湖北美术馆非遗手作",
     "venue": "湖北美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-10-01",
     "end_date": "2026-10-07",
     "fee": "免费",
@@ -16114,7 +16114,7 @@
     "name": "黄鹤楼公园国庆文化周",
     "venue": "黄鹤楼公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-10-01",
     "end_date": "2026-10-07",
     "fee": "收费",
@@ -16152,7 +16152,7 @@
     "name": "长江灯光秀国庆专场",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-10-01",
     "end_date": "2026-10-07",
     "fee": "免费",
@@ -16184,7 +16184,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "精彩武汉黄陂区演出节",
@@ -16282,7 +16282,7 @@
     "name": "盘龙城遗址博物院文明探源讲座",
     "venue": "盘龙城遗址博物院",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-10-02",
     "end_date": "2026-10-02",
     "fee": "免费",
@@ -16319,7 +16319,7 @@
     "name": "汉阳江滩灯光秀夜游",
     "venue": "汉阳江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "汉阳区",
     "start_date": "2026-10-02",
     "end_date": "2026-12-02",
     "fee": "免费",
@@ -16351,7 +16351,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "梦幻武汉汉阳区讲座阅读之旅",
@@ -16601,7 +16601,7 @@
     "name": "东湖夜游灯光秀",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-10-03",
     "end_date": "2026-11-24",
     "fee": "部分免费",
@@ -16633,7 +16633,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "探秘武汉江岸区科普活动月",
@@ -16752,7 +16752,7 @@
     "name": "武汉美术馆夏日画展",
     "venue": "武汉美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-10-05",
     "end_date": "2026-12-05",
     "fee": "免费",
@@ -16790,7 +16790,7 @@
     "name": "武汉美术馆书法体验",
     "venue": "武汉美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-10-05",
     "end_date": "2026-10-05",
     "fee": "免费",
@@ -16938,7 +16938,7 @@
     "name": "东湖绿道亲子骑行活动",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-10-07",
     "end_date": "2026-12-02",
     "fee": "免费",
@@ -17089,7 +17089,7 @@
     "name": "木兰天池玻璃漂流",
     "venue": "木兰天池",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-10-08",
     "end_date": "2026-12-08",
     "fee": "收费",
@@ -17120,7 +17120,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "亲子武汉黄陂区科普活动工作坊",
@@ -17238,7 +17238,7 @@
     "name": "探索武汉东西湖区影视放映演出",
     "venue": "武汉东西湖区创意园",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-10-09",
     "end_date": "2027-04-10",
     "fee": "收费",
@@ -17275,7 +17275,7 @@
     "name": "木兰草原篝火晚会",
     "venue": "木兰草原",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-10-10",
     "end_date": "2026-12-10",
     "fee": "收费",
@@ -17306,7 +17306,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "精彩武汉洪山区科普活动节",
@@ -17387,7 +17387,7 @@
     "name": "汉秀剧场暑期驻场演出",
     "venue": "汉秀剧场",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-10-11",
     "end_date": "2026-12-11",
     "fee": "需购票",
@@ -17424,7 +17424,7 @@
     "name": "辛亥革命博物馆主题展览",
     "venue": "辛亥革命博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-10-11",
     "end_date": "2027-01-10",
     "fee": "免费",
@@ -17462,7 +17462,7 @@
     "name": "两江夜游美食船",
     "venue": "武汉港码头",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-10-11",
     "end_date": "2026-12-27",
     "fee": "收费",
@@ -17493,13 +17493,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "互动武汉东西湖区亲子活动科普",
     "venue": "武汉东西湖区图书馆",
     "city": "wuhan",
-    "district": "西湖区",
+    "district": "东西湖区",
     "start_date": "2026-10-11",
     "end_date": "2027-04-12",
     "fee": "收费",
@@ -17537,7 +17537,7 @@
     "name": "木兰清凉寨樱花谷游览",
     "venue": "木兰清凉寨",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2026-10-12",
     "end_date": "2026-12-12",
     "fee": "收费",
@@ -17568,7 +17568,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "展览"
   },
   {
     "name": "探索武汉新洲区科普活动演出",
@@ -17687,7 +17687,7 @@
     "name": "武汉东湖海洋世界亲子探秘",
     "venue": "武汉东湖海洋世界",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-10-13",
     "end_date": "2026-12-13",
     "fee": "需购票",
@@ -17724,7 +17724,7 @@
     "name": "江滩夜景摄影大赛",
     "venue": "汉口江滩公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-10-13",
     "end_date": "2026-11-29",
     "fee": "免费",
@@ -17756,7 +17756,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "体验武汉青山区讲座阅读嘉年华",
@@ -17836,7 +17836,7 @@
     "name": "武汉欢乐谷暑期亲子套票",
     "venue": "武汉欢乐谷",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-10-14",
     "end_date": "2026-12-14",
     "fee": "收费",
@@ -18098,7 +18098,7 @@
     "name": "武汉欢乐谷万圣节主题夜",
     "venue": "武汉欢乐谷",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-10-15",
     "end_date": "2026-11-01",
     "fee": "需购票",
@@ -18129,13 +18129,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "东湖游泳培训",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2026-10-15",
     "end_date": "2026-12-15",
     "fee": "收费",
@@ -18247,7 +18247,7 @@
     "name": "武汉美术馆版画拓印",
     "venue": "武汉美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-10-18",
     "end_date": "2026-10-18",
     "fee": "收费",
@@ -18319,7 +18319,7 @@
     "name": "武汉渡江节方队演练",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-01",
     "end_date": "2027-07-15",
     "fee": "免费",
@@ -18351,13 +18351,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "武汉自然博物馆长江文明探源",
     "venue": "武汉自然博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "东西湖区",
     "start_date": "2027-07-03",
     "end_date": "2027-07-03",
     "fee": "免费需预约",
@@ -18395,7 +18395,7 @@
     "name": "湖北省博物馆编钟体验研学营",
     "venue": "湖北省博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-05",
     "end_date": "2027-07-10",
     "fee": "免费需预约",
@@ -18433,7 +18433,7 @@
     "name": "湖北省博物馆越王勾践剑赏析课",
     "venue": "湖北省博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-06",
     "end_date": "2027-07-06",
     "fee": "免费需预约",
@@ -18471,7 +18471,7 @@
     "name": "湖北省科学技术馆光学科普营",
     "venue": "湖北省科学技术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "洪山区",
     "start_date": "2027-07-06",
     "end_date": "2027-07-06",
     "fee": "免费需预约",
@@ -18508,7 +18508,7 @@
     "name": "中科院武汉植物园夏日花朵认知",
     "venue": "中科院武汉植物园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-06",
     "end_date": "2027-07-06",
     "fee": "收费",
@@ -18545,7 +18545,7 @@
     "name": "黄鹤楼公园诗词研学",
     "venue": "黄鹤楼公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-06",
     "end_date": "2027-07-06",
     "fee": "收费",
@@ -18583,7 +18583,7 @@
     "name": "盘龙城遗址博物院商代城址研学",
     "venue": "盘龙城遗址博物院",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2027-07-07",
     "end_date": "2027-07-07",
     "fee": "免费",
@@ -18614,13 +18614,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "辛亥革命武昌起义纪念馆红楼研学",
     "venue": "辛亥革命武昌起义纪念馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-07",
     "end_date": "2027-07-07",
     "fee": "免费",
@@ -18657,7 +18657,7 @@
     "name": "武汉博物馆武汉历史通览研学",
     "venue": "武汉博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2027-07-08",
     "end_date": "2027-07-08",
     "fee": "免费",
@@ -18695,7 +18695,7 @@
     "name": "辛亥革命博物馆首义历史研学",
     "venue": "辛亥革命博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-08",
     "end_date": "2027-07-08",
     "fee": "免费",
@@ -18733,7 +18733,7 @@
     "name": "中山舰博物馆打捞历史研学",
     "venue": "中山舰博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江夏区",
     "start_date": "2027-07-09",
     "end_date": "2027-07-09",
     "fee": "免费",
@@ -18771,7 +18771,7 @@
     "name": "武汉科技馆小小科学家训练营",
     "venue": "武汉科技馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2027-07-10",
     "end_date": "2027-07-12",
     "fee": "收费",
@@ -18809,7 +18809,7 @@
     "name": "盘龙城遗址博物院考古研学",
     "venue": "盘龙城遗址博物院",
     "city": "wuhan",
-    "district": "其他",
+    "district": "黄陂区",
     "start_date": "2027-07-10",
     "end_date": "2027-07-10",
     "fee": "免费",
@@ -18840,13 +18840,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "江汉关博物馆海关历史研学",
     "venue": "江汉关博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2027-07-11",
     "end_date": "2027-07-11",
     "fee": "免费",
@@ -18884,7 +18884,7 @@
     "name": "中科院武汉植物园植物标本制作",
     "venue": "中科院武汉植物园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-11",
     "end_date": "2027-07-11",
     "fee": "收费",
@@ -18915,13 +18915,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "东湖听涛景区自然观察",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-12",
     "end_date": "2027-07-12",
     "fee": "免费",
@@ -18953,13 +18953,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "解放公园湿地观鸟",
     "venue": "解放公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2027-07-12",
     "end_date": "2027-07-12",
     "fee": "免费",
@@ -18991,13 +18991,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "湖北美术馆陶艺体验",
     "venue": "湖北美术馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-12",
     "end_date": "2027-07-12",
     "fee": "收费",
@@ -19035,7 +19035,7 @@
     "name": "武汉图书馆绘本剧表演",
     "venue": "武汉图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江汉区",
     "start_date": "2027-07-12",
     "end_date": "2027-07-12",
     "fee": "免费",
@@ -19073,7 +19073,7 @@
     "name": "武汉动物园金丝猴课堂",
     "venue": "武汉动物园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "汉阳区",
     "start_date": "2027-07-13",
     "end_date": "2027-07-13",
     "fee": "收费",
@@ -19104,13 +19104,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "湖北省图书馆名家讲座",
     "venue": "湖北省图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-13",
     "end_date": "2027-07-13",
     "fee": "免费",
@@ -19148,7 +19148,7 @@
     "name": "黄鹤楼公园古建探秘",
     "venue": "黄鹤楼公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-13",
     "end_date": "2027-07-13",
     "fee": "收费",
@@ -19180,13 +19180,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "武汉自然博物馆恐龙化石探秘",
     "venue": "武汉自然博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "东西湖区",
     "start_date": "2027-07-14",
     "end_date": "2027-07-14",
     "fee": "免费需预约",
@@ -19224,7 +19224,7 @@
     "name": "辛亥革命武昌起义纪念馆小小讲解员",
     "venue": "辛亥革命武昌起义纪念馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-14",
     "end_date": "2027-07-16",
     "fee": "免费",
@@ -19261,7 +19261,7 @@
     "name": "湖北省博物馆曾侯乙展厅研学",
     "venue": "湖北省博物馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-15",
     "end_date": "2027-07-15",
     "fee": "免费需预约",
@@ -19299,7 +19299,7 @@
     "name": "武汉玛雅海滩水公园泼水节",
     "venue": "武汉玛雅海滩水公园",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-15",
     "end_date": "2027-07-15",
     "fee": "需购票",
@@ -19331,13 +19331,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "武汉市少年儿童图书馆小志愿者培训",
     "venue": "武汉市少年儿童图书馆",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2027-07-15",
     "end_date": "2027-07-15",
     "fee": "免费",
@@ -19375,7 +19375,7 @@
     "name": "武汉渡江节亲子体验",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-16",
     "end_date": "2027-07-16",
     "fee": "免费",
@@ -19413,7 +19413,7 @@
     "name": "武汉渡江节公开水域游泳",
     "venue": "东湖风景区",
     "city": "wuhan",
-    "district": "其他",
+    "district": "武昌区",
     "start_date": "2027-07-16",
     "end_date": "2027-07-16",
     "fee": "免费",
@@ -19462,7 +19462,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "武汉本地宝(湖北省图书馆)",
-    "district": "武昌区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -19497,7 +19497,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "武汉本地宝(湖北省图书馆)",
-    "district": "武昌区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -19532,7 +19532,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "武汉本地宝(湖北省图书馆)",
-    "district": "武昌区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -19567,7 +19567,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "腾讯新闻",
-    "district": "江汉区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -19602,7 +19602,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "腾讯新闻",
-    "district": "武昌区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -19637,7 +19637,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "腾讯新闻",
-    "district": "江岸区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -19672,7 +19672,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "腾讯新闻",
-    "district": "洪山区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -19707,7 +19707,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "腾讯新闻",
-    "district": "黄陂区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -19737,12 +19737,12 @@
     "link": "https://sw.wuhan.gov.cn/xwdt/gzdt/202607/t20260731_2827838.shtml",
     "url": "https://sw.wuhan.gov.cn/xwdt/gzdt/202607/t20260731_2827838.shtml",
     "description": "一馆双展，汇集珠宝玉石与茶叶茶器具等品类的源头好物，免费但需预约入场。",
-    "category": "博览展会",
+    "category": "展览",
     "fee": "免费需预约",
     "contact": "",
     "family_friendly": true,
     "source": "武汉商务局",
-    "district": "",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -19772,12 +19772,12 @@
     "link": "https://sw.wuhan.gov.cn/xwdt/gzdt/202607/t20260731_2827838.shtml",
     "url": "https://sw.wuhan.gov.cn/xwdt/gzdt/202607/t20260731_2827838.shtml",
     "description": "聚焦身心疗愈与康养消费，集合相关品牌与体验活动，免费但需预约入场。",
-    "category": "博览展会",
+    "category": "展览",
     "fee": "免费需预约",
     "contact": "",
     "family_friendly": true,
     "source": "武汉商务局",
-    "district": "江汉区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -19807,12 +19807,12 @@
     "link": "https://sw.wuhan.gov.cn/xwdt/gzdt/202607/t20260731_2827838.shtml",
     "url": "https://sw.wuhan.gov.cn/xwdt/gzdt/202607/t20260731_2827838.shtml",
     "description": "糖酒食品精品展与礼盒食品团购节、礼业创新落地展同期举办，汇聚食品饮料与礼品品类，免费但需预约入场。",
-    "category": "博览展会",
+    "category": "展览",
     "fee": "免费需预约",
     "contact": "",
     "family_friendly": true,
     "source": "武汉商务局",
-    "district": "江汉区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -19847,7 +19847,7 @@
     "contact": "",
     "family_friendly": false,
     "source": "湖北文旅",
-    "district": "汉阳区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -19882,7 +19882,7 @@
     "contact": "",
     "family_friendly": false,
     "source": "湖北日报",
-    "district": "武昌区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -19917,7 +19917,7 @@
     "contact": "",
     "family_friendly": false,
     "source": "湖北文旅",
-    "district": "武昌区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -19952,7 +19952,7 @@
     "contact": "",
     "family_friendly": false,
     "source": "湖北文旅",
-    "district": "武昌区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -19987,7 +19987,7 @@
     "contact": "",
     "family_friendly": false,
     "source": "湖北文旅",
-    "district": "武昌区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -20022,7 +20022,7 @@
     "contact": "",
     "family_friendly": false,
     "source": "湖北文旅",
-    "district": "江汉区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -20057,7 +20057,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "湖北文旅",
-    "district": "东西湖区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -20092,7 +20092,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "湖北文旅",
-    "district": "东西湖区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -20127,7 +20127,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "湖北文旅",
-    "district": "东西湖区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "武汉本地宝",
@@ -20367,7 +20367,7 @@
     "link": "https://www.ctdsb.net/c1722_202608/2843283.html",
     "url": "https://www.ctdsb.net/c1722_202608/2843283.html",
     "description": "武汉首次举办环东湖桨板国际赛事，设精英赛、大众赛、城市赛，联动“跳东湖”派对。",
-    "category": "其他",
+    "category": "亲子活动",
     "fee": "需购票",
     "contact": "",
     "family_friendly": true,
@@ -20402,7 +20402,7 @@
     "link": "https://baike.baidu.com/item/%E8%B7%B3%E4%B8%9C%E6%B9%96/67917051",
     "url": "https://baike.baidu.com/item/%E8%B7%B3%E4%B8%9C%E6%B9%96/67917051",
     "description": "在东湖磨山楚城举办，含潮流音乐、美食文创市集与花式跳水，2026年首次实行售票。",
-    "category": "市集",
+    "category": "亲子活动",
     "fee": "需购票",
     "contact": "",
     "family_friendly": true,

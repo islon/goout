@@ -126,6 +126,10 @@ def main():
     run_step("第2步：区县映射补齐（写入 district 字段）",
              ['python3', 'scripts/enrich_districts.py'])
 
+    # 2b. 分类规范化（category 收敛到 7 个标准分类，提升筛选可发现性）
+    run_step("第2b步：分类规范化（category 收敛到标准分类）",
+             ['python3', 'scripts/normalize_categories.py'])
+
     # 3. 验证数据
     print()
     print("=" * 60)

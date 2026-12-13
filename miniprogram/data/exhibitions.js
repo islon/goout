@@ -255,7 +255,7 @@ module.exports = [
     },
     "verified": true,
     "venue_url": "https://www.cdmnh.com/",
-    "district": "其他",
+    "district": "双流区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -297,7 +297,7 @@ module.exports = [
     },
     "verified": true,
     "venue_url": "https://www.zhiartmuseum.com/",
-    "district": "其他",
+    "district": "双流区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -338,7 +338,7 @@ module.exports = [
       "verified_by": "http_check"
     },
     "verified": true,
-    "district": "其他",
+    "district": "双流区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -362,7 +362,7 @@ module.exports = [
     "contact": "",
     "family_friendly": true,
     "source": "珠海博物馆",
-    "district": "其他"
+    "district": "香洲区"
   },
   {
     "title": "传统艺文和民俗文化展",
@@ -380,7 +380,7 @@ module.exports = [
     "contact": "",
     "family_friendly": true,
     "source": "珠海博物馆",
-    "district": "其他"
+    "district": "香洲区"
   },
   {
     "title": "共同的记忆——珠海城市变迁展",
@@ -398,7 +398,7 @@ module.exports = [
     "contact": "",
     "family_friendly": true,
     "source": "珠海博物馆",
-    "district": "其他"
+    "district": "香洲区"
   },
   {
     "title": "珠海规划展览馆城市记忆展",
@@ -416,7 +416,7 @@ module.exports = [
     "contact": "",
     "family_friendly": true,
     "source": "珠海规划展览馆",
-    "district": "其他"
+    "district": "香洲区"
   },
   {
     "title": "国家方志馆大湾区记忆展",
@@ -434,7 +434,7 @@ module.exports = [
     "contact": "",
     "family_friendly": true,
     "source": "国家方志馆",
-    "district": "其他"
+    "district": "香洲区"
   },
   {
     "title": "景山公园缆车观景体验",
@@ -470,7 +470,7 @@ module.exports = [
     "contact": "",
     "family_friendly": true,
     "source": "金湾区图书馆",
-    "district": "其他"
+    "district": "金湾区"
   },
   {
     "title": "金湾区博物馆林伟民主题陈列展",
@@ -488,7 +488,7 @@ module.exports = [
     "contact": "",
     "family_friendly": true,
     "source": "金湾区博物馆",
-    "district": "其他"
+    "district": "金湾区"
   },
   {
     "title": "金湾文物展",
@@ -506,7 +506,7 @@ module.exports = [
     "contact": "",
     "family_friendly": true,
     "source": "金湾区博物馆",
-    "district": "其他"
+    "district": "金湾区"
   },
   {
     "title": "斗门区博物馆历史展",
@@ -524,7 +524,7 @@ module.exports = [
     "contact": "",
     "family_friendly": true,
     "source": "斗门区博物馆",
-    "district": "其他"
+    "district": "斗门区"
   },
   {
     "title": "清平“阅” | “阅”时光：集章兑礼",
@@ -703,7 +703,7 @@ module.exports = [
     "contact": "",
     "family_friendly": true,
     "source": "北京旅游网",
-    "district": "朝阳区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "北京本地宝",
@@ -930,7 +930,7 @@ module.exports = [
     "link": "https://xinwen.bjd.com.cn/content/s6a45d672e4b0e45f3fd3f228.html",
     "url": "https://xinwen.bjd.com.cn/content/s6a45d672e4b0e45f3fd3f228.html",
     "description": "户外公共艺术装置群，围绕月球阳光、水冰、氧气展开科普艺术创作。",
-    "category": "休闲展览",
+    "category": "展览",
     "fee": "免费",
     "contact": "",
     "family_friendly": true,
@@ -989,7 +989,7 @@ module.exports = [
     },
     "verified": true,
     "venue_url": "https://www.shanghaimuseum.net/",
-    "district": "松江区",
+    "district": "黄浦区",
     "links": [
       {
         "url": "https://sh.bendibao.com/xiuxian/huodongditu",
@@ -1024,7 +1024,7 @@ module.exports = [
     "name": "儿童北京大兴区演出课程",
     "venue": "北京大兴区动物园",
     "city": "beijing",
-    "district": "房山区",
+    "district": "大兴区",
     "start_date": "2026-07-18",
     "end_date": "2027-01-17",
     "fee": "收费",
@@ -1061,7 +1061,7 @@ module.exports = [
     "name": "沉浸式北京密云区科普活动探索",
     "venue": "北京密云区动物园",
     "city": "beijing",
-    "district": "房山区",
+    "district": "密云区",
     "start_date": "2026-07-18",
     "end_date": "2027-01-17",
     "fee": "免费",
@@ -1135,7 +1135,7 @@ module.exports = [
     "name": "家庭广州广东美术馆亲子活动-32",
     "venue": "广东美术馆",
     "city": "guangzhou",
-    "district": "增城区",
+    "district": "从化区",
     "start_date": "2026-07-18",
     "end_date": "2027-01-17",
     "fee": "免费",
@@ -1211,7 +1211,7 @@ module.exports = [
     "name": "广州荔湾湖公园演出-100",
     "venue": "荔湾湖公园",
     "city": "guangzhou",
-    "district": "增城区",
+    "district": "越秀区",
     "start_date": "2026-07-18",
     "end_date": "2027-01-17",
     "fee": "收费",
@@ -1249,7 +1249,7 @@ module.exports = [
     "name": "青少年杭州淳安县影视放映讲座",
     "venue": "杭州淳安县海洋馆",
     "city": "hangzhou",
-    "district": "西湖区",
+    "district": "淳安县",
     "start_date": "2026-07-18",
     "end_date": "2027-01-17",
     "fee": "收费",
@@ -1286,7 +1286,7 @@ module.exports = [
     "name": "周末杭州临安区科普活动活动",
     "venue": "杭州临安区青少年宫",
     "city": "hangzhou",
-    "district": "西湖区",
+    "district": "临安区",
     "start_date": "2026-07-18",
     "end_date": "2027-01-17",
     "fee": "免费",
@@ -1324,7 +1324,7 @@ module.exports = [
     "name": "探秘杭州桐庐县演出月",
     "venue": "杭州桐庐县公园",
     "city": "hangzhou",
-    "district": "西湖区",
+    "district": "桐庐县",
     "start_date": "2026-07-18",
     "end_date": "2027-01-17",
     "fee": "收费",
@@ -1400,7 +1400,7 @@ module.exports = [
     "name": "家庭重庆武隆区科普活动研学营",
     "venue": "重庆武隆区植物园",
     "city": "chongqing",
-    "district": "其他",
+    "district": "武隆区",
     "start_date": "2026-07-18",
     "end_date": "2027-01-17",
     "fee": "免费",
@@ -1625,7 +1625,7 @@ module.exports = [
     "name": "黎黄陂路夜游",
     "venue": "黎黄陂路",
     "city": "wuhan",
-    "district": "其他",
+    "district": "江岸区",
     "start_date": "2026-07-18",
     "end_date": "2027-01-17",
     "fee": "免费",
@@ -1699,7 +1699,7 @@ module.exports = [
     "name": "华夏文旅海洋公园极地动物展",
     "venue": "华夏文旅海洋公园",
     "city": "xian",
-    "district": "其他",
+    "district": "灞桥区",
     "start_date": "2026-07-18",
     "end_date": "2027-01-17",
     "fee": "收费",
@@ -1737,7 +1737,7 @@ module.exports = [
     "name": "西安城墙夜景灯光秀",
     "venue": "西安城墙",
     "city": "xian",
-    "district": "其他",
+    "district": "碑林区",
     "start_date": "2026-07-18",
     "end_date": "2027-01-17",
     "fee": "收费",
@@ -1812,7 +1812,7 @@ module.exports = [
     "name": "欢乐北京蓝色港湾亲子活动",
     "venue": "蓝色港湾",
     "city": "beijing",
-    "district": "房山区",
+    "district": "怀柔区",
     "start_date": "2026-07-19",
     "end_date": "2027-01-18",
     "fee": "收费",
@@ -1849,7 +1849,7 @@ module.exports = [
     "name": "上海玻璃博物馆",
     "venue": "上海玻璃博物馆",
     "city": "shanghai",
-    "district": "松江区",
+    "district": "宝山区",
     "start_date": "2026-07-19",
     "end_date": "2027-01-18",
     "fee": "收费",
@@ -1887,7 +1887,7 @@ module.exports = [
     "name": "探索上海淮海路研学-53",
     "venue": "淮海路",
     "city": "shanghai",
-    "district": "松江区",
+    "district": "宝山区",
     "start_date": "2026-07-19",
     "end_date": "2027-01-18",
     "fee": "收费",
@@ -1966,7 +1966,7 @@ module.exports = [
     "name": "趣味广州白云区体育赛事展览",
     "venue": "广州白云区剧院",
     "city": "guangzhou",
-    "district": "增城区",
+    "district": "白云区",
     "start_date": "2026-07-19",
     "end_date": "2027-01-18",
     "fee": "收费",
@@ -3170,7 +3170,7 @@ module.exports = [
       "verified_by": "user_provided"
     },
     "verified": true,
-    "district": "其他",
+    "district": "南山区",
     "links": [
       {
         "url": "https://whgy.szmassart.com/nsqwhg/web/index.html",
@@ -3550,7 +3550,7 @@ module.exports = [
       "verified_by": "user_provided"
     },
     "verified": true,
-    "district": "其他",
+    "district": "南山区",
     "links": [
       {
         "url": "https://www.sz.gov.cn/",
@@ -8971,7 +8971,7 @@ module.exports = [
     "name": "人民公园",
     "venue": "人民公园",
     "city": "shenzhen",
-    "district": "罗湖区",
+    "district": "青羊区",
     "type": "城市公园",
     "start_date": "2026-07-19",
     "end_date": "2026-12-31",
@@ -14782,7 +14782,7 @@ module.exports = [
     "name": "龙华图书馆24小时阅读区",
     "venue": "龙华图书馆24小时阅读区",
     "city": "shenzhen",
-    "district": "其他",
+    "district": "龙华区",
     "type": "总馆24h自助书房",
     "start_date": "2026-07-19",
     "end_date": "2026-12-31",
@@ -15250,7 +15250,7 @@ module.exports = [
     "name": "龙华青少年宫24小时阅读区",
     "venue": "龙华青少年宫24小时阅读区",
     "city": "shenzhen",
-    "district": "其他",
+    "district": "龙华区",
     "type": "青少年宫星空24h书房",
     "start_date": "2026-07-19",
     "end_date": "2026-12-31",
@@ -17356,7 +17356,7 @@ module.exports = [
     "name": "中国版画博物馆手工体验区",
     "venue": "中国版画博物馆手工体验区",
     "city": "shenzhen",
-    "district": "其他",
+    "district": "龙华区",
     "type": "版画公教体验点",
     "start_date": "2026-07-19",
     "end_date": "2026-12-31",
@@ -17902,7 +17902,7 @@ module.exports = [
     "name": "茅洲河碧道科普展厅",
     "venue": "茅洲河碧道科普展厅",
     "city": "shenzhen",
-    "district": "其他",
+    "district": "光明区",
     "type": "水利治水科普馆",
     "start_date": "2026-07-19",
     "end_date": "2026-12-31",
@@ -17980,7 +17980,7 @@ module.exports = [
     "name": "光明群众体育中心科普区",
     "venue": "光明群众体育中心科普区",
     "city": "shenzhen",
-    "district": "其他",
+    "district": "光明区",
     "type": "体育科普长廊",
     "start_date": "2026-07-19",
     "end_date": "2026-12-31",
@@ -18682,7 +18682,7 @@ module.exports = [
     "name": "光明图书馆24小时阅读区",
     "venue": "光明图书馆24小时阅读区",
     "city": "shenzhen",
-    "district": "其他",
+    "district": "光明区",
     "type": "总馆24h自助书房",
     "start_date": "2026-07-19",
     "end_date": "2026-12-31",
@@ -19111,7 +19111,7 @@ module.exports = [
     "name": "茅洲河碧道书香亭",
     "venue": "茅洲河碧道书香亭",
     "city": "shenzhen",
-    "district": "其他",
+    "district": "光明区",
     "type": "茅洲河滨河24h书房",
     "start_date": "2026-07-19",
     "end_date": "2026-12-31",
@@ -19384,7 +19384,7 @@ module.exports = [
     "name": "光明群众体育中心户外绿地",
     "venue": "光明群众体育中心户外绿地",
     "city": "shenzhen",
-    "district": "其他",
+    "district": "光明区",
     "type": "群众体育公园",
     "start_date": "2026-07-19",
     "end_date": "2026-12-31",
@@ -20008,7 +20008,7 @@ module.exports = [
     "name": "光明文化艺术中心外围市政草坪",
     "venue": "光明文化艺术中心外围市政草坪",
     "city": "shenzhen",
-    "district": "其他",
+    "district": "光明区",
     "type": "文化艺术中心广场绿地",
     "start_date": "2026-07-19",
     "end_date": "2026-12-31",
@@ -21256,7 +21256,7 @@ module.exports = [
     "name": "茅洲河碧道全线科普展示廊",
     "venue": "茅洲河碧道全线科普展示廊",
     "city": "shenzhen",
-    "district": "其他",
+    "district": "光明区",
     "type": "水利生态科普长廊",
     "start_date": "2026-07-19",
     "end_date": "2026-12-31",

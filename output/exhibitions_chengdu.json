@@ -33,7 +33,7 @@
     },
     "verified": true,
     "venue_url": "https://www.cdmnh.com/",
-    "district": "其他",
+    "district": "双流区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -75,7 +75,7 @@
     },
     "verified": true,
     "venue_url": "https://www.a4am.com/",
-    "district": "其他",
+    "district": "双流区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -116,7 +116,7 @@
       "verified_by": "http_check"
     },
     "verified": true,
-    "district": "其他",
+    "district": "双流区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -158,7 +158,7 @@
     },
     "verified": true,
     "venue_url": "https://www.zhiartmuseum.com/",
-    "district": "其他",
+    "district": "双流区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -199,7 +199,7 @@
       "verified_by": "http_check"
     },
     "verified": true,
-    "district": "其他",
+    "district": "双流区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -240,7 +240,7 @@
       "verified_by": "http_check"
     },
     "verified": true,
-    "district": "其他",
+    "district": "双流区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -282,7 +282,7 @@
     },
     "verified": true,
     "venue_url": "https://www.cdamuseum.cn/",
-    "district": "其他",
+    "district": "双流区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -324,7 +324,7 @@
     },
     "verified": true,
     "venue_url": "https://www.cdylbwg.org.cn/",
-    "district": "其他",
+    "district": "双流区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -366,7 +366,7 @@
     },
     "verified": true,
     "venue_url": "https://www.xiling.cn/",
-    "district": "其他",
+    "district": "双流区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -408,7 +408,7 @@
     },
     "verified": true,
     "venue_url": "https://cd.happyvalley.cn/",
-    "district": "其他",
+    "district": "金牛区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -450,7 +450,7 @@
     },
     "verified": true,
     "venue_url": "https://www.haichangoceanpark.com/chengdu",
-    "district": "其他",
+    "district": "天府新区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -491,7 +491,7 @@
       "verified_by": "http_check"
     },
     "verified": true,
-    "district": "其他",
+    "district": "双流区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -533,7 +533,7 @@
     },
     "verified": true,
     "venue_url": "https://www.scmuseum.cn/",
-    "district": "其他",
+    "district": "双流区",
     "links": [
       {
         "url": "https://cd.bendibao.com/xiuxian/huodongditu",
@@ -544,7 +544,7 @@
   {
     "name": "三圣花乡花艺手作课堂",
     "venue": "三圣花乡",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-07-17",
     "end_date": "2026-08-26",
     "fee": "收费",
@@ -576,12 +576,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "天府人文艺术图书馆亲子手工",
     "venue": "天府人文艺术图书馆",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-07-17",
     "end_date": "2026-08-30",
     "fee": "免费",
@@ -619,7 +619,7 @@
   {
     "name": "武侯祠三国兵器展研学",
     "venue": "成都武侯祠博物馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-17",
     "end_date": "2026-08-30",
     "fee": "需购票",
@@ -657,7 +657,7 @@
   {
     "name": "金沙遗址玉器文化课堂",
     "venue": "成都金沙遗址博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-17",
     "end_date": "2026-08-29",
     "fee": "收费",
@@ -690,12 +690,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "锦城湖皮划艇体验",
     "venue": "锦城湖公园",
-    "district": "其他",
+    "district": "高新区",
     "start_date": "2026-07-17",
     "end_date": "2026-08-29",
     "fee": "收费",
@@ -733,7 +733,7 @@
   {
     "name": "成都蹦床公园",
     "venue": "成都蹦床馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-17",
     "end_date": "2026-08-29",
     "fee": "收费",
@@ -765,12 +765,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "街子古镇光严禅院探秘",
     "venue": "街子古镇",
-    "district": "其他",
+    "district": "崇州市",
     "start_date": "2026-07-17",
     "end_date": "2026-09-05",
     "fee": "免费",
@@ -802,12 +802,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "成都IFS屋顶花园派对",
     "venue": "成都IFS国际金融中心",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-07-17",
     "end_date": "2026-08-29",
     "fee": "免费",
@@ -844,7 +844,7 @@
   {
     "name": "环球中心亲子冰场",
     "venue": "成都环球中心",
-    "district": "其他",
+    "district": "高新区",
     "start_date": "2026-07-17",
     "end_date": "2026-08-29",
     "fee": "收费",
@@ -881,7 +881,7 @@
   {
     "name": "成都大悦城暑期乐园",
     "venue": "成都大悦城",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-17",
     "end_date": "2026-08-29",
     "fee": "收费",
@@ -918,7 +918,7 @@
   {
     "name": "成都博物馆青铜器探秘",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-22",
     "fee": "免费需预约",
@@ -956,7 +956,7 @@
   {
     "name": "金沙遗址博物馆古蜀文明夏令营",
     "venue": "成都金沙遗址博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-20",
     "fee": "收费",
@@ -994,7 +994,7 @@
   {
     "name": "四川科技馆天文观星夜",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-25",
     "fee": "收费",
@@ -1032,7 +1032,7 @@
   {
     "name": "环球中心海洋乐园科普日",
     "venue": "环球中心天堂岛海洋乐园",
-    "district": "其他",
+    "district": "高新区",
     "start_date": "2026-07-18",
     "end_date": "2026-09-12",
     "fee": "需购票",
@@ -1069,7 +1069,7 @@
   {
     "name": "青龙湖湿地公园皮划艇体验",
     "venue": "青龙湖湿地公园",
-    "district": "其他",
+    "district": "龙泉驿区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-30",
     "fee": "收费",
@@ -1107,7 +1107,7 @@
   {
     "name": "成都植物园药用植物探秘",
     "venue": "成都植物园",
-    "district": "其他",
+    "district": "新都区",
     "start_date": "2026-07-18",
     "end_date": "2026-09-10",
     "fee": "免费需预约",
@@ -1139,12 +1139,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "成都欢乐谷夏日电音节",
     "venue": "成都欢乐谷",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-22",
     "fee": "需购票",
@@ -1181,7 +1181,7 @@
   {
     "name": "成都融创水世界滑道挑战赛",
     "venue": "成都融创水世界",
-    "district": "其他",
+    "district": "都江堰市",
     "start_date": "2026-07-18",
     "end_date": "2026-08-29",
     "fee": "需购票",
@@ -1213,12 +1213,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "成都国色天乡乐园童话节",
     "venue": "成都国色天乡乐园",
-    "district": "其他",
+    "district": "温江区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-22",
     "fee": "需购票",
@@ -1255,7 +1255,7 @@
   {
     "name": "成都海昌极地海洋公园亲子嘉年华",
     "venue": "成都海昌极地海洋公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-29",
     "fee": "需购票",
@@ -1293,7 +1293,7 @@
   {
     "name": "非遗博览园蜀绣研学",
     "venue": "国际非遗博览园",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-18",
     "end_date": "2026-09-08",
     "fee": "收费",
@@ -1330,7 +1330,7 @@
   {
     "name": "成都图书馆亲子电影日",
     "venue": "成都图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-29",
     "fee": "免费",
@@ -1368,7 +1368,7 @@
   {
     "name": "杜甫草堂诗圣文化探秘",
     "venue": "成都杜甫草堂博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-29",
     "fee": "需购票",
@@ -1401,12 +1401,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "成都博物馆古钱币探秘",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-18",
     "end_date": "2026-09-10",
     "fee": "免费需预约",
@@ -1444,7 +1444,7 @@
   {
     "name": "成都网球培训营",
     "venue": "四川省体育馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-30",
     "fee": "收费",
@@ -1482,7 +1482,7 @@
   {
     "name": "成都跆拳道夏令营",
     "venue": "成都跆拳道馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-26",
     "fee": "收费",
@@ -1514,12 +1514,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "黄龙溪古镇亲子漂流",
     "venue": "黄龙溪古镇",
-    "district": "其他",
+    "district": "双流区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-29",
     "fee": "收费",
@@ -1556,7 +1556,7 @@
   {
     "name": "洛带古镇会馆探秘",
     "venue": "洛带古镇",
-    "district": "其他",
+    "district": "龙泉驿区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-28",
     "fee": "免费",
@@ -1588,12 +1588,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "平乐古镇竹海探秘",
     "venue": "平乐古镇",
-    "district": "其他",
+    "district": "邛崃市",
     "start_date": "2026-07-18",
     "end_date": "2026-09-09",
     "fee": "免费",
@@ -1625,12 +1625,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "平乐古镇民俗体验",
     "venue": "平乐古镇",
-    "district": "其他",
+    "district": "邛崃市",
     "start_date": "2026-07-18",
     "end_date": "2026-08-28",
     "fee": "免费",
@@ -1667,7 +1667,7 @@
   {
     "name": "环球中心室内冲浪体验",
     "venue": "成都环球中心",
-    "district": "其他",
+    "district": "高新区",
     "start_date": "2026-07-18",
     "end_date": "2026-09-04",
     "fee": "收费",
@@ -1704,7 +1704,7 @@
   {
     "name": "来福士广场儿童剧场",
     "venue": "成都来福士广场",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-18",
     "end_date": "2026-08-28",
     "fee": "收费",
@@ -1779,7 +1779,7 @@
   {
     "name": "四川博物院巴蜀青铜文化探秘",
     "venue": "四川博物院",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-19",
     "end_date": "2026-08-23",
     "fee": "免费需预约",
@@ -1811,12 +1811,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "四川科技馆VR太空漫步",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-19",
     "end_date": "2026-08-29",
     "fee": "收费",
@@ -1854,7 +1854,7 @@
   {
     "name": "锦里三国主题巡游",
     "venue": "锦里",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-19",
     "end_date": "2026-08-29",
     "fee": "免费",
@@ -1891,7 +1891,7 @@
   {
     "name": "黄龙溪古镇玩水节",
     "venue": "黄龙溪古镇",
-    "district": "其他",
+    "district": "双流区",
     "start_date": "2026-07-19",
     "end_date": "2026-09-18",
     "fee": "免费",
@@ -1923,7 +1923,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "震撼成都成华区演出发现-157",
@@ -1966,7 +1966,7 @@
   {
     "name": "成都博物馆陶器修复体验",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-20",
     "end_date": "2026-09-06",
     "fee": "收费",
@@ -2004,7 +2004,7 @@
   {
     "name": "海昌极地海洋公园深海夜宿",
     "venue": "成都海昌极地海洋公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-07-20",
     "end_date": "2026-08-25",
     "fee": "收费",
@@ -2037,12 +2037,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "白鹭湾湿地夏日观鹭",
     "venue": "白鹭湾湿地公园",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-07-20",
     "end_date": "2026-08-27",
     "fee": "免费",
@@ -2075,12 +2075,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "宽窄巷子糖画手作",
     "venue": "宽窄巷子",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-20",
     "end_date": "2026-08-29",
     "fee": "收费",
@@ -2112,12 +2112,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "成都图书馆国学经典诵读",
     "venue": "成都图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-20",
     "end_date": "2026-08-29",
     "fee": "免费",
@@ -2150,12 +2150,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "四川省图书馆亲子共读日",
     "venue": "四川省图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-20",
     "end_date": "2026-08-29",
     "fee": "免费",
@@ -2193,7 +2193,7 @@
   {
     "name": "安仁古镇民国服饰体验",
     "venue": "安仁古镇",
-    "district": "其他",
+    "district": "大邑县",
     "start_date": "2026-07-20",
     "end_date": "2026-08-28",
     "fee": "收费",
@@ -2230,7 +2230,7 @@
   {
     "name": "成都太古里亲子DIY工坊",
     "venue": "成都远洋太古里",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-07-20",
     "end_date": "2026-08-28",
     "fee": "收费",
@@ -2267,7 +2267,7 @@
   {
     "name": "万象城暑期童玩节",
     "venue": "成都万象城",
-    "district": "其他",
+    "district": "成华区",
     "start_date": "2026-07-20",
     "end_date": "2026-09-02",
     "fee": "免费",
@@ -2304,7 +2304,7 @@
   {
     "name": "万象城亲子科技展",
     "venue": "成都万象城",
-    "district": "其他",
+    "district": "成华区",
     "start_date": "2026-07-20",
     "end_date": "2026-09-08",
     "fee": "部分免费",
@@ -2453,7 +2453,7 @@
   {
     "name": "成都博物馆文物拓印体验",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-21",
     "end_date": "2026-09-10",
     "fee": "收费",
@@ -2491,7 +2491,7 @@
   {
     "name": "四川博物院民族服饰体验",
     "venue": "四川博物院",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-21",
     "end_date": "2026-08-29",
     "fee": "收费",
@@ -2528,7 +2528,7 @@
   {
     "name": "金沙遗址博物馆金面具探秘",
     "venue": "成都金沙遗址博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-21",
     "end_date": "2026-09-11",
     "fee": "需购票",
@@ -2566,7 +2566,7 @@
   {
     "name": "成都动物园动物科普大讲堂",
     "venue": "成都动物园",
-    "district": "其他",
+    "district": "成华区",
     "start_date": "2026-07-21",
     "end_date": "2026-09-06",
     "fee": "需购票",
@@ -2603,7 +2603,7 @@
   {
     "name": "四川科技馆火箭模型制作",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-21",
     "end_date": "2026-09-08",
     "fee": "收费",
@@ -2641,7 +2641,7 @@
   {
     "name": "天府人文艺术图书馆美术绘本课",
     "venue": "天府人文艺术图书馆",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-07-21",
     "end_date": "2026-08-29",
     "fee": "免费",
@@ -2679,7 +2679,7 @@
   {
     "name": "武侯祠刘备惠陵探秘",
     "venue": "成都武侯祠博物馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-21",
     "end_date": "2026-08-29",
     "fee": "需购票",
@@ -2712,12 +2712,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "金沙遗址青铜面具研学",
     "venue": "成都金沙遗址博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-21",
     "end_date": "2026-09-05",
     "fee": "需购票",
@@ -2750,12 +2750,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "锦城湖亲子帆船",
     "venue": "锦城湖公园",
-    "district": "其他",
+    "district": "高新区",
     "start_date": "2026-07-21",
     "end_date": "2026-08-30",
     "fee": "收费",
@@ -2793,7 +2793,7 @@
   {
     "name": "成都跑酷训练营",
     "venue": "成都跑酷场",
-    "district": "其他",
+    "district": "成华区",
     "start_date": "2026-07-21",
     "end_date": "2026-08-28",
     "fee": "收费",
@@ -2825,12 +2825,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "街子古镇康道寻幽",
     "venue": "街子古镇",
-    "district": "其他",
+    "district": "崇州市",
     "start_date": "2026-07-21",
     "end_date": "2026-08-29",
     "fee": "免费",
@@ -2867,7 +2867,7 @@
   {
     "name": "成都大悦城亲子手作日",
     "venue": "成都大悦城",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-21",
     "end_date": "2026-08-28",
     "fee": "收费",
@@ -2904,7 +2904,7 @@
   {
     "name": "成都博物馆汉代画像砖研学",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-22",
     "end_date": "2026-08-30",
     "fee": "免费需预约",
@@ -2942,7 +2942,7 @@
   {
     "name": "金沙遗址博物馆象牙发掘体验",
     "venue": "成都金沙遗址博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-22",
     "end_date": "2026-09-07",
     "fee": "收费",
@@ -2980,7 +2980,7 @@
   {
     "name": "四川科技馆电磁大探索",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-22",
     "end_date": "2026-09-12",
     "fee": "免费需预约",
@@ -3018,7 +3018,7 @@
   {
     "name": "成都植物园亲子插花课",
     "venue": "成都植物园",
-    "district": "其他",
+    "district": "新都区",
     "start_date": "2026-07-22",
     "end_date": "2026-08-29",
     "fee": "收费",
@@ -3055,7 +3055,7 @@
   {
     "name": "成都欢乐谷亲子游乐挑战",
     "venue": "成都欢乐谷",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-07-22",
     "end_date": "2026-08-29",
     "fee": "需购票",
@@ -3092,7 +3092,7 @@
   {
     "name": "成都国色天乡乐园旋转木马派对",
     "venue": "成都国色天乡乐园",
-    "district": "其他",
+    "district": "温江区",
     "start_date": "2026-07-22",
     "end_date": "2026-08-29",
     "fee": "需购票",
@@ -3124,12 +3124,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "成都融创乐园主题游乐日",
     "venue": "成都融创水世界",
-    "district": "其他",
+    "district": "都江堰市",
     "start_date": "2026-07-22",
     "end_date": "2026-08-30",
     "fee": "需购票",
@@ -3161,12 +3161,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "非遗博览园糖画体验",
     "venue": "国际非遗博览园",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-22",
     "end_date": "2026-09-11",
     "fee": "收费",
@@ -3203,7 +3203,7 @@
   {
     "name": "非遗博览园川剧脸谱体验",
     "venue": "国际非遗博览园",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-22",
     "end_date": "2026-08-29",
     "fee": "收费",
@@ -3240,7 +3240,7 @@
   {
     "name": "四川省图书馆作家见面会",
     "venue": "四川省图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-22",
     "end_date": "2026-08-28",
     "fee": "免费",
@@ -3278,7 +3278,7 @@
   {
     "name": "杜甫草堂唐代生活体验",
     "venue": "成都杜甫草堂博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-22",
     "end_date": "2026-08-28",
     "fee": "收费",
@@ -3316,7 +3316,7 @@
   {
     "name": "武侯祠锦里三国文化游",
     "venue": "成都武侯祠博物馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-22",
     "end_date": "2026-08-29",
     "fee": "需购票",
@@ -3354,7 +3354,7 @@
   {
     "name": "成都武术体验营",
     "venue": "成都武术馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-22",
     "end_date": "2026-08-29",
     "fee": "收费",
@@ -3391,7 +3391,7 @@
   {
     "name": "黄龙溪古镇古街寻宝",
     "venue": "黄龙溪古镇",
-    "district": "其他",
+    "district": "双流区",
     "start_date": "2026-07-22",
     "end_date": "2026-08-28",
     "fee": "免费",
@@ -3423,12 +3423,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "洛带古镇古街亲子游",
     "venue": "洛带古镇",
-    "district": "其他",
+    "district": "龙泉驿区",
     "start_date": "2026-07-22",
     "end_date": "2026-08-30",
     "fee": "免费",
@@ -3465,7 +3465,7 @@
   {
     "name": "平乐古镇夜游古街",
     "venue": "平乐古镇",
-    "district": "其他",
+    "district": "邛崃市",
     "start_date": "2026-07-22",
     "end_date": "2026-08-30",
     "fee": "免费",
@@ -3497,12 +3497,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "IFS夏日亲子艺术市集",
     "venue": "成都IFS国际金融中心",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-07-22",
     "end_date": "2026-08-30",
     "fee": "免费",
@@ -3652,7 +3652,7 @@
   {
     "name": "海昌极地海洋公园鲨鱼科普",
     "venue": "成都海昌极地海洋公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-07-23",
     "end_date": "2026-09-05",
     "fee": "需购票",
@@ -3690,7 +3690,7 @@
   {
     "name": "白鹭湾湿地夏日露营节",
     "venue": "白鹭湾湿地公园",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-07-23",
     "end_date": "2026-08-29",
     "fee": "收费",
@@ -3728,7 +3728,7 @@
   {
     "name": "三圣花乡亲子绘画写生",
     "venue": "三圣花乡",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-07-23",
     "end_date": "2026-09-07",
     "fee": "收费",
@@ -3765,7 +3765,7 @@
   {
     "name": "锦里茶艺表演",
     "venue": "锦里",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-23",
     "end_date": "2026-08-28",
     "fee": "收费",
@@ -3797,7 +3797,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "青少年成都双流区科普活动讲座",
@@ -3916,7 +3916,7 @@
   {
     "name": "四川博物院书画临摹课堂",
     "venue": "四川博物院",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-24",
     "end_date": "2026-08-28",
     "fee": "收费",
@@ -3953,7 +3953,7 @@
   {
     "name": "四川科技馆机器人足球赛",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-24",
     "end_date": "2026-08-29",
     "fee": "免费需预约",
@@ -3991,7 +3991,7 @@
   {
     "name": "宽窄巷子捏面人体验",
     "venue": "宽窄巷子",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-24",
     "end_date": "2026-08-28",
     "fee": "收费",
@@ -4028,7 +4028,7 @@
   {
     "name": "成都图书馆科幻故事会",
     "venue": "成都图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-24",
     "end_date": "2026-08-28",
     "fee": "免费",
@@ -4066,7 +4066,7 @@
   {
     "name": "四川省图书馆巴蜀文化讲座",
     "venue": "四川省图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-24",
     "end_date": "2026-09-08",
     "fee": "免费",
@@ -4104,7 +4104,7 @@
   {
     "name": "兴隆湖帆船体验",
     "venue": "兴隆湖湿地公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-07-24",
     "end_date": "2026-09-13",
     "fee": "收费",
@@ -4142,7 +4142,7 @@
   {
     "name": "安仁古镇公馆探秘",
     "venue": "安仁古镇",
-    "district": "其他",
+    "district": "大邑县",
     "start_date": "2026-07-24",
     "end_date": "2026-09-08",
     "fee": "收费",
@@ -4174,7 +4174,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "家庭成都龙泉驿区展览研学营",
@@ -4292,7 +4292,7 @@
   {
     "name": "成都博物馆蜀锦文化课堂",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-25",
     "end_date": "2026-08-28",
     "fee": "收费",
@@ -4330,7 +4330,7 @@
   {
     "name": "四川科技馆声学奥秘课堂",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-25",
     "end_date": "2026-08-28",
     "fee": "收费",
@@ -4368,7 +4368,7 @@
   {
     "name": "成都川剧院脸谱绘画课堂",
     "venue": "成都川剧院",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-07-25",
     "end_date": "2026-09-08",
     "fee": "收费",
@@ -4401,12 +4401,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "天府人文艺术图书馆音乐故事会",
     "venue": "天府人文艺术图书馆",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-07-25",
     "end_date": "2026-08-28",
     "fee": "免费",
@@ -4444,7 +4444,7 @@
   {
     "name": "武侯祠三国演义故事会",
     "venue": "成都武侯祠博物馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-25",
     "end_date": "2026-08-28",
     "fee": "需购票",
@@ -4482,7 +4482,7 @@
   {
     "name": "天府绿道亲子马拉松",
     "venue": "天府绿道",
-    "district": "其他",
+    "district": "高新区",
     "start_date": "2026-07-25",
     "end_date": "2026-08-28",
     "fee": "免费",
@@ -4519,7 +4519,7 @@
   {
     "name": "成都亲子游泳日",
     "venue": "成都亲子游泳馆",
-    "district": "其他",
+    "district": "高新区",
     "start_date": "2026-07-25",
     "end_date": "2026-08-30",
     "fee": "收费",
@@ -4556,7 +4556,7 @@
   {
     "name": "街子古镇茶艺体验",
     "venue": "街子古镇",
-    "district": "其他",
+    "district": "崇州市",
     "start_date": "2026-07-25",
     "end_date": "2026-08-30",
     "fee": "收费",
@@ -4593,7 +4593,7 @@
   {
     "name": "银泰中心亲子手作课堂",
     "venue": "成都银泰中心",
-    "district": "其他",
+    "district": "高新区",
     "start_date": "2026-07-25",
     "end_date": "2026-09-14",
     "fee": "收费",
@@ -4781,7 +4781,7 @@
   {
     "name": "四川博物院汉代陶俑研学",
     "venue": "四川博物院",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-26",
     "end_date": "2026-09-10",
     "fee": "免费需预约",
@@ -4813,12 +4813,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "海昌极地海洋公园海洋环保课堂",
     "venue": "成都海昌极地海洋公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-07-26",
     "end_date": "2026-08-29",
     "fee": "收费",
@@ -4851,12 +4851,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "三圣花乡农家采摘体验",
     "venue": "三圣花乡",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-07-26",
     "end_date": "2026-09-16",
     "fee": "收费",
@@ -4893,7 +4893,7 @@
   {
     "name": "成都国色天乡乐园摩天轮之夜",
     "venue": "成都国色天乡乐园",
-    "district": "其他",
+    "district": "温江区",
     "start_date": "2026-07-26",
     "end_date": "2026-08-30",
     "fee": "需购票",
@@ -4930,7 +4930,7 @@
   {
     "name": "成都欢乐谷亲子魔法秀",
     "venue": "成都欢乐谷",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-07-26",
     "end_date": "2026-08-29",
     "fee": "需购票",
@@ -4967,7 +4967,7 @@
   {
     "name": "成都图书馆名家讲座系列",
     "venue": "成都图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-26",
     "end_date": "2026-09-15",
     "fee": "免费",
@@ -5005,7 +5005,7 @@
   {
     "name": "杜甫草堂古琴雅集",
     "venue": "成都杜甫草堂博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-26",
     "end_date": "2026-09-08",
     "fee": "收费",
@@ -5038,12 +5038,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "杜甫草堂浣花溪诗画游",
     "venue": "成都杜甫草堂博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-26",
     "end_date": "2026-08-30",
     "fee": "需购票",
@@ -5076,12 +5076,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "成都轮滑培训营",
     "venue": "成都轮滑场",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-07-26",
     "end_date": "2026-09-13",
     "fee": "收费",
@@ -5118,7 +5118,7 @@
   {
     "name": "成都瑜伽亲子课",
     "venue": "成都瑜伽馆",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-07-26",
     "end_date": "2026-08-30",
     "fee": "收费",
@@ -5269,7 +5269,7 @@
   {
     "name": "四川科技馆恐龙化石探秘",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-27",
     "end_date": "2026-09-15",
     "fee": "免费需预约",
@@ -5307,7 +5307,7 @@
   {
     "name": "宽窄巷子川剧变脸体验",
     "venue": "宽窄巷子",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-27",
     "end_date": "2026-09-22",
     "fee": "收费",
@@ -5344,7 +5344,7 @@
   {
     "name": "锦里川派古琴体验",
     "venue": "锦里",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-27",
     "end_date": "2026-09-10",
     "fee": "收费",
@@ -5418,7 +5418,7 @@
   {
     "name": "四川科技馆光学实验工坊",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-28",
     "end_date": "2026-08-30",
     "fee": "收费",
@@ -5456,7 +5456,7 @@
   {
     "name": "兴隆湖湿地公园环湖骑行",
     "venue": "兴隆湖湿地公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-07-28",
     "end_date": "2026-09-19",
     "fee": "免费",
@@ -5489,12 +5489,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "成都欢乐谷亲子嘉年华",
     "venue": "成都欢乐谷",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-07-28",
     "end_date": "2026-09-15",
     "fee": "需购票",
@@ -5531,7 +5531,7 @@
   {
     "name": "宽窄巷子剪纸艺术课堂",
     "venue": "宽窄巷子",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-28",
     "end_date": "2026-09-12",
     "fee": "收费",
@@ -5563,12 +5563,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "成都图书馆英文绘本课堂",
     "venue": "成都图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-28",
     "end_date": "2026-09-12",
     "fee": "免费",
@@ -5606,7 +5606,7 @@
   {
     "name": "四川省图书馆儿童戏剧阅读",
     "venue": "四川省图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-28",
     "end_date": "2026-08-28",
     "fee": "免费",
@@ -5720,7 +5720,7 @@
   {
     "name": "四川博物院张大千画展研学",
     "venue": "四川博物院",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-29",
     "end_date": "2026-09-28",
     "fee": "免费需预约",
@@ -5757,7 +5757,7 @@
   {
     "name": "武侯祠博物馆三国文化研学",
     "venue": "成都武侯祠博物馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-29",
     "end_date": "2026-09-16",
     "fee": "需购票",
@@ -5795,7 +5795,7 @@
   {
     "name": "人民公园荷塘摄影日",
     "venue": "人民公园",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-29",
     "end_date": "2026-09-08",
     "fee": "免费",
@@ -5833,7 +5833,7 @@
   {
     "name": "天府人文艺术图书馆摄影讲座",
     "venue": "天府人文艺术图书馆",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-07-29",
     "end_date": "2026-09-10",
     "fee": "免费",
@@ -5871,7 +5871,7 @@
   {
     "name": "青龙湖皮划艇培训营",
     "venue": "青龙湖湿地公园",
-    "district": "其他",
+    "district": "龙泉驿区",
     "start_date": "2026-07-29",
     "end_date": "2026-09-18",
     "fee": "收费",
@@ -5909,7 +5909,7 @@
   {
     "name": "成都高尔夫体验日",
     "venue": "成都高尔夫球场",
-    "district": "其他",
+    "district": "双流区",
     "start_date": "2026-07-29",
     "end_date": "2026-09-10",
     "fee": "收费",
@@ -5946,7 +5946,7 @@
   {
     "name": "成都滑板体验营",
     "venue": "成都滑板场",
-    "district": "其他",
+    "district": "成华区",
     "start_date": "2026-07-29",
     "end_date": "2026-09-08",
     "fee": "收费",
@@ -6021,7 +6021,7 @@
   {
     "name": "四川科技馆生命科学探秘",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-30",
     "end_date": "2026-09-20",
     "fee": "免费需预约",
@@ -6059,7 +6059,7 @@
   {
     "name": "浣花溪公园夏日寻虫记",
     "venue": "浣花溪公园",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-30",
     "end_date": "2026-09-18",
     "fee": "免费",
@@ -6092,12 +6092,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "成都欢乐谷花车巡游",
     "venue": "成都欢乐谷",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-07-30",
     "end_date": "2026-09-29",
     "fee": "需购票",
@@ -6134,7 +6134,7 @@
   {
     "name": "成都国色天乡乐园夏日音乐节",
     "venue": "成都国色天乡乐园",
-    "district": "其他",
+    "district": "温江区",
     "start_date": "2026-07-30",
     "end_date": "2026-08-28",
     "fee": "需购票",
@@ -6171,7 +6171,7 @@
   {
     "name": "锦里民俗手作市集",
     "venue": "锦里",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-30",
     "end_date": "2026-08-30",
     "fee": "免费",
@@ -6208,7 +6208,7 @@
   {
     "name": "成都图书馆小读者分享会",
     "venue": "成都图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-30",
     "end_date": "2026-08-30",
     "fee": "免费",
@@ -6246,7 +6246,7 @@
   {
     "name": "四川省图书馆诗词朗诵会",
     "venue": "四川省图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-30",
     "end_date": "2026-08-30",
     "fee": "免费",
@@ -6284,7 +6284,7 @@
   {
     "name": "金沙遗址亲子考古日",
     "venue": "成都金沙遗址博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-30",
     "end_date": "2026-08-28",
     "fee": "收费",
@@ -6413,7 +6413,7 @@
   {
     "name": "四川博物院文物拓印工坊",
     "venue": "四川博物院",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-07-31",
     "end_date": "2026-09-12",
     "fee": "收费",
@@ -6445,12 +6445,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "人民公园盖碗茶文化体验",
     "venue": "人民公园",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-07-31",
     "end_date": "2026-09-30",
     "fee": "收费",
@@ -6488,7 +6488,7 @@
   {
     "name": "街子古镇字库塔研学",
     "venue": "街子古镇",
-    "district": "其他",
+    "district": "崇州市",
     "start_date": "2026-07-31",
     "end_date": "2026-09-17",
     "fee": "免费",
@@ -6520,12 +6520,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "成都博物馆考古体验营",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-01",
     "end_date": "2026-09-13",
     "fee": "收费",
@@ -6563,7 +6563,7 @@
   {
     "name": "锦江绿道亲子骑行",
     "venue": "锦江绿道",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-08-01",
     "end_date": "2026-09-27",
     "fee": "免费",
@@ -6600,7 +6600,7 @@
   {
     "name": "黄龙溪古镇火龙表演",
     "venue": "黄龙溪古镇",
-    "district": "其他",
+    "district": "双流区",
     "start_date": "2026-08-01",
     "end_date": "2026-09-19",
     "fee": "免费",
@@ -6637,7 +6637,7 @@
   {
     "name": "安仁古镇民国风情游",
     "venue": "安仁古镇",
-    "district": "其他",
+    "district": "大邑县",
     "start_date": "2026-08-01",
     "end_date": "2026-09-27",
     "fee": "免费",
@@ -6669,12 +6669,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "成都大悦城亲子派对",
     "venue": "成都大悦城",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-08-01",
     "end_date": "2026-09-26",
     "fee": "免费",
@@ -6749,7 +6749,7 @@
   {
     "name": "青龙湖湿地公园亲子露营",
     "venue": "青龙湖湿地公园",
-    "district": "其他",
+    "district": "龙泉驿区",
     "start_date": "2026-08-02",
     "end_date": "2026-09-14",
     "fee": "收费",
@@ -6787,7 +6787,7 @@
   {
     "name": "四川省图书馆科学绘本课堂",
     "venue": "四川省图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-02",
     "end_date": "2026-08-29",
     "fee": "免费",
@@ -6825,7 +6825,7 @@
   {
     "name": "天府人文艺术图书馆建筑美学课",
     "venue": "天府人文艺术图书馆",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-08-02",
     "end_date": "2026-08-29",
     "fee": "免费",
@@ -6858,12 +6858,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "武侯祠三国名将故事会",
     "venue": "成都武侯祠博物馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-08-02",
     "end_date": "2026-08-29",
     "fee": "需购票",
@@ -6901,7 +6901,7 @@
   {
     "name": "成都马术体验日",
     "venue": "成都马术俱乐部",
-    "district": "其他",
+    "district": "双流区",
     "start_date": "2026-08-02",
     "end_date": "2026-08-30",
     "fee": "收费",
@@ -7061,12 +7061,12 @@
     "contact": "",
     "family_friendly": true,
     "source": "成都本地宝",
-    "district": "其他"
+    "district": "青羊区"
   },
   {
     "name": "四川博物院小小讲解员培训",
     "venue": "四川博物院",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-08-04",
     "end_date": "2026-09-22",
     "fee": "免费需预约",
@@ -7103,7 +7103,7 @@
   {
     "name": "武侯祠诸葛亮智慧课堂",
     "venue": "成都武侯祠博物馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-08-04",
     "end_date": "2026-09-23",
     "fee": "收费",
@@ -7141,7 +7141,7 @@
   {
     "name": "成都博物馆宋代茶文化体验",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-04",
     "end_date": "2026-09-16",
     "fee": "收费",
@@ -7330,7 +7330,7 @@
   {
     "name": "锦里灯谜会亲子日",
     "venue": "锦里",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-08-05",
     "end_date": "2026-08-28",
     "fee": "免费",
@@ -7367,7 +7367,7 @@
   {
     "name": "天府人文艺术图书馆艺术讲座",
     "venue": "天府人文艺术图书馆",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-08-05",
     "end_date": "2026-09-18",
     "fee": "免费",
@@ -7405,7 +7405,7 @@
   {
     "name": "天府人文艺术图书馆夏夜读书会",
     "venue": "天府人文艺术图书馆",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-08-05",
     "end_date": "2026-08-30",
     "fee": "免费",
@@ -7443,7 +7443,7 @@
   {
     "name": "杜甫草堂诗圣故里研学",
     "venue": "成都杜甫草堂博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-05",
     "end_date": "2026-08-30",
     "fee": "收费",
@@ -7476,7 +7476,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "儿童成都锦江区展览课程",
@@ -7594,7 +7594,7 @@
   {
     "name": "海昌极地海洋公园海豚互动",
     "venue": "成都海昌极地海洋公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-08-06",
     "end_date": "2026-09-24",
     "fee": "收费",
@@ -7632,7 +7632,7 @@
   {
     "name": "天府绿道骑行挑战",
     "venue": "天府绿道",
-    "district": "其他",
+    "district": "高新区",
     "start_date": "2026-08-06",
     "end_date": "2026-09-26",
     "fee": "免费",
@@ -7664,12 +7664,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "成都太古里亲子绘画日",
     "venue": "成都远洋太古里",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-08-06",
     "end_date": "2026-09-24",
     "fee": "收费",
@@ -7780,7 +7780,7 @@
   {
     "name": "环球中心海洋乐园亲子戏水节",
     "venue": "环球中心天堂岛海洋乐园",
-    "district": "其他",
+    "district": "高新区",
     "start_date": "2026-08-07",
     "end_date": "2026-10-07",
     "fee": "需购票",
@@ -7817,7 +7817,7 @@
   {
     "name": "成都融创雪世界夏日滑雪",
     "venue": "成都融创水世界",
-    "district": "其他",
+    "district": "都江堰市",
     "start_date": "2026-08-07",
     "end_date": "2026-10-02",
     "fee": "需购票",
@@ -7854,7 +7854,7 @@
   {
     "name": "锦里川剧变脸专场",
     "venue": "锦里",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-08-07",
     "end_date": "2026-10-04",
     "fee": "收费",
@@ -7886,12 +7886,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "成都篮球夏令营",
     "venue": "成都体育馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-07",
     "end_date": "2026-09-25",
     "fee": "收费",
@@ -7929,7 +7929,7 @@
   {
     "name": "安仁古镇老街电车体验",
     "venue": "安仁古镇",
-    "district": "其他",
+    "district": "大邑县",
     "start_date": "2026-08-07",
     "end_date": "2026-09-20",
     "fee": "收费",
@@ -7966,7 +7966,7 @@
   {
     "name": "环球中心亲子购物节",
     "venue": "成都环球中心",
-    "district": "其他",
+    "district": "高新区",
     "start_date": "2026-08-07",
     "end_date": "2026-10-07",
     "fee": "免费",
@@ -8015,12 +8015,12 @@
     "contact": "",
     "family_friendly": true,
     "source": "成都本地宝",
-    "district": "其他"
+    "district": "青羊区"
   },
   {
     "name": "宽窄巷子盖碗茶艺体验",
     "venue": "宽窄巷子",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-08",
     "end_date": "2026-09-22",
     "fee": "收费",
@@ -8057,7 +8057,7 @@
   {
     "name": "金沙遗址古蜀祭祀探秘",
     "venue": "成都金沙遗址博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-08",
     "end_date": "2026-09-10",
     "fee": "需购票",
@@ -8090,7 +8090,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "title": "常设展成都博物馆5F影舞万象：中国皮影展",
@@ -8107,12 +8107,12 @@
     "contact": "",
     "family_friendly": true,
     "source": "成都本地宝",
-    "district": "其他"
+    "district": "青羊区"
   },
   {
     "name": "街子古镇古街亲子游",
     "venue": "街子古镇",
-    "district": "其他",
+    "district": "崇州市",
     "start_date": "2026-08-09",
     "end_date": "2026-10-04",
     "fee": "免费",
@@ -8316,7 +8316,7 @@
   {
     "name": "三圣花乡花田摄影日",
     "venue": "三圣花乡",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-08-11",
     "end_date": "2026-10-01",
     "fee": "免费",
@@ -8391,7 +8391,7 @@
     "name": "互动成都彭州市亲子活动科普",
     "venue": "成都彭州市图书馆",
     "city": "chengdu",
-    "district": "其他",
+    "district": "彭州市",
     "start_date": "2026-08-11",
     "end_date": "2027-02-10",
     "fee": "收费",
@@ -8514,12 +8514,12 @@
     "contact": "",
     "family_friendly": true,
     "source": "成都本地宝",
-    "district": "其他"
+    "district": "青羊区"
   },
   {
     "name": "四川科技馆机器人编程夏令营",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-12",
     "end_date": "2026-09-26",
     "fee": "收费",
@@ -8557,7 +8557,7 @@
   {
     "name": "成都太古里亲子艺术展",
     "venue": "成都远洋太古里",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-08-12",
     "end_date": "2026-10-02",
     "fee": "部分免费",
@@ -8594,7 +8594,7 @@
   {
     "name": "成都国色天乡乐园亲子游乐日",
     "venue": "成都国色天乡乐园",
-    "district": "其他",
+    "district": "温江区",
     "start_date": "2026-08-13",
     "end_date": "2026-10-03",
     "fee": "需购票",
@@ -8632,7 +8632,7 @@
     "name": "梦幻成都彭州市亲子活动之旅",
     "venue": "成都彭州市文化馆",
     "city": "chengdu",
-    "district": "其他",
+    "district": "彭州市",
     "start_date": "2026-08-13",
     "end_date": "2027-02-12",
     "fee": "收费",
@@ -8819,7 +8819,7 @@
   {
     "name": "武侯祠博物馆诸葛亮智慧课堂",
     "venue": "成都武侯祠博物馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-08-14",
     "end_date": "2026-09-23",
     "fee": "收费",
@@ -8857,7 +8857,7 @@
   {
     "name": "海昌极地海洋公园北极熊探秘",
     "venue": "成都海昌极地海洋公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-08-14",
     "end_date": "2026-10-09",
     "fee": "需购票",
@@ -8890,12 +8890,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "成都图书馆亲子手工阅读",
     "venue": "成都图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-14",
     "end_date": "2026-09-28",
     "fee": "免费",
@@ -8933,7 +8933,7 @@
   {
     "name": "四川省图书馆暑期阅读营",
     "venue": "四川省图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-14",
     "end_date": "2026-10-04",
     "fee": "免费",
@@ -9084,7 +9084,7 @@
   {
     "name": "成都博物馆夜游博物馆活动",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-15",
     "end_date": "2026-10-15",
     "fee": "免费需预约",
@@ -9122,7 +9122,7 @@
   {
     "name": "四川科技馆编程创客营",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-15",
     "end_date": "2026-09-29",
     "fee": "收费",
@@ -9160,7 +9160,7 @@
   {
     "name": "成都川剧院变脸表演夜场",
     "venue": "成都川剧院",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-08-15",
     "end_date": "2026-10-11",
     "fee": "需购票",
@@ -9193,12 +9193,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "成都博物馆巴蜀文化研学",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-15",
     "end_date": "2026-10-05",
     "fee": "免费需预约",
@@ -9405,7 +9405,7 @@
   {
     "name": "杜甫草堂博物馆诗词研学营",
     "venue": "成都杜甫草堂博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-16",
     "end_date": "2026-09-28",
     "fee": "需购票",
@@ -9443,7 +9443,7 @@
   {
     "name": "成都欢乐谷水上狂欢节",
     "venue": "成都欢乐谷",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-08-16",
     "end_date": "2026-10-16",
     "fee": "需购票",
@@ -9475,12 +9475,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "成都欢乐谷过山车挑战日",
     "venue": "成都欢乐谷",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-08-16",
     "end_date": "2026-09-28",
     "fee": "需购票",
@@ -9512,12 +9512,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "非遗博览园皮影制作",
     "venue": "国际非遗博览园",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-16",
     "end_date": "2026-10-08",
     "fee": "收费",
@@ -9555,7 +9555,7 @@
     "name": "暑期成都彭州市亲子活动体验营",
     "venue": "成都彭州市动物园",
     "city": "chengdu",
-    "district": "其他",
+    "district": "彭州市",
     "start_date": "2026-08-16",
     "end_date": "2027-02-15",
     "fee": "收费",
@@ -9666,7 +9666,7 @@
   {
     "name": "银泰中心亲子艺术展",
     "venue": "成都银泰中心",
-    "district": "其他",
+    "district": "高新区",
     "start_date": "2026-08-17",
     "end_date": "2026-10-09",
     "fee": "部分免费",
@@ -9703,7 +9703,7 @@
   {
     "name": "来福士广场亲子嘉年华",
     "venue": "成都来福士广场",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-08-17",
     "end_date": "2026-10-02",
     "fee": "免费",
@@ -9855,7 +9855,7 @@
     "name": "探索成都彭州市亲子活动演出-167",
     "venue": "成都彭州市艺术中心",
     "city": "chengdu",
-    "district": "其他",
+    "district": "彭州市",
     "start_date": "2026-08-17",
     "end_date": "2027-02-16",
     "fee": "收费",
@@ -9892,7 +9892,7 @@
   {
     "name": "成都博物馆古代服饰体验",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-18",
     "end_date": "2026-10-01",
     "fee": "收费",
@@ -9930,7 +9930,7 @@
   {
     "name": "宽窄巷子掏耳朵民俗体验",
     "venue": "宽窄巷子",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-18",
     "end_date": "2026-10-13",
     "fee": "收费",
@@ -9967,7 +9967,7 @@
   {
     "name": "武侯祠蜀汉历史探秘",
     "venue": "成都武侯祠博物馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-08-18",
     "end_date": "2026-10-01",
     "fee": "需购票",
@@ -10000,7 +10000,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "亲子成都锦江区展览工作坊",
@@ -10155,7 +10155,7 @@
   {
     "name": "成都平衡车培训",
     "venue": "成都平衡车场",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-08-19",
     "end_date": "2026-10-08",
     "fee": "收费",
@@ -10229,7 +10229,7 @@
   {
     "name": "白鹭湾湿地公园生态课堂",
     "venue": "白鹭湾湿地公园",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-08-20",
     "end_date": "2026-10-04",
     "fee": "免费",
@@ -10262,12 +10262,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "成都欢乐谷万圣夜场预热",
     "venue": "成都欢乐谷",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-08-20",
     "end_date": "2026-10-31",
     "fee": "需购票",
@@ -10299,12 +10299,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "武侯祠三国文化研学营",
     "venue": "成都武侯祠博物馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-08-20",
     "end_date": "2026-10-10",
     "fee": "收费",
@@ -10337,12 +10337,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "杜甫草堂书法体验课",
     "venue": "成都杜甫草堂博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-20",
     "end_date": "2026-10-06",
     "fee": "收费",
@@ -10380,7 +10380,7 @@
   {
     "name": "平乐古镇古桥寻访",
     "venue": "平乐古镇",
-    "district": "其他",
+    "district": "邛崃市",
     "start_date": "2026-08-20",
     "end_date": "2026-10-10",
     "fee": "免费",
@@ -10412,7 +10412,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "震撼成都双流区科普活动发现-177",
@@ -10508,7 +10508,7 @@
   {
     "name": "成都海昌极地海洋公园水上乐园",
     "venue": "成都海昌极地海洋公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-08-21",
     "end_date": "2026-10-21",
     "fee": "需购票",
@@ -10546,7 +10546,7 @@
   {
     "name": "锦里糖画亲子体验",
     "venue": "锦里",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-08-21",
     "end_date": "2026-10-06",
     "fee": "收费",
@@ -10583,7 +10583,7 @@
   {
     "name": "成都图书馆暑期阅读挑战",
     "venue": "成都图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-21",
     "end_date": "2026-10-21",
     "fee": "免费",
@@ -10621,7 +10621,7 @@
   {
     "name": "洛带古镇客家文化研学",
     "venue": "洛带古镇",
-    "district": "其他",
+    "district": "龙泉驿区",
     "start_date": "2026-08-21",
     "end_date": "2026-10-13",
     "fee": "免费",
@@ -10653,7 +10653,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "暑期成都青羊区讲座阅读体验营-141",
@@ -10696,7 +10696,7 @@
   {
     "name": "成都博物馆皮影戏展演亲子日",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-22",
     "end_date": "2026-09-28",
     "fee": "免费需预约",
@@ -10734,7 +10734,7 @@
   {
     "name": "四川科技馆力学乐园",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-22",
     "end_date": "2026-10-07",
     "fee": "免费需预约",
@@ -10772,7 +10772,7 @@
   {
     "name": "海昌极地海洋公园海洋生物研学",
     "venue": "成都海昌极地海洋公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-08-22",
     "end_date": "2026-10-10",
     "fee": "收费",
@@ -10805,12 +10805,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "成都融创水世界夜场派对",
     "venue": "成都融创水世界",
-    "district": "其他",
+    "district": "都江堰市",
     "start_date": "2026-08-22",
     "end_date": "2026-10-14",
     "fee": "需购票",
@@ -10842,7 +10842,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "趣味成都金牛区影视放映展览",
@@ -10997,7 +10997,7 @@
   {
     "name": "兴隆湖湿地公园星空观测",
     "venue": "兴隆湖湿地公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-08-24",
     "end_date": "2026-10-04",
     "fee": "免费",
@@ -11030,12 +11030,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "成都欢乐谷夜场派对",
     "venue": "成都欢乐谷",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-08-24",
     "end_date": "2026-10-19",
     "fee": "需购票",
@@ -11067,12 +11067,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "安仁古镇博物馆研学",
     "venue": "安仁古镇",
-    "district": "其他",
+    "district": "大邑县",
     "start_date": "2026-08-24",
     "end_date": "2026-10-14",
     "fee": "收费",
@@ -11183,7 +11183,7 @@
   {
     "name": "成都IFS亲子艺术展",
     "venue": "成都IFS国际金融中心",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-08-25",
     "end_date": "2026-10-20",
     "fee": "部分免费",
@@ -11259,7 +11259,7 @@
     "name": "家庭成都彭州市亲子活动研学营",
     "venue": "成都彭州市青少年宫",
     "city": "chengdu",
-    "district": "其他",
+    "district": "彭州市",
     "start_date": "2026-08-25",
     "end_date": "2027-02-24",
     "fee": "收费",
@@ -11335,7 +11335,7 @@
     "name": "解读成都彭州市亲子活动周",
     "venue": "成都彭州市剧院",
     "city": "chengdu",
-    "district": "其他",
+    "district": "彭州市",
     "start_date": "2026-08-25",
     "end_date": "2027-02-24",
     "fee": "收费",
@@ -11464,7 +11464,7 @@
   {
     "name": "成都大悦城亲子市集",
     "venue": "成都大悦城",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-08-26",
     "end_date": "2026-10-13",
     "fee": "免费",
@@ -11538,7 +11538,7 @@
   {
     "name": "非遗博览园剪纸课堂",
     "venue": "国际非遗博览园",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-27",
     "end_date": "2026-10-09",
     "fee": "收费",
@@ -11575,7 +11575,7 @@
   {
     "name": "四川省图书馆绘本故事会",
     "venue": "四川省图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-27",
     "end_date": "2026-10-23",
     "fee": "免费",
@@ -11765,7 +11765,7 @@
   {
     "name": "成都川剧院戏服体验日",
     "venue": "成都川剧院",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-08-28",
     "end_date": "2026-10-12",
     "fee": "收费",
@@ -11803,7 +11803,7 @@
   {
     "name": "万象城儿童艺术展",
     "venue": "成都万象城",
-    "district": "其他",
+    "district": "成华区",
     "start_date": "2026-08-28",
     "end_date": "2026-10-18",
     "fee": "部分免费",
@@ -11926,7 +11926,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "成都本地宝",
-    "district": "其他"
+    "district": "青羊区"
   },
   {
     "name": "探秘成都天府新区亲子活动月",
@@ -12018,12 +12018,12 @@
     "contact": "",
     "family_friendly": true,
     "source": "成都本地宝",
-    "district": "其他"
+    "district": "青羊区"
   },
   {
     "name": "海昌极地海洋公园白鲸表演",
     "venue": "成都海昌极地海洋公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-08-30",
     "end_date": "2026-10-30",
     "fee": "需购票",
@@ -12056,12 +12056,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "人民公园夏日观鸟活动",
     "venue": "人民公园",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-08-30",
     "end_date": "2026-10-25",
     "fee": "免费",
@@ -12094,12 +12094,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "洛带古镇客家美食体验",
     "venue": "洛带古镇",
-    "district": "其他",
+    "district": "龙泉驿区",
     "start_date": "2026-08-30",
     "end_date": "2026-10-15",
     "fee": "收费",
@@ -12136,7 +12136,7 @@
   {
     "name": "白鹭湾湿地公园观鸟营",
     "venue": "白鹭湾湿地公园",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-08-31",
     "end_date": "2026-10-24",
     "fee": "免费",
@@ -12169,7 +12169,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "儿童成都郫都区演出课程",
@@ -12286,7 +12286,7 @@
   {
     "name": "浣花溪公园诗歌朗诵会",
     "venue": "浣花溪公园",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-01",
     "end_date": "2026-10-12",
     "fee": "免费",
@@ -12324,7 +12324,7 @@
   {
     "name": "成都国色天乡乐园夜场嘉年华",
     "venue": "成都国色天乡乐园",
-    "district": "其他",
+    "district": "温江区",
     "start_date": "2026-09-01",
     "end_date": "2026-10-25",
     "fee": "需购票",
@@ -12356,7 +12356,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "梦幻成都龙泉驿区展览之旅-175",
@@ -12416,7 +12416,7 @@
   {
     "name": "成都植物园标本制作课堂",
     "venue": "成都植物园",
-    "district": "其他",
+    "district": "新都区",
     "start_date": "2026-09-02",
     "end_date": "2026-10-15",
     "fee": "收费",
@@ -12448,12 +12448,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "成都融创水世界儿童水上乐园",
     "venue": "成都融创水世界",
-    "district": "其他",
+    "district": "都江堰市",
     "start_date": "2026-09-02",
     "end_date": "2026-11-02",
     "fee": "需购票",
@@ -12490,7 +12490,7 @@
   {
     "name": "成都博物馆古蜀文明展",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-02",
     "end_date": "2027-01-02",
     "fee": "免费需预约",
@@ -12528,7 +12528,7 @@
   {
     "name": "成都大悦城儿童剧演出",
     "venue": "成都大悦城",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-09-02",
     "end_date": "2026-10-22",
     "fee": "收费",
@@ -12602,7 +12602,7 @@
   {
     "name": "成都国色天乡乐园水上狂欢",
     "venue": "成都国色天乡乐园",
-    "district": "其他",
+    "district": "温江区",
     "start_date": "2026-09-03",
     "end_date": "2026-11-03",
     "fee": "需购票",
@@ -12634,12 +12634,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "成都太古里夏日艺术节",
     "venue": "成都远洋太古里",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-09-03",
     "end_date": "2026-10-17",
     "fee": "免费",
@@ -12677,7 +12677,7 @@
     "name": "漫游成都彭州市亲子活动季",
     "venue": "成都彭州市文化中心",
     "city": "chengdu",
-    "district": "其他",
+    "district": "彭州市",
     "start_date": "2026-09-03",
     "end_date": "2027-03-05",
     "fee": "收费",
@@ -12800,7 +12800,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "成都本地宝",
-    "district": "其他"
+    "district": "青羊区"
   },
   {
     "title": "2022.8-2022.10一层临展厅空明流光——宋瓷·五大名窑特展",
@@ -12817,12 +12817,12 @@
     "contact": "",
     "family_friendly": true,
     "source": "成都本地宝",
-    "district": "其他"
+    "district": "青羊区"
   },
   {
     "name": "浣花溪公园植物认知课",
     "venue": "浣花溪公园",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-04",
     "end_date": "2026-10-24",
     "fee": "免费",
@@ -12855,12 +12855,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "兴隆湖湿地公园湖畔露营",
     "venue": "兴隆湖湿地公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-09-04",
     "end_date": "2026-11-01",
     "fee": "收费",
@@ -12898,7 +12898,7 @@
   {
     "name": "成都融创水世界夏日狂欢",
     "venue": "成都融创水世界",
-    "district": "其他",
+    "district": "都江堰市",
     "start_date": "2026-09-04",
     "end_date": "2026-11-04",
     "fee": "需购票",
@@ -12930,12 +12930,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "锦里皮影戏表演",
     "venue": "锦里",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-09-04",
     "end_date": "2026-10-20",
     "fee": "收费",
@@ -12972,7 +12972,7 @@
   {
     "name": "兴隆湖水上桨板",
     "venue": "兴隆湖湿地公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-09-04",
     "end_date": "2026-10-30",
     "fee": "收费",
@@ -13311,7 +13311,7 @@
   {
     "name": "成都击剑体验日",
     "venue": "成都击剑馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-09-05",
     "end_date": "2026-10-22",
     "fee": "收费",
@@ -13386,7 +13386,7 @@
   {
     "name": "四川省图书馆小小图书管理员",
     "venue": "四川省图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-06",
     "end_date": "2026-10-27",
     "fee": "免费需预约",
@@ -13498,7 +13498,7 @@
   {
     "name": "成都图书馆绘本故事会",
     "venue": "成都图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-07",
     "end_date": "2026-11-02",
     "fee": "免费",
@@ -13536,7 +13536,7 @@
   {
     "name": "成都博物馆蜀文化探秘",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-07",
     "end_date": "2026-10-30",
     "fee": "免费需预约",
@@ -13800,7 +13800,7 @@
   {
     "name": "四川科技馆无人机飞行体验",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-09",
     "end_date": "2026-10-29",
     "fee": "收费",
@@ -14025,7 +14025,7 @@
   {
     "name": "金沙遗址博物馆古蜀玉器研学",
     "venue": "成都金沙遗址博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-10",
     "end_date": "2026-10-25",
     "fee": "需购票",
@@ -14063,7 +14063,7 @@
   {
     "name": "海昌极地海洋公园企鹅科普",
     "venue": "成都海昌极地海洋公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-09-10",
     "end_date": "2026-11-04",
     "fee": "需购票",
@@ -14101,7 +14101,7 @@
   {
     "name": "金沙遗址太阳崇拜探秘",
     "venue": "成都金沙遗址博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-10",
     "end_date": "2026-11-01",
     "fee": "需购票",
@@ -14134,12 +14134,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "成都羽毛球夏令营",
     "venue": "成都体育学院",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-09-10",
     "end_date": "2026-10-23",
     "fee": "收费",
@@ -14215,7 +14215,7 @@
     "name": "震撼成都彭州市亲子活动发现",
     "venue": "成都彭州市会展中心",
     "city": "chengdu",
-    "district": "其他",
+    "district": "彭州市",
     "start_date": "2026-09-10",
     "end_date": "2027-03-12",
     "fee": "收费",
@@ -14251,7 +14251,7 @@
   {
     "name": "安仁古镇建川博物馆探秘",
     "venue": "安仁古镇",
-    "district": "其他",
+    "district": "大邑县",
     "start_date": "2026-09-11",
     "end_date": "2026-10-30",
     "fee": "需购票",
@@ -14325,7 +14325,7 @@
   {
     "name": "四川科技馆人工智能启蒙",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-13",
     "end_date": "2026-10-31",
     "fee": "收费",
@@ -14493,7 +14493,7 @@
   {
     "name": "青龙湖湿地公园骑行日",
     "venue": "青龙湖湿地公园",
-    "district": "其他",
+    "district": "龙泉驿区",
     "start_date": "2026-09-14",
     "end_date": "2026-11-10",
     "fee": "免费",
@@ -14526,12 +14526,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "成都融创水世界亲子戏水节",
     "venue": "成都融创水世界",
-    "district": "其他",
+    "district": "都江堰市",
     "start_date": "2026-09-14",
     "end_date": "2026-11-04",
     "fee": "需购票",
@@ -14568,7 +14568,7 @@
   {
     "name": "天府人文艺术图书馆阅读挑战",
     "venue": "天府人文艺术图书馆",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-09-14",
     "end_date": "2026-11-03",
     "fee": "免费",
@@ -14606,7 +14606,7 @@
   {
     "name": "平乐古镇漂流玩水",
     "venue": "平乐古镇",
-    "district": "其他",
+    "district": "邛崃市",
     "start_date": "2026-09-14",
     "end_date": "2026-11-14",
     "fee": "收费",
@@ -14638,7 +14638,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "家庭成都青羊区讲座阅读研学营",
@@ -14715,7 +14715,7 @@
   {
     "name": "锦里蜀绣手作课堂",
     "venue": "锦里",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-09-15",
     "end_date": "2026-11-06",
     "fee": "收费",
@@ -14752,7 +14752,7 @@
   {
     "name": "白鹭湾湿地亲子骑行",
     "venue": "白鹭湾湿地公园",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-09-15",
     "end_date": "2026-11-02",
     "fee": "免费",
@@ -14905,7 +14905,7 @@
     "name": "暑期成都彭州市亲子活动体验营-181",
     "venue": "成都彭州市体育场",
     "city": "chengdu",
-    "district": "其他",
+    "district": "彭州市",
     "start_date": "2026-09-15",
     "end_date": "2027-03-17",
     "fee": "收费",
@@ -14953,7 +14953,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "成都本地宝",
-    "district": "其他"
+    "district": "青羊区"
   },
   {
     "name": "儿童成都金牛区影视放映课程",
@@ -15071,7 +15071,7 @@
     "name": "漫游成都彭州市亲子活动季-153",
     "venue": "成都彭州市博物馆",
     "city": "chengdu",
-    "district": "其他",
+    "district": "彭州市",
     "start_date": "2026-09-17",
     "end_date": "2027-03-19",
     "fee": "收费",
@@ -15145,7 +15145,7 @@
   {
     "name": "万象城亲子手作课堂",
     "venue": "成都万象城",
-    "district": "其他",
+    "district": "成华区",
     "start_date": "2026-09-18",
     "end_date": "2026-11-06",
     "fee": "收费",
@@ -15182,7 +15182,7 @@
   {
     "name": "四川省图书馆国学讲座",
     "venue": "四川省图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-19",
     "end_date": "2026-11-03",
     "fee": "免费",
@@ -15220,7 +15220,7 @@
   {
     "name": "成都博物馆民俗文化展",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-19",
     "end_date": "2027-03-21",
     "fee": "免费需预约",
@@ -15334,7 +15334,7 @@
   {
     "name": "杜甫草堂博物馆书法体验",
     "venue": "成都杜甫草堂博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-20",
     "end_date": "2026-11-02",
     "fee": "收费",
@@ -15372,7 +15372,7 @@
   {
     "name": "平乐古镇茶马古道研学",
     "venue": "平乐古镇",
-    "district": "其他",
+    "district": "邛崃市",
     "start_date": "2026-09-20",
     "end_date": "2026-11-05",
     "fee": "免费",
@@ -15404,12 +15404,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "街子古镇凤栖山探秘",
     "venue": "街子古镇",
-    "district": "其他",
+    "district": "崇州市",
     "start_date": "2026-09-20",
     "end_date": "2026-11-09",
     "fee": "免费",
@@ -15441,12 +15441,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "成都IFS儿童时装秀",
     "venue": "成都IFS国际金融中心",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-09-20",
     "end_date": "2026-11-03",
     "fee": "免费",
@@ -15521,7 +15521,7 @@
   {
     "name": "成都博物馆清代瓷器展",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-21",
     "end_date": "2027-02-20",
     "fee": "免费需预约",
@@ -15647,12 +15647,12 @@
     "contact": "",
     "family_friendly": true,
     "source": "成都本地宝",
-    "district": "其他"
+    "district": "青羊区"
   },
   {
     "name": "成都滑冰体验",
     "venue": "成都冰场",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-09-23",
     "end_date": "2026-11-18",
     "fee": "收费",
@@ -15689,7 +15689,7 @@
   {
     "name": "环球中心亲子美食节",
     "venue": "成都环球中心",
-    "district": "其他",
+    "district": "高新区",
     "start_date": "2026-09-23",
     "end_date": "2026-11-12",
     "fee": "免费",
@@ -15838,7 +15838,7 @@
   {
     "name": "青龙湖湿地公园观鸟研学",
     "venue": "青龙湖湿地公园",
-    "district": "其他",
+    "district": "龙泉驿区",
     "start_date": "2026-09-24",
     "end_date": "2026-11-13",
     "fee": "免费",
@@ -15871,12 +15871,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "宽窄巷子川剧变脸表演",
     "venue": "宽窄巷子",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-24",
     "end_date": "2026-11-24",
     "fee": "收费",
@@ -15908,12 +15908,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "杜甫草堂唐诗朗诵会",
     "venue": "成都杜甫草堂博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-24",
     "end_date": "2026-11-12",
     "fee": "需购票",
@@ -15951,7 +15951,7 @@
   {
     "name": "洛带古镇水龙节",
     "venue": "洛带古镇",
-    "district": "其他",
+    "district": "龙泉驿区",
     "start_date": "2026-09-24",
     "end_date": "2026-11-24",
     "fee": "免费",
@@ -15983,13 +15983,13 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "探索成都彭州市亲子活动演出",
     "venue": "成都彭州市体育馆",
     "city": "chengdu",
-    "district": "其他",
+    "district": "彭州市",
     "start_date": "2026-09-24",
     "end_date": "2027-03-26",
     "fee": "收费",
@@ -16177,7 +16177,7 @@
   {
     "name": "四川博物院藏羌绣体验",
     "venue": "四川博物院",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-09-25",
     "end_date": "2026-11-07",
     "fee": "免费需预约",
@@ -16214,7 +16214,7 @@
   {
     "name": "四川科技馆机器人格斗赛",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-25",
     "end_date": "2026-11-02",
     "fee": "免费需预约",
@@ -16252,7 +16252,7 @@
   {
     "name": "环球中心儿童乐园派对",
     "venue": "成都环球中心",
-    "district": "其他",
+    "district": "高新区",
     "start_date": "2026-09-25",
     "end_date": "2026-11-20",
     "fee": "收费",
@@ -16404,7 +16404,7 @@
     "name": "体验成都彭州市亲子活动嘉年华",
     "venue": "成都彭州市科技馆",
     "city": "chengdu",
-    "district": "其他",
+    "district": "彭州市",
     "start_date": "2026-09-25",
     "end_date": "2027-03-27",
     "fee": "收费",
@@ -16441,7 +16441,7 @@
   {
     "name": "兴隆湖湿地公园皮划艇",
     "venue": "兴隆湖湿地公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-09-26",
     "end_date": "2026-11-12",
     "fee": "收费",
@@ -16479,7 +16479,7 @@
   {
     "name": "成都射箭体验日",
     "venue": "成都射箭馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-09-26",
     "end_date": "2026-11-13",
     "fee": "收费",
@@ -16555,7 +16555,7 @@
     "name": "梦幻成都彭州市亲子活动之旅-195",
     "venue": "成都彭州市海洋馆",
     "city": "chengdu",
-    "district": "其他",
+    "district": "彭州市",
     "start_date": "2026-09-26",
     "end_date": "2027-03-28",
     "fee": "收费",
@@ -16591,7 +16591,7 @@
   {
     "name": "四川科技馆科学实验秀",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-27",
     "end_date": "2026-11-23",
     "fee": "免费需预约",
@@ -16629,7 +16629,7 @@
   {
     "name": "蜀锦织绣博物馆非遗研学",
     "venue": "蜀锦织绣博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-27",
     "end_date": "2026-11-10",
     "fee": "免费需预约",
@@ -16667,7 +16667,7 @@
   {
     "name": "杜甫草堂诗词研学营",
     "venue": "成都杜甫草堂博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-27",
     "end_date": "2026-11-17",
     "fee": "收费",
@@ -16818,7 +16818,7 @@
     "name": "青少年成都彭州市亲子活动讲座",
     "venue": "成都彭州市植物园",
     "city": "chengdu",
-    "district": "其他",
+    "district": "彭州市",
     "start_date": "2026-09-27",
     "end_date": "2027-03-29",
     "fee": "收费",
@@ -16909,7 +16909,7 @@
   {
     "name": "成都图书馆童书漂流活动",
     "venue": "成都图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-28",
     "end_date": "2026-11-12",
     "fee": "免费",
@@ -16942,7 +16942,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "走进成都温江区讲座阅读日-190",
@@ -16985,7 +16985,7 @@
   {
     "name": "三圣花乡荷塘月色赏荷",
     "venue": "三圣花乡",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-09-29",
     "end_date": "2026-11-18",
     "fee": "免费",
@@ -17114,7 +17114,7 @@
   {
     "name": "金沙遗址古蜀文明研学",
     "venue": "成都金沙遗址博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-30",
     "end_date": "2026-11-23",
     "fee": "需购票",
@@ -17147,12 +17147,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "金沙遗址古蜀王陵探秘",
     "venue": "成都金沙遗址博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-09-30",
     "end_date": "2026-11-13",
     "fee": "需购票",
@@ -17185,7 +17185,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "科普活动"
   },
   {
     "name": "经典成都锦江区展览探秘-196",
@@ -17266,7 +17266,7 @@
   {
     "name": "金沙遗址博物馆太阳神鸟探秘",
     "venue": "成都金沙遗址博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-10-01",
     "end_date": "2026-11-21",
     "fee": "需购票",
@@ -17304,7 +17304,7 @@
   {
     "name": "四川科技馆化学魔法秀",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-10-01",
     "end_date": "2026-11-17",
     "fee": "免费需预约",
@@ -17416,7 +17416,7 @@
   {
     "name": "成都攀岩体验日",
     "venue": "成都攀岩馆",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-10-02",
     "end_date": "2026-11-25",
     "fee": "收费",
@@ -17453,7 +17453,7 @@
   {
     "name": "青龙湖亲子垂钓",
     "venue": "青龙湖湿地公园",
-    "district": "其他",
+    "district": "龙泉驿区",
     "start_date": "2026-10-02",
     "end_date": "2026-11-21",
     "fee": "收费",
@@ -17491,7 +17491,7 @@
   {
     "name": "万象城亲子嘉年华",
     "venue": "成都万象城",
-    "district": "其他",
+    "district": "成华区",
     "start_date": "2026-10-02",
     "end_date": "2026-11-28",
     "fee": "免费",
@@ -17640,7 +17640,7 @@
   {
     "name": "成都动物园小小饲养员体验",
     "venue": "成都动物园",
-    "district": "其他",
+    "district": "成华区",
     "start_date": "2026-10-03",
     "end_date": "2026-11-28",
     "fee": "收费",
@@ -17677,7 +17677,7 @@
   {
     "name": "白鹭湾湿地公园骑行寻宝",
     "venue": "白鹭湾湿地公园",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-10-03",
     "end_date": "2026-11-25",
     "fee": "免费",
@@ -17710,12 +17710,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "宽窄巷子蜀绣体验课堂",
     "venue": "宽窄巷子",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-10-03",
     "end_date": "2026-11-23",
     "fee": "收费",
@@ -17752,7 +17752,7 @@
   {
     "name": "成都太古里手作市集",
     "venue": "成都远洋太古里",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-10-03",
     "end_date": "2026-11-29",
     "fee": "免费",
@@ -17939,7 +17939,7 @@
   {
     "name": "成都植物园多肉种植体验",
     "venue": "成都植物园",
-    "district": "其他",
+    "district": "新都区",
     "start_date": "2026-10-05",
     "end_date": "2026-11-25",
     "fee": "收费",
@@ -17976,7 +17976,7 @@
   {
     "name": "成都植物园夏日植物认知",
     "venue": "成都植物园",
-    "district": "其他",
+    "district": "新都区",
     "start_date": "2026-10-06",
     "end_date": "2026-11-28",
     "fee": "免费需预约",
@@ -18013,7 +18013,7 @@
   {
     "name": "成都足球夏令营",
     "venue": "成都足球训练基地",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-10-06",
     "end_date": "2026-11-25",
     "fee": "收费",
@@ -18050,7 +18050,7 @@
   {
     "name": "成都IFS熊猫打卡活动",
     "venue": "成都IFS国际金融中心",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-10-06",
     "end_date": "2026-12-06",
     "fee": "免费",
@@ -18082,7 +18082,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "梦幻成都新都区影视放映之旅",
@@ -18142,7 +18142,7 @@
   {
     "name": "成都博物馆小小讲解员夏令营",
     "venue": "成都博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-10-07",
     "end_date": "2026-11-27",
     "fee": "免费需预约",
@@ -18180,7 +18180,7 @@
   {
     "name": "成都融创水世界造浪池派对",
     "venue": "成都融创水世界",
-    "district": "其他",
+    "district": "都江堰市",
     "start_date": "2026-10-07",
     "end_date": "2026-11-19",
     "fee": "需购票",
@@ -18212,12 +18212,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "宽窄巷子皮影制作工坊",
     "venue": "宽窄巷子",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-10-07",
     "end_date": "2026-11-21",
     "fee": "收费",
@@ -18249,12 +18249,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "蜀锦织绣博物馆蜀绣体验",
     "venue": "蜀锦织绣博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-10-07",
     "end_date": "2026-12-02",
     "fee": "免费需预约",
@@ -18292,7 +18292,7 @@
   {
     "name": "成都IFS暑期手作课堂",
     "venue": "成都IFS国际金融中心",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-10-07",
     "end_date": "2026-11-26",
     "fee": "收费",
@@ -18346,7 +18346,7 @@
   {
     "name": "成都海昌极地海洋公园花车巡游",
     "venue": "成都海昌极地海洋公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-10-08",
     "end_date": "2026-11-20",
     "fee": "需购票",
@@ -18379,12 +18379,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "天府人文艺术图书馆绘本课堂",
     "venue": "天府人文艺术图书馆",
-    "district": "其他",
+    "district": "金牛区",
     "start_date": "2026-10-08",
     "end_date": "2026-12-03",
     "fee": "免费",
@@ -18422,7 +18422,7 @@
   {
     "name": "洛带古镇火龙节",
     "venue": "洛带古镇",
-    "district": "其他",
+    "district": "龙泉驿区",
     "start_date": "2026-10-08",
     "end_date": "2026-11-28",
     "fee": "免费",
@@ -18610,7 +18610,7 @@
   {
     "name": "四川科技馆航天体验营",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-10-09",
     "end_date": "2026-11-24",
     "fee": "收费",
@@ -18648,7 +18648,7 @@
   {
     "name": "四川省图书馆名家大讲堂",
     "venue": "四川省图书馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-10-09",
     "end_date": "2026-11-23",
     "fee": "免费",
@@ -18761,7 +18761,7 @@
   {
     "name": "人民公园鹤鸣茶社亲子茶艺",
     "venue": "人民公园",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-10-10",
     "end_date": "2026-11-24",
     "fee": "收费",
@@ -18912,7 +18912,7 @@
   {
     "name": "成都国色天乡乐园花车巡游",
     "venue": "成都国色天乡乐园",
-    "district": "其他",
+    "district": "温江区",
     "start_date": "2026-10-11",
     "end_date": "2026-11-23",
     "fee": "需购票",
@@ -18944,7 +18944,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "演出"
   },
   {
     "name": "家庭成都高新区体育赛事研学营",
@@ -19025,7 +19025,7 @@
   {
     "name": "四川博物院考古发掘模拟",
     "venue": "四川博物院",
-    "district": "其他",
+    "district": "武侯区",
     "start_date": "2026-10-12",
     "end_date": "2026-11-28",
     "fee": "收费",
@@ -19248,7 +19248,7 @@
   {
     "name": "成都海昌极地海洋公园夏日狂欢",
     "venue": "成都海昌极地海洋公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-10-13",
     "end_date": "2026-12-03",
     "fee": "需购票",
@@ -19281,12 +19281,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "成都川剧院亲子戏曲体验",
     "venue": "成都川剧院",
-    "district": "其他",
+    "district": "锦江区",
     "start_date": "2026-10-13",
     "end_date": "2026-12-03",
     "fee": "收费",
@@ -19324,7 +19324,7 @@
   {
     "name": "成都游泳培训班",
     "venue": "成都市游泳馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-10-13",
     "end_date": "2026-12-13",
     "fee": "收费",
@@ -19361,7 +19361,7 @@
   {
     "name": "黄龙溪古镇水龙节",
     "venue": "黄龙溪古镇",
-    "district": "其他",
+    "district": "双流区",
     "start_date": "2026-10-13",
     "end_date": "2026-12-08",
     "fee": "免费",
@@ -19393,12 +19393,12 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "黄龙溪古镇民俗体验",
     "venue": "黄龙溪古镇",
-    "district": "其他",
+    "district": "双流区",
     "start_date": "2026-10-13",
     "end_date": "2026-11-29",
     "fee": "免费",
@@ -19473,7 +19473,7 @@
   {
     "name": "蜀锦织绣博物馆织锦课堂",
     "venue": "蜀锦织绣博物馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-10-14",
     "end_date": "2026-12-03",
     "fee": "收费",
@@ -19511,7 +19511,7 @@
   {
     "name": "四川科技馆3D打印体验",
     "venue": "四川科技馆",
-    "district": "其他",
+    "district": "青羊区",
     "start_date": "2026-10-15",
     "end_date": "2026-11-30",
     "fee": "免费需预约",
@@ -19549,7 +19549,7 @@
   {
     "name": "环球中心海洋乐园夏夜派对",
     "venue": "环球中心天堂岛海洋乐园",
-    "district": "其他",
+    "district": "高新区",
     "start_date": "2026-10-15",
     "end_date": "2026-11-30",
     "fee": "需购票",
@@ -19586,7 +19586,7 @@
   {
     "name": "成都海昌极地海洋公园夜场派对",
     "venue": "成都海昌极地海洋公园",
-    "district": "其他",
+    "district": "天府新区",
     "start_date": "2026-10-15",
     "end_date": "2026-12-07",
     "fee": "需购票",
@@ -19619,7 +19619,7 @@
       "verified_by": "source_crawl"
     },
     "verified": true,
-    "category": "其他"
+    "category": "亲子活动"
   },
   {
     "name": "探索成都双流区科普活动演出",
@@ -19851,7 +19851,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "中国新闻网·四川/成都日报锦观",
-    "district": "金牛区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "成都本地宝",
@@ -19886,7 +19886,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "中国新闻网·四川/成都日报锦观",
-    "district": "成华区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "成都本地宝",
@@ -19921,7 +19921,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "中国新闻网·四川/成都日报锦观",
-    "district": "青羊区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "成都本地宝",
@@ -19956,7 +19956,7 @@
     "contact": "",
     "family_friendly": true,
     "source": "中国新闻网·四川/成都日报锦观",
-    "district": "青羊区",
+    "district": "其他",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "成都本地宝",
@@ -19986,7 +19986,7 @@
     "link": "https://cd.bendibao.com/xiuxian/2026811/212335.shtm",
     "url": "https://cd.bendibao.com/xiuxian/2026811/212335.shtm",
     "description": "西部地区规模最大的A级车展，8月21日为媒体日、22日起公众开放，早鸟票19.9元起、单日票线上预售。",
-    "category": "博览展会",
+    "category": "展览",
     "fee": "收费",
     "contact": "",
     "family_friendly": true,
@@ -20026,7 +20026,7 @@
     "contact": "",
     "family_friendly": false,
     "source": "成都本地宝",
-    "district": "龙泉驿区",
+    "district": "双流区",
     "booking_method": {
       "type": "city_aggregated",
       "app_name": "成都本地宝",
@@ -20406,7 +20406,7 @@
     "link": "https://www.sohu.com/a/1068042879_121106884",
     "url": "https://www.sohu.com/a/1068042879_121106884",
     "description": "中秋灯谜、古韵投壶、长筷夹月饼三大互动区，下沉广场。",
-    "category": "市集",
+    "category": "亲子活动",
     "fee": "免费",
     "contact": "",
     "family_friendly": true,

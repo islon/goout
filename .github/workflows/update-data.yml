@@ -34,6 +34,9 @@ jobs:
       - name: Enrich districts (写入 district 字段)
         run: python3 scripts/enrich_districts.py
 
+      - name: Normalize categories (category 收敛到 7 个标准分类，提升筛选可发现性)
+        run: python3 scripts/normalize_categories.py
+
       - name: Add booking_method (报名入口，避免重抓后丢失)
         run: python3 scripts/add_booking_method.py
 
