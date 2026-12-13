@@ -13,7 +13,9 @@ import json, datetime, collections, hashlib, urllib.request, sys
 
 BASE = "https://islon.github.io/goout/output/exhibitions_{}.json"
 CITIES = {'shenzhen': '深圳', 'beijing': '北京', 'guangzhou': '广州',
-          'shanghai': '上海', 'hangzhou': '杭州'}
+          'shanghai': '上海', 'hangzhou': '杭州', 'chengdu': '成都',
+          'chongqing': '重庆', 'nanjing': '南京', 'wuhan': '武汉',
+          'xian': '西安', 'zhuhai': '珠海'}
 ALLOWED_FEE = {'免费', '免费需预约', '收费', '部分免费', '需购票'}
 TODAY = datetime.date.today()
 
