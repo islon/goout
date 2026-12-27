@@ -20058,5 +20058,28 @@
       "verified_by": "http_check"
     },
     "verified": true
+  },
+  {
+    "title": "走进毕加索：他如何成为毕加索",
+    "name": "走进毕加索：他如何成为毕加索",
+    "venue": "重庆中国三峡博物馆",
+    "city": "chongqing",
+    "district": "渝中区",
+    "start_date": "2026-12-26",
+    "end_date": "2027-03-21",
+    "link": "https://www.3gmuseum.cn",
+    "url": "https://www.3gmuseum.cn",
+    "links": [
+      {
+        "url": "https://www.3gmuseum.cn",
+        "label": "官方网站"
+      }
+    ],
+    "description": "重庆首展！汇集毕加索油画真迹2幅及手稿、亲签版画、陶瓷器、银器等150件/套，配套分层讲解与青少年研学课程。",
+    "category": "展览",
+    "fee": "需购票",
+    "contact": "",
+    "family_friendly": true,
+    "source": "重庆中国三峡博物馆"
   }
 ]

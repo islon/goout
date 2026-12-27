@@ -1,7 +1,22 @@
 // 打包内 cities 仅作离线兜底；运行期优先用 app.getCities()（远程 cities.json），
 // 云侧新增城市后无需重新发布小程序版本即可出现在城市 tab。
-const { cities: bundledCities, timeFilters, typeFilters, feeFilters, durationFilters, districtsByCity, venuesByCity, sourceToVenue } = require('../../data/filters.js');
-const { getFilteredExhibitions, buildDisplayItems, getActivityType, getFeeType, getDistrict, getPresentDistricts, matchSource, normalizeCity } = require('../../utils/helpers.js');
+const { cities: bundledCities, timeFilters, typeFilters, feeFilters, durationFilters } = require('../../data/filters.js');
+const { getFilteredExhibitions, buildDisplayItems, getPresentDistricts, normalizeCity } = require('../../utils/helpers.js');
+
+function _isBadVenueName(v) {
+  if (!v) return true;
+  const s = String(v).trim().toLowerCase();
+  return s.indexOf('http://') === 0 || s.indexOf('https://') === 0 || s.indexOf('www.') === 0 || s.indexOf('other_') === 0;
+}
+
+function attachMonthDividers(items) {
+  let prevMonth = '';
+  return items.map(function(item) {
+    const show = !!(item.monthLabel && item.monthLabel !== prevMonth);
+    if (item.monthLabel) prevMonth = item.monthLabel;
+    return Object.assign({}, item, { showMonthDivider: show });
+  });
+}
 
 const PAGE_SIZE = 20;
 const FILTER_STORAGE_KEY = 'goout_filter_state';
@@ -180,72 +195,43 @@ Page({
     this.setData({ lastUpdateText: text + ' · 共 ' + (app.globalData.exhibitions || []).length + ' 条活动' + partialHint });
   },
 
-  // 更新区县和场馆列表
+  // 更新区县和场馆列表（完全数据驱动，不再依赖静态 venuesByCity）
   updateDistrictsAndVenues() {
     const city = this.data.cityFilter;
     const district = this.data.districtFilter;
-    let allVenues = venuesByCity[city] || [];
-    // venuesByCity 仅对深圳/广州/上海/北京等早期城市手工维护；
-    // 其余城市（或仅含"全部地点"占位）视为"无真实场馆清单"，改为数据驱动生成
-    const hasRealVenues = allVenues.some(function(v) { return v.key && v.key !== 'all'; });
-    if (!hasRealVenues) {
-      // 未配置真实场馆清单时，从本城市真实活动汇总实际场馆名（e.venue）去重生成，
-      // 保证新增城市也能自动拥有"地点"筛选，无需手工补 venuesByCity
-      // 防御：跳过 URL/other_* 等异常值作为场馆名
-      function _isBadVenueName(v) {
-        if (!v) return true;
-        const s = String(v).trim().toLowerCase();
-        if (s.indexOf('http://') === 0 || s.indexOf('https://') === 0 || s.indexOf('www.') === 0) return true;
-        if (s.indexOf('other_') === 0) return true;
-        return false;
-      }
-      const seen = {};
+    const seen = {};
+
+    if (district && district !== 'all') {
+      (app.globalData.venues || []).forEach(function(v) {
+        if (v.city === city && v.district === district && v.name && !_isBadVenueName(v.name)) {
+          seen[v.name] = { key: v.name, name: v.name };
+        }
+      });
+      (app.globalData.exhibitions || []).forEach(function(e) {
+        if ((e._cityKey || normalizeCity(e.city)) === city && e.district === district && e.venue) {
+          if (!_isBadVenueName(e.venue) && !seen[e.venue]) seen[e.venue] = { key: e.venue, name: e.venue };
+        }
+      });
+    } else {
       (app.globalData.exhibitions || []).forEach(function(e) {
         if ((e._cityKey || normalizeCity(e.city)) !== city) return;
         const v = e.venue;
         if (v && !_isBadVenueName(v) && !seen[v]) seen[v] = { key: v, name: v };
       });
-      allVenues = [{ key: 'all', name: '全部地点' }].concat(Object.keys(seen).map(function(k) { return seen[k]; }));
     }
 
-    // 选择区县后，按区县过滤场馆列表，只显示该区县的场馆
-    if (district && district !== 'all') {
-      function _isBadVenueName(v) {
-        if (!v) return true;
-        const s = String(v).trim().toLowerCase();
-        if (s.indexOf('http://') === 0 || s.indexOf('https://') === 0 || s.indexOf('www.') === 0) return true;
-        if (s.indexOf('other_') === 0) return true;
-        return false;
-      }
-      const districtVenues = {};
-      // 从场馆信息中按 city + district 提取（用场馆名，兼容中文场馆名）
-      (app.globalData.venues || []).forEach(function(v) {
-        if (v.city === city && v.district === district && v.name && !_isBadVenueName(v.name)) {
-          districtVenues[v.name] = v.name;
-        }
-      });
-      // 从活动数据中补充该区县的真实场馆
-      (app.globalData.exhibitions || []).forEach(function(e) {
-        if ((e._cityKey || normalizeCity(e.city)) === city && e.district === district && e.venue) {
-          if (!_isBadVenueName(e.venue) && !districtVenues[e.venue]) districtVenues[e.venue] = e.venue;
-        }
-      });
-      allVenues = [{ key: 'all', name: '全部地点' }].concat(
-        Object.keys(districtVenues).map(function(k) { return { key: k, name: districtVenues[k] }; })
-      );
-    }
-
-    // 过滤掉没有任何活动的场馆——首页日程筛选只展示有活动的场馆；
-    // 全部场馆(含无活动的)仍在场馆指南页完整显示，不受影响。
+    // 首页仅保留当前城市有活动的场馆（全部场馆仍在场馆指南页展示）
     var activeVenueNames = {};
     (app.globalData.exhibitions || []).forEach(function(e) {
       if ((e._cityKey || normalizeCity(e.city)) === city && e.venue) {
         activeVenueNames[String(e.venue).trim()] = true;
       }
     });
-    allVenues = allVenues.filter(function(v) {
-      return v.key === 'all' || activeVenueNames[v.name] || activeVenueNames[v.key];
-    });
+    const sortedVenues = Object.keys(seen)
+      .filter(function(k) { return activeVenueNames[k]; })
+      .sort(function(a, b) { return a.localeCompare(b, 'zh-CN'); })
+      .map(function(k) { return seen[k]; });
+    const allVenues = [{ key: 'all', name: '全部地点' }].concat(sortedVenues);
 
     const displayVenues = this.data.showAllSources
       ? allVenues
@@ -299,7 +285,7 @@ Page({
       totalCount: displayItems.length,
       totalPages: totalPages,
       currentPage: 1,
-      pageItems: displayItems.slice(0, PAGE_SIZE),
+      pageItems: attachMonthDividers(displayItems.slice(0, PAGE_SIZE)),
       loading: false,
       emptyHint: emptyHint
     });
@@ -491,13 +477,29 @@ Page({
     this.setData({ showAllSources: showAll, displayVenues: displayVenues });
   },
 
+  onResetFilters() {
+    this.setData({
+      timeFilter: 'upcoming',
+      durationFilter: 'all',
+      typeFilter: 'all',
+      districtFilter: 'all',
+      sourceFilter: 'all',
+      feeFilter: 'all',
+      searchQuery: '',
+      currentPage: 1
+    });
+    this.updateDistrictsAndVenues();
+    this.saveFilters();
+    this.loadData();
+  },
+
   onPrevPage() {
     if (this.data.currentPage <= 1) return;
     const page = this.data.currentPage - 1;
     const all = this._all || [];
     this.setData({
       currentPage: page,
-      pageItems: all.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)
+      pageItems: attachMonthDividers(all.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE))
     });
     wx.pageScrollTo({ scrollTop: 0, duration: 200 });
   },
@@ -508,7 +510,7 @@ Page({
     const all = this._all || [];
     this.setData({
       currentPage: page,
-      pageItems: all.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)
+      pageItems: attachMonthDividers(all.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE))
     });
     wx.pageScrollTo({ scrollTop: 0, duration: 200 });
   },

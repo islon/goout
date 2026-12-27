@@ -20815,5 +20815,51 @@
       "verified_by": "http_check"
     },
     "verified": true
+  },
+  {
+    "title": "神游——傅抱石《九歌》人物画展",
+    "name": "神游——傅抱石《九歌》人物画展",
+    "venue": "南京博物院",
+    "city": "nanjing",
+    "district": "玄武区",
+    "start_date": "2026-12-18",
+    "end_date": "2027-03-31",
+    "link": "https://www.njmuseum.com",
+    "url": "https://www.njmuseum.com",
+    "links": [
+      {
+        "url": "https://www.njmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "description": "南京博物院艺术馆2楼19号展厅，集中呈现傅抱石经典《九歌》系列专题，带孩子感受古典文学与水墨艺术之美。",
+    "category": "展览",
+    "fee": "免费需预约",
+    "contact": "",
+    "family_friendly": true,
+    "source": "南京博物院"
+  },
+  {
+    "title": "养真尚美——陈之佛诞辰130周年纪念展",
+    "name": "养真尚美——陈之佛诞辰130周年纪念展",
+    "venue": "南京博物院",
+    "city": "nanjing",
+    "district": "玄武区",
+    "start_date": "2026-12-11",
+    "end_date": "2027-03-31",
+    "link": "https://www.njmuseum.com",
+    "url": "https://www.njmuseum.com",
+    "links": [
+      {
+        "url": "https://www.njmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "description": "南京博物院艺术馆2楼21号展厅，汇聚绘画原作与设计手稿，展现温润雅致的工笔花鸟与图案教育开拓史。",
+    "category": "展览",
+    "fee": "免费需预约",
+    "contact": "",
+    "family_friendly": true,
+    "source": "南京博物院"
   }
 ]

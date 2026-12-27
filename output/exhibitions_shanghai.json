@@ -21542,5 +21542,74 @@
       "verified_by": "http_check"
     },
     "verified": true
+  },
+  {
+    "title": "大音希声：八大山人诞辰四百周年书画艺术大展",
+    "name": "大音希声：八大山人诞辰四百周年书画艺术大展",
+    "venue": "上海博物馆东馆",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "start_date": "2026-12-19",
+    "end_date": "2027-03-22",
+    "link": "https://www.shanghaimuseum.net",
+    "url": "https://www.shanghaimuseum.net",
+    "links": [
+      {
+        "url": "https://www.shanghaimuseum.net",
+        "label": "官方网站"
+      }
+    ],
+    "description": "上海博物馆东馆书画馆，汇聚海内外29家机构388件/组八大山人相关书画精品，是迄今全球规模最大的八大山人艺术展。",
+    "category": "展览",
+    "fee": "免费需预约",
+    "contact": "",
+    "family_friendly": true,
+    "source": "shanghaimuseum"
+  },
+  {
+    "title": "环宇璀璨：大都会艺术博物馆珠宝珍藏展",
+    "name": "环宇璀璨：大都会艺术博物馆珠宝珍藏展",
+    "venue": "上海博物馆东馆",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "start_date": "2026-11-18",
+    "end_date": "2027-05-05",
+    "link": "https://www.shanghaimuseum.net",
+    "url": "https://www.shanghaimuseum.net",
+    "links": [
+      {
+        "url": "https://www.shanghaimuseum.net",
+        "label": "官方网站"
+      }
+    ],
+    "description": "上海博物馆东馆第一特展厅免费开放，汇集大都会艺术博物馆192件/组跨越数千年的珠宝珍品及20余件中国古代珠宝。",
+    "category": "展览",
+    "fee": "免费",
+    "contact": "",
+    "family_friendly": true,
+    "source": "shanghaimuseum"
+  },
+  {
+    "title": "金冠之下：新罗文物精华展",
+    "name": "金冠之下：新罗文物精华展",
+    "venue": "上海博物馆东馆",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "start_date": "2026-09-25",
+    "end_date": "2027-01-15",
+    "link": "https://www.shanghaimuseum.net",
+    "url": "https://www.shanghaimuseum.net",
+    "links": [
+      {
+        "url": "https://www.shanghaimuseum.net",
+        "label": "官方网站"
+      }
+    ],
+    "description": "上海博物馆与韩国国立庆州博物馆联合呈现90组/256件珍贵文物，聚焦新罗黄金文化与佛教艺术，展出新罗金冠等重磅文物。",
+    "category": "展览",
+    "fee": "免费需预约",
+    "contact": "",
+    "family_friendly": true,
+    "source": "shanghaimuseum"
   }
 ]

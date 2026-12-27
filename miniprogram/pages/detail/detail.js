@@ -1,5 +1,4 @@
-const { venueAddressMap } = require('../../data/filters.js');
-const { getActivityType, getFeeType, formatDate, getDuration, normalizeCity, findVenue } = require('../../utils/helpers.js');
+const { getActivityType, getFeeType, formatDate, getDuration, normalizeCity, findVenue, getVenueAddress } = require('../../utils/helpers.js');
 
 const app = getApp();
 
@@ -68,11 +67,11 @@ Page({
       const duration = getDuration(startDate, endDate);
       const activityType = getActivityType(activity);
       const feeType = getFeeType(activity);
-      // 优先用 venue_info.json 的地址（数据驱动），venueAddressMap 仅作兜底
+      // 优先用 venue_info.json 的地址（数据驱动），运行期场馆索引作兜底
       const venue = findVenue(activity.venue, app.globalData.venueMap || {});
       const venueAddress = (venue && venue.address && venue.address !== '待补充')
         ? venue.address
-        : (venueAddressMap[activity.source] || '');
+        : getVenueAddress(activity.venue, activity.source);
 
       // 官方核实徽标：auto_checked/verified=true → 已核实；suspicious → 链接待核实；其余 → 待核实
       const vState = activity.verification && activity.verification.status;

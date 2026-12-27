@@ -1,7 +1,7 @@
 // 本地数据作为离线兜底（打包时生成，相对较新）
 const localExhibitions = require('./data/exhibitions.js');
 const localVenues = require('./data/venues.js');
-const { precomputeDerived } = require('./utils/helpers.js');
+const { precomputeDerived, resetVenueMaps } = require('./utils/helpers.js');
 
 // 预计算离线兜底数据的派生字段（运行期更新后的数据也会在 applyExhibitions 里预计算）
 precomputeDerived(localExhibitions);
@@ -646,6 +646,9 @@ App({
     this.globalData.venues = arr;
     this.globalData.venuesPartial = !!isPartial;
     this.buildVenueMap();
+    if (typeof resetVenueMaps === 'function') {
+      resetVenueMaps();
+    }
     try {
       wx.setStorageSync(VENUE_CACHE_KEY, arr);
       wx.setStorageSync(VENUE_CACHE_TIME_KEY, Date.now());

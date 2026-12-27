@@ -20063,5 +20063,51 @@
       "verified_by": "http_check"
     },
     "verified": true
+  },
+  {
+    "title": "李静训和她的时代（西安站）",
+    "name": "李静训和她的时代（西安站）",
+    "venue": "西安碑林博物馆",
+    "city": "xian",
+    "district": "碑林区",
+    "start_date": "2026-12-20",
+    "end_date": "2027-05-31",
+    "link": "https://www.beilin-museum.com",
+    "url": "https://www.beilin-museum.com",
+    "links": [
+      {
+        "url": "https://www.beilin-museum.com",
+        "label": "官方网站"
+      }
+    ],
+    "description": "引进自中国国家博物馆的重磅巡展，北区场馆B2临展厅，聚焦隋代公主李静训墓出土顶级金器、玉器、宝石文物。",
+    "category": "展览",
+    "fee": "需购票",
+    "contact": "",
+    "family_friendly": true,
+    "source": "西安碑林博物馆"
+  },
+  {
+    "title": "《走进梵高》XR数字艺术体验展",
+    "name": "《走进梵高》XR数字艺术体验展",
+    "venue": "西安博物院",
+    "city": "xian",
+    "district": "碑林区",
+    "start_date": "2026-10-01",
+    "end_date": "2027-03-31",
+    "link": "https://www.xabwy.com",
+    "url": "https://www.xabwy.com",
+    "links": [
+      {
+        "url": "https://www.xabwy.com",
+        "label": "官方网站"
+      }
+    ],
+    "description": "借助XR扩展现实技术、空间音效与数字投影，将《星月夜》《向日葵》等经典画作转化为可步入的交互场景，适合亲子艺术科技体验。",
+    "category": "科普活动",
+    "fee": "需购票",
+    "contact": "",
+    "family_friendly": true,
+    "source": "西安博物院"
   }
 ]

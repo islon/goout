@@ -21625,5 +21625,51 @@
       "verified_by": "http_check"
     },
     "verified": true
+  },
+  {
+    "title": "浙礼·振玉——浙江民间藏玉精粹展",
+    "name": "浙礼·振玉——浙江民间藏玉精粹展",
+    "venue": "杭州宋代玉器博物馆",
+    "city": "hangzhou",
+    "district": "上城区",
+    "start_date": "2026-12-18",
+    "end_date": "2027-02-28",
+    "link": "https://wgly.hangzhou.gov.cn",
+    "url": "https://wgly.hangzhou.gov.cn",
+    "links": [
+      {
+        "url": "https://wgly.hangzhou.gov.cn",
+        "label": "官方网站"
+      }
+    ],
+    "description": "2026杭州艺术季重磅开幕展，汇集浙江民间藏家160余件（组）古玉珍品，纵贯史前至明清，呈现浙江礼玉文化脉络。",
+    "category": "展览",
+    "fee": "免费",
+    "contact": "",
+    "family_friendly": true,
+    "source": "杭州市文化广电旅游局"
+  },
+  {
+    "title": "灵魂花园——郭培高级时尚艺术特展",
+    "name": "灵魂花园——郭培高级时尚艺术特展",
+    "venue": "中国丝绸博物馆",
+    "city": "hangzhou",
+    "district": "西湖区",
+    "start_date": "2026-09-27",
+    "end_date": "2027-08-31",
+    "link": "https://www.chinasilkmuseum.com",
+    "url": "https://www.chinasilkmuseum.com",
+    "links": [
+      {
+        "url": "https://www.chinasilkmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "description": "中国丝绸博物馆时尚博物馆重磅特展，呈现高定服装艺术美学与传统刺绣工艺的融合。",
+    "category": "展览",
+    "fee": "免费需预约",
+    "contact": "",
+    "family_friendly": true,
+    "source": "中国丝绸博物馆"
   }
 ]

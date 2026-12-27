@@ -20566,5 +20566,51 @@
       "verified_by": "http_check"
     },
     "verified": true
+  },
+  {
+    "title": "蓝白之韵——中国元青花瓷特展",
+    "name": "蓝白之韵——中国元青花瓷特展",
+    "venue": "湖北省博物馆",
+    "city": "wuhan",
+    "district": "武昌区",
+    "start_date": "2026-12-18",
+    "end_date": "2027-04-05",
+    "link": "https://www.hbww.org",
+    "url": "https://www.hbww.org",
+    "links": [
+      {
+        "url": "https://www.hbww.org",
+        "label": "官方网站"
+      }
+    ],
+    "description": "湖北省博物馆南馆三楼临展厅，汇集全国7家文博单位305件（套）元青花及瓷器珍品，两件“元青花四爱图梅瓶”难得限时同框。",
+    "category": "展览",
+    "fee": "免费需预约",
+    "contact": "",
+    "family_friendly": true,
+    "source": "湖北省博物馆"
+  },
+  {
+    "title": "“偶×遇/Walk & Talk”2026武汉双年展",
+    "name": "“偶×遇/Walk & Talk”2026武汉双年展",
+    "venue": "武汉美术馆（琴台馆）",
+    "city": "wuhan",
+    "district": "汉阳区",
+    "start_date": "2026-11-01",
+    "end_date": "2027-05-30",
+    "link": "https://www.whm-museum.com",
+    "url": "https://www.whm-museum.com",
+    "links": [
+      {
+        "url": "https://www.whm-museum.com",
+        "label": "官方网站"
+      }
+    ],
+    "description": "汇聚22个国家370余位艺术家的500余件当代艺术作品，在武汉美术馆琴台馆、汉口馆及多个公共空间展出。",
+    "category": "展览",
+    "fee": "免费需预约",
+    "contact": "",
+    "family_friendly": true,
+    "source": "武汉美术馆"
   }
 ]

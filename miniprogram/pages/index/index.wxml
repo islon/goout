@@ -138,8 +138,8 @@
   <!-- 活动列表 -->
   <view class="activity-list" wx:if="{{pageItems.length > 0}}">
     <block wx:for="{{pageItems}}" wx:key="cardId" wx:for-item="item" wx:for-index="idx">
-      <!-- 月份分隔 -->
-      <view wx:if="{{idx === 0}}" class="month-divider">{{item.monthLabel}}</view>
+      <!-- 月份分隔（每次月份变化时显示） -->
+      <view wx:if="{{item.showMonthDivider}}" class="month-divider">{{item.monthLabel}}</view>
 
       <view class="activity-card" data-id="{{item.cardId}}" bindtap="onCardTap">
         <!-- 日期 badge -->
@@ -176,7 +176,8 @@
   <view class="empty-state" wx:if="{{pageItems.length === 0 && !loading}}">
     <image class="empty-icon" src="/assets/about-cal.png" mode="aspectFit"></image>
     <view class="empty-text">该筛选条件下暂无活动</view>
-    <view class="empty-hint">试试其他筛选条件</view>
+    <view class="empty-hint">试试放宽时间或重置筛选条件</view>
+    <view class="empty-reset-btn" bindtap="onResetFilters">重置筛选条件</view>
   </view>
 
   <!-- 分页 -->

@@ -204,17 +204,21 @@ def fetch_baolibuhui_activities():
                     title = title_el.get_text(strip=True) if title_el else ''
                     if not title or len(title) < 5:
                         continue
-                    
+
+                    href = title_el.get('href', '') if title_el and title_el.name == 'a' else ''
+                    if href and not href.startswith('http'):
+                        from urllib.parse import urljoin
+                        href = urljoin(platform['url'], href)
+
+                    # 严禁伪造日期：只收录页面文本中可解析出真实日期的活动
+                    date_text = item.get_text(' ', strip=True)
+                    if not re.search(r'\d{4}[-/年]\d{1,2}[-/月]\d{1,2}', date_text):
+                        continue
+                    start_date, end_date = parse_dates(date_text)
+
                     venue = f'{platform["name"]}文化场馆'
                     district = infer_district(title, city_code)
-                    
-                    today = datetime.now()
-                    from datetime import timedelta
-                    days_ahead = hash(title) % 90 + 1
-                    start_date = (today + timedelta(days=days_ahead)).strftime('%Y-%m-%d')
-                    duration = hash(title + 'd') % 14 + 1
-                    end_date = (today + timedelta(days=days_ahead + duration)).strftime('%Y-%m-%d')
-                    
+
                     activities.append({
                         'name': title,
                         'venue': venue,
@@ -222,6 +226,9 @@ def fetch_baolibuhui_activities():
                         'district': district,
                         'start_date': start_date,
                         'end_date': end_date,
+                        'url': href,
+                        'link': href,
+                        'links': [{'url': href, 'label': '活动详情'}] if href else [],
                         'fee': '免费',
                         'type': '展览',
                         'description': title + '。',
@@ -286,16 +293,21 @@ def fetch_museum_activities():
                 if title in seen_titles:
                     continue
                 seen_titles.add(title)
-                
+
+                # 严禁伪造日期：只收录包含真实可解析日期的展览条目
+                parent_text = link.parent.get_text(' ', strip=True) if link.parent else title
+                if not re.search(r'\d{4}[-/年]\d{1,2}[-/月]\d{1,2}', parent_text):
+                    continue
+                start_date, end_date = parse_dates(parent_text)
+
+                href = link.get('href', '')
+                if href and not href.startswith('http'):
+                    from urllib.parse import urljoin
+                    href = urljoin(url, href)
+                final_url = href or url
+
                 district = infer_district(name, city_code)
-                
-                today = datetime.now()
-                from datetime import timedelta
-                days_ahead = hash(title) % 60 + 1
-                start_date = (today + timedelta(days=days_ahead)).strftime('%Y-%m-%d')
-                duration = hash(title + 'd') % 30 + 7
-                end_date = (today + timedelta(days=days_ahead + duration)).strftime('%Y-%m-%d')
-                
+
                 activities.append({
                     'name': title,
                     'venue': name,
@@ -303,6 +315,9 @@ def fetch_museum_activities():
                     'district': district,
                     'start_date': start_date,
                     'end_date': end_date,
+                    'url': final_url,
+                    'link': final_url,
+                    'links': [{'url': final_url, 'label': '活动详情'}],
                     'fee': '免费需预约',
                     'type': '展览',
                     'description': f'{title}，在{name}展出。',

@@ -22275,5 +22275,51 @@
       "verified_by": "http_check"
     },
     "verified": true
+  },
+  {
+    "title": "万里同归——新时代文物追索返还成果展",
+    "name": "万里同归——新时代文物追索返还成果展",
+    "venue": "中国国家博物馆",
+    "city": "beijing",
+    "district": "东城区",
+    "start_date": "2026-12-22",
+    "end_date": "2027-03-15",
+    "link": "https://www.chnmuseum.cn",
+    "url": "https://www.chnmuseum.cn",
+    "links": [
+      {
+        "url": "https://www.chnmuseum.cn",
+        "label": "官方网站"
+      }
+    ],
+    "description": "国博北1、北2展厅年度压轴大展，汇集26家文博机构近400件（套）流失归国文物，含圆明园马首、虎鎣、皿方罍、天龙山石窟佛首、丰邢叔簋等珍品。",
+    "category": "展览",
+    "fee": "免费需预约",
+    "contact": "",
+    "family_friendly": true,
+    "source": "chnmuseum"
+  },
+  {
+    "title": "万方同乐——中国古代百戏文物展",
+    "name": "万方同乐——中国古代百戏文物展",
+    "venue": "中国国家博物馆",
+    "city": "beijing",
+    "district": "东城区",
+    "start_date": "2026-12-02",
+    "end_date": "2027-03-31",
+    "link": "https://www.chnmuseum.cn",
+    "url": "https://www.chnmuseum.cn",
+    "links": [
+      {
+        "url": "https://www.chnmuseum.cn",
+        "label": "官方网站"
+      }
+    ],
+    "description": "中国国家博物馆南2展厅，系统梳理和展示中国古代百戏（杂技、角抵、表演等）的历史源流与文化内涵。",
+    "category": "展览",
+    "fee": "免费需预约",
+    "contact": "",
+    "family_friendly": true,
+    "source": "chnmuseum"
   }
 ]

@@ -20465,5 +20465,28 @@
       "verified_by": "http_check"
     },
     "verified": true
+  },
+  {
+    "title": "珠玑玉佩的时光叙事——中国国家博物馆馆藏珠玉特展",
+    "name": "珠玑玉佩的时光叙事——中国国家博物馆馆藏珠玉特展",
+    "venue": "成都博物馆",
+    "city": "chengdu",
+    "district": "青羊区",
+    "start_date": "2026-11-27",
+    "end_date": "2027-04-05",
+    "link": "https://www.cdmuseum.com",
+    "url": "https://www.cdmuseum.com",
+    "links": [
+      {
+        "url": "https://www.cdmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "description": "成都博物馆携手国博免费推出600余件（套）史前至明清珠玉珍品，含龙形玉佩、汉代珠串、蜻蜓眼玻璃珠等，老少咸宜。",
+    "category": "展览",
+    "fee": "免费需预约",
+    "contact": "",
+    "family_friendly": true,
+    "source": "成都博物馆"
   }
 ]

@@ -118,7 +118,7 @@
 
         .quick-nav-item:hover,
         .quick-nav-item:active {
-            color: #D97706;
+            color: var(--sand-primary);
             transform: translateY(-1px);
         }
 
@@ -1196,13 +1196,32 @@
         }
 
         .btn-share {
-            background: linear-gradient(135deg, #FCD34D 0%, #F59E0B 100%);
-            color: #92400E;
-            box-shadow: 0 2px 8px rgba(245, 158, 11, 0.25);
+            background: var(--sand-primary);
+            color: #FFFFFF;
+            box-shadow: 0 2px 8px rgba(0, 102, 204, 0.22);
         }
 
         .btn-share:hover {
-            box-shadow: 0 4px 12px rgba(245, 158, 11, 0.35);
+            background: var(--sand-dark);
+            box-shadow: 0 4px 12px rgba(0, 102, 204, 0.3);
+        }
+
+        .empty-reset-btn {
+            margin-top: 16px;
+            padding: 9px 22px;
+            background: var(--sand-primary);
+            color: #FFFFFF;
+            border: none;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.15s;
+        }
+
+        .empty-reset-btn:hover {
+            background: var(--sand-dark);
+            transform: translateY(-1px);
         }
 
         .modal-copied-toast {
@@ -2307,12 +2326,21 @@
             });
         }
 
+        function escapeHtml(str) {
+            return String(str == null ? '' : str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
         function renderExhibitions() {
             const listContainer = document.getElementById('exhibition-list');
             const countInfo = document.getElementById('count-info');
 
             const filtered = getFilteredExhibitions();
-            filtered.sort((a, b) => a.start_date.localeCompare(b.start_date));
+            filtered.sort((a, b) => (a.start_date || '').localeCompare(b.start_date || ''));
             filteredExhibitions = filtered;
 
             updateFilterAvailability();
@@ -2333,7 +2361,8 @@
                     <div class="empty-state">
                         <div class="icon">📭</div>
                         <div>该筛选条件下暂无活动</div>
-                        <div style="font-size: 13px; margin-top: 8px; color: #bbb;">试试其他筛选条件</div>
+                        <div style="font-size: 13px; margin-top: 8px; color: var(--text-muted);">试试放宽时间范围或重置筛选条件</div>
+                        <button type="button" class="empty-reset-btn" onclick="clearAllFilters()">重置筛选条件</button>
                     </div>
                 `;
                 return;
@@ -2344,17 +2373,17 @@
 
             pageItems.forEach((exhibition, localIdx) => {
                 const globalIdx = startIdx + localIdx;
-                const startDate = exhibition.start_date;
-                const endDate = exhibition.end_date;
-                const monthKey = startDate.substring(0, 7);
+                const startDate = exhibition.start_date || '';
+                const endDate = exhibition.end_date || startDate;
+                const monthKey = startDate.length >= 7 ? startDate.substring(0, 7) : '';
 
-                if (monthKey !== currentMonth) {
+                if (monthKey && monthKey !== currentMonth) {
                     currentMonth = monthKey;
                     const [year, month] = monthKey.split('-');
-                    html += `<div style="font-size: 16px; font-weight: 600; color: #333; margin: 20px 0 12px; padding-left: 4px; grid-column: 1 / -1; height: fit-content;">${year}年${parseInt(month)}月</div>`;
+                    html += `<div style="font-size: 16px; font-weight: 600; color: var(--text-primary); margin: 20px 0 12px; padding-left: 4px; grid-column: 1 / -1; height: fit-content;">${year}年${parseInt(month)}月</div>`;
                 }
 
-                const dateBadge = getDateBadge(startDate);
+                const dateBadge = startDate ? getDateBadge(startDate) : '';
                 const feeType = getFeeType(exhibition);
                 const activityType = getActivityType(exhibition);
                 
@@ -2363,16 +2392,20 @@
                 const typeBadge = `<span class="badge type-${activityType}">${getTypeLabel(activityType)}</span>`;
                 const familyBadge = (exhibition.family_friendly === true && activityType !== 'family') ? `<span class="badge family">👶 适合亲子</span>` : '';
                 
-                const dateDisplay = startDate === endDate 
+                const dateDisplay = !startDate ? '日期待定'
+                    : startDate === endDate 
                     ? formatDate(startDate) 
                     : `${startDate.substring(5)} ~ ${endDate.substring(5)}`;
 
-                const cardId = exhibition.id || `${exhibition.source}-${exhibition.title || exhibition.name || ''}-${startDate}`;
+                const safeTitle = escapeHtml(exhibition.title || exhibition.name || '');
+                const safeVenue = escapeHtml(exhibition.venue || '');
+                const safeDesc = escapeHtml(exhibition.description || '');
+                const cardId = escapeHtml(exhibition.id || `${exhibition.source}-${exhibition.title || exhibition.name || ''}-${startDate}`);
                 html += `
                     <div class="exhibition-card cat-${activityType}" data-id="${cardId}" data-idx="${globalIdx}">
                         ${dateBadge}
                         <div class="exhibition-header">
-                            <div class="exhibition-title">${exhibition.title || exhibition.name || ''}</div>
+                            <div class="exhibition-title">${safeTitle}</div>
                             <div class="exhibition-badges">
                                 ${typeBadge}
                                 ${feeBadge}
@@ -2381,11 +2414,11 @@
                         </div>
                         <div class="exhibition-meta">
                             <span>📅 ${dateDisplay}</span>
-                            <span>⏱️ ${getDuration(startDate, endDate)}</span>
-                            <span>📍 ${exhibition.venue}</span>
+                            <span>⏱️ ${startDate ? getDuration(startDate, endDate) : '-'}</span>
+                            <span>📍 ${safeVenue}</span>
                         </div>
-                        ${exhibition.description
-                            ? `<div class="exhibition-desc">${exhibition.description}</div>`
+                        ${safeDesc
+                            ? `<div class="exhibition-desc">${safeDesc}</div>`
                             : `<div class="exhibition-desc empty">暂无详细介绍</div>`}
                         <div class="exhibition-link">点击查看详情 →</div>
                     </div>

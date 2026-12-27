@@ -2526,5 +2526,143 @@
       "verified_by": "http_check"
     },
     "verified": true
+  },
+  {
+    "title": "《“陕”耀中华》文物展（含《小小文明观察员》亲子研学）",
+    "name": "《“陕”耀中华》文物展（含《小小文明观察员》亲子研学）",
+    "venue": "横琴文化艺术中心",
+    "city": "zhuhai",
+    "district": "横琴新区",
+    "start_date": "2026-09-17",
+    "end_date": "2027-01-16",
+    "link": "https://wgltj.zhuhai.gov.cn",
+    "url": "https://wgltj.zhuhai.gov.cn",
+    "links": [
+      {
+        "url": "https://wgltj.zhuhai.gov.cn",
+        "label": "官方网站"
+      }
+    ],
+    "description": "横琴文化艺术中心三楼，汇集陕西247件（套）珍贵文物，包括秦兵马俑、何家村窖藏金碗、法门寺地宫珍宝等；配套6-10岁《小小文明观察员》研学课程。",
+    "category": "展览",
+    "fee": "免费需预约",
+    "contact": "",
+    "family_friendly": true,
+    "source": "横琴文化艺术中心"
+  },
+  {
+    "title": "穿梭儿时动画梦境·美影潮生中国经典动画回顾展",
+    "name": "穿梭儿时动画梦境·美影潮生中国经典动画回顾展",
+    "venue": "珠海大剧院",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "start_date": "2026-08-08",
+    "end_date": "2027-01-31",
+    "link": "https://www.zhgrandtheatre.com",
+    "url": "https://www.zhgrandtheatre.com",
+    "links": [
+      {
+        "url": "https://www.zhgrandtheatre.com",
+        "label": "官方网站"
+      }
+    ],
+    "description": "位于珠海大剧院（日月贝）1层中庭，带孩子一同重温中国经典动画的奇妙梦境，跨代共鸣、适合亲子打卡。",
+    "category": "亲子活动",
+    "fee": "需购票",
+    "contact": "",
+    "family_friendly": true,
+    "source": "珠海大剧院"
+  },
+  {
+    "title": "珠海万象汇“小王子星愿冬日”沉浸式互动展",
+    "name": "珠海万象汇“小王子星愿冬日”沉浸式互动展",
+    "venue": "珠海万象汇",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "start_date": "2026-11-21",
+    "end_date": "2027-01-25",
+    "link": "https://wgltj.zhuhai.gov.cn",
+    "url": "https://wgltj.zhuhai.gov.cn",
+    "links": [
+      {
+        "url": "https://wgltj.zhuhai.gov.cn",
+        "label": "官方网站"
+      }
+    ],
+    "description": "冬日童话主题沉浸式互动展，设5大经典场景打卡位及星光飘雪秀与音乐会，非常适合亲子游玩拍照。",
+    "category": "亲子活动",
+    "fee": "免费",
+    "contact": "",
+    "family_friendly": true,
+    "source": "珠海万象汇"
+  },
+  {
+    "title": "《漂洋过海来看你》经典金曲跨年/新年演唱会",
+    "name": "《漂洋过海来看你》经典金曲跨年/新年演唱会",
+    "venue": "珠海华发中演大剧院",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-01",
+    "link": "https://www.hfzytheatre.com",
+    "url": "https://www.hfzytheatre.com",
+    "links": [
+      {
+        "url": "https://www.hfzytheatre.com",
+        "label": "官方网站"
+      }
+    ],
+    "description": "珠海华发中演大剧院跨年及新年特别版连演两场，主打怀旧金曲串烧，适合全家迎新欣赏。",
+    "category": "演出",
+    "fee": "需购票",
+    "contact": "",
+    "family_friendly": true,
+    "source": "珠海华发中演大剧院"
+  },
+  {
+    "title": "香港焦媛实验剧团粤语话剧《金锁记》",
+    "name": "香港焦媛实验剧团粤语话剧《金锁记》",
+    "venue": "珠海华发中演大剧院",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-02",
+    "link": "https://www.hfzytheatre.com",
+    "url": "https://www.hfzytheatre.com",
+    "links": [
+      {
+        "url": "https://www.hfzytheatre.com",
+        "label": "官方网站"
+      }
+    ],
+    "description": "改编自张爱玲同名经典名著，香港焦媛实验剧团倾情演绎粤语话剧《金锁记》。",
+    "category": "演出",
+    "fee": "需购票",
+    "contact": "",
+    "family_friendly": false,
+    "source": "珠海华发中演大剧院"
+  },
+  {
+    "title": "粤剧《帝女花》（盖鸣晖、李淑勤主演）",
+    "name": "粤剧《帝女花》（盖鸣晖、李淑勤主演）",
+    "venue": "珠海华发中演大剧院",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-16",
+    "link": "https://www.hfzytheatre.com",
+    "url": "https://www.hfzytheatre.com",
+    "links": [
+      {
+        "url": "https://www.hfzytheatre.com",
+        "label": "官方网站"
+      }
+    ],
+    "description": "名家盖鸣晖、李淑勤联袂演绎粤剧经典《帝女花》，带孩子近距离感受岭南戏曲魅力。",
+    "category": "演出",
+    "fee": "需购票",
+    "contact": "",
+    "family_friendly": true,
+    "source": "珠海华发中演大剧院"
   }
 ]

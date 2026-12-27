@@ -21529,5 +21529,74 @@
       "verified_by": "http_check"
     },
     "verified": true
+  },
+  {
+    "title": "黄金浪潮：希腊化时代的黄金艺术",
+    "name": "黄金浪潮：希腊化时代的黄金艺术",
+    "venue": "广东省博物馆",
+    "city": "guangzhou",
+    "district": "天河区",
+    "start_date": "2026-12-18",
+    "end_date": "2027-06-13",
+    "link": "https://www.gdmuseum.com",
+    "url": "https://www.gdmuseum.com",
+    "links": [
+      {
+        "url": "https://www.gdmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "description": "广东省博物馆三楼展厅三，以希腊化时期精美黄金珠宝为核心，分四大板块展现古希腊化时期黄金工艺与社会百态。",
+    "category": "展览",
+    "fee": "需购票",
+    "contact": "",
+    "family_friendly": true,
+    "source": "gdmuseum"
+  },
+  {
+    "title": "互利天下：广东外贸一千年",
+    "name": "互利天下：广东外贸一千年",
+    "venue": "广东省博物馆",
+    "city": "guangzhou",
+    "district": "天河区",
+    "start_date": "2026-10-01",
+    "end_date": "2027-02-14",
+    "link": "https://www.gdmuseum.com",
+    "url": "https://www.gdmuseum.com",
+    "links": [
+      {
+        "url": "https://www.gdmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "description": "汇聚全国多家文博机构逾200件（套）珍贵文物（含元青花、外销画等），系统梳理广东千年外贸脉络与开放精神。",
+    "category": "展览",
+    "fee": "免费需预约",
+    "contact": "",
+    "family_friendly": true,
+    "source": "gdmuseum"
+  },
+  {
+    "title": "「签·约世界」青少年书签创作交流展",
+    "name": "「签·约世界」青少年书签创作交流展",
+    "venue": "广州图书馆",
+    "city": "guangzhou",
+    "district": "天河区",
+    "start_date": "2026-12-26",
+    "end_date": "2027-03-31",
+    "link": "https://www.gzlib.org.cn",
+    "url": "https://www.gzlib.org.cn",
+    "links": [
+      {
+        "url": "https://www.gzlib.org.cn",
+        "label": "官方网站"
+      }
+    ],
+    "description": "展出逾4000份来自大湾区及海内外青少年的优秀书签作品，融合广彩、醒狮等岭南非遗元素，配套工作坊与打卡集章。",
+    "category": "亲子活动",
+    "fee": "免费",
+    "contact": "",
+    "family_friendly": true,
+    "source": "广州图书馆"
   }
 ]

@@ -2229,5 +2229,753 @@
       "国际赛事",
       "体育赛事"
     ]
+  },
+  {
+    "title": "2026字生态文字设计展：自我的绵延",
+    "name": "2026字生态文字设计展：自我的绵延",
+    "venue": "深圳图书馆北馆",
+    "city": "shenzhen",
+    "district": "龙华区",
+    "start_date": "2026-12-19",
+    "end_date": "2027-04-25",
+    "category": "展览",
+    "fee": "免费",
+    "family_friendly": true,
+    "description": "于深圳图书馆北馆5F书香长廊展出365件对应一年365天的文字设计作品，邀请365位创作者回望与回应2026年，9:00-21:00逢周一闭馆。",
+    "links": [
+      {
+        "url": "https://www.szlib.org.cn",
+        "label": "官方网站"
+      }
+    ],
+    "source": "szlib",
+    "url": "https://www.szlib.org.cn",
+    "link": "https://www.szlib.org.cn"
+  },
+  {
+    "title": "APEC经济体绘本与获奖插画展",
+    "name": "APEC经济体绘本与获奖插画展",
+    "venue": "深圳图书馆北馆",
+    "city": "shenzhen",
+    "district": "龙华区",
+    "start_date": "2026-11-01",
+    "end_date": "2027-01-31",
+    "category": "亲子活动",
+    "fee": "免费",
+    "family_friendly": true,
+    "description": "在深圳图书馆北馆儿童服务区举办，展出APEC 21个成员经济体的优秀儿童绘本与国际获奖插画，适合假期亲子共读开阔眼界。",
+    "links": [
+      {
+        "url": "https://www.szlib.org.cn",
+        "label": "官方网站"
+      }
+    ],
+    "source": "szlib",
+    "url": "https://www.szlib.org.cn",
+    "link": "https://www.szlib.org.cn"
+  },
+  {
+    "title": "山海百灵——寻找东西方传说中的奇幻生物",
+    "name": "山海百灵——寻找东西方传说中的奇幻生物",
+    "venue": "南山博物馆",
+    "city": "shenzhen",
+    "district": "南山区",
+    "start_date": "2026-12-10",
+    "end_date": "2027-03-14",
+    "category": "展览",
+    "fee": "免费",
+    "family_friendly": true,
+    "description": "南山博物馆二层二号专题展厅，汇集175件（组）奇幻生物主题珍贵文物，采用博物学家视角与沉浸式展陈，非常适合亲子家庭探索东西方神话异兽。",
+    "links": [
+      {
+        "url": "https://www.nanshanmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "nsmuseum",
+    "url": "https://www.nanshanmuseum.com",
+    "link": "https://www.nanshanmuseum.com"
+  },
+  {
+    "title": "从神坛到人间——山西古代佛教艺术特展",
+    "name": "从神坛到人间——山西古代佛教艺术特展",
+    "venue": "南山博物馆",
+    "city": "shenzhen",
+    "district": "南山区",
+    "start_date": "2026-11-18",
+    "end_date": "2027-02-21",
+    "category": "展览",
+    "fee": "免费",
+    "family_friendly": true,
+    "description": "南山博物馆一层一号专题展厅，携105件（组）北魏至明清佛教造像珍品亮相，展现1500年山西佛教艺术长卷。",
+    "links": [
+      {
+        "url": "https://www.nanshanmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "nsmuseum",
+    "url": "https://www.nanshanmuseum.com",
+    "link": "https://www.nanshanmuseum.com"
+  },
+  {
+    "title": "《中国瓷·世界行》特展",
+    "name": "《中国瓷·世界行》特展",
+    "venue": "深圳设计博物馆",
+    "city": "shenzhen",
+    "district": "南山区",
+    "start_date": "2026-12-19",
+    "end_date": "2027-02-21",
+    "category": "展览",
+    "fee": "免费",
+    "family_friendly": true,
+    "description": "深圳设计博物馆南馆9号展厅，展示150多件作品，横跨传统陶瓷技艺、当代陶瓷艺术及芯片基板、新能源等前沿产业应用。",
+    "links": [
+      {
+        "url": "https://www.sz.gov.cn",
+        "label": "官方网站"
+      }
+    ],
+    "source": "深圳设计博物馆",
+    "url": "https://www.sz.gov.cn",
+    "link": "https://www.sz.gov.cn"
+  },
+  {
+    "title": "关山骑秦戎纪——西陲遗珍中的文明交响",
+    "name": "关山骑秦戎纪——西陲遗珍中的文明交响",
+    "venue": "深圳博物馆同心路馆（古代艺术馆）",
+    "city": "shenzhen",
+    "district": "福田区",
+    "start_date": "2026-11-01",
+    "end_date": "2027-02-28",
+    "category": "展览",
+    "fee": "免费",
+    "family_friendly": true,
+    "description": "共展出182件（套）文物（含25件一级文物），包括马家塬戎人贵族马车复原件及高等级礼制重器，系统梳理秦人与西戎交错共处历史。",
+    "links": [
+      {
+        "url": "https://www.shenzhenmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "szbwg",
+    "url": "https://www.shenzhenmuseum.com",
+    "link": "https://www.shenzhenmuseum.com"
+  },
+  {
+    "title": "山海守望——深圳美术馆建馆50周年馆藏中国画精品展",
+    "name": "山海守望——深圳美术馆建馆50周年馆藏中国画精品展",
+    "venue": "深圳美术馆（新馆）",
+    "city": "shenzhen",
+    "district": "龙华区",
+    "start_date": "2026-12-01",
+    "end_date": "2027-03-12",
+    "category": "展览",
+    "fee": "免费",
+    "family_friendly": true,
+    "description": "深圳美术馆50周年重点大展，遴选约73件（套）馆藏中国画大师真迹，涵盖齐白石、徐悲鸿、黄宾虹、潘天寿、吴冠中、关山月等名家名作。",
+    "links": [
+      {
+        "url": "https://www.szartmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "深圳美术馆",
+    "url": "https://www.szartmuseum.com",
+    "link": "https://www.szartmuseum.com"
+  },
+  {
+    "title": "一团和气——苏州桃花坞木刻年画四百年展",
+    "name": "一团和气——苏州桃花坞木刻年画四百年展",
+    "venue": "何香凝美术馆",
+    "city": "shenzhen",
+    "district": "南山区",
+    "start_date": "2026-12-23",
+    "end_date": "2027-02-28",
+    "category": "展览",
+    "fee": "免费需预约",
+    "family_friendly": true,
+    "description": "展现国家级非遗苏州桃花坞木刻年画的四百年历史文脉与传统美学，适合跨年与新春期间亲子观展。",
+    "links": [
+      {
+        "url": "https://www.hxnart.org.cn",
+        "label": "官方网站"
+      }
+    ],
+    "source": "何香凝美术馆",
+    "url": "https://www.hxnart.org.cn",
+    "link": "https://www.hxnart.org.cn"
+  },
+  {
+    "title": "从天空之城到加勒比海——2027跨年经典电影主题音乐会",
+    "name": "从天空之城到加勒比海——2027跨年经典电影主题音乐会",
+    "venue": "宝安滨海艺术中心",
+    "city": "shenzhen",
+    "district": "宝安区",
+    "start_date": "2026-12-31",
+    "end_date": "2026-12-31",
+    "category": "演出",
+    "fee": "需购票",
+    "family_friendly": true,
+    "description": "宝安滨海艺术中心歌剧厅2027跨年演出，演绎经典动漫与电影主题旋律，适合亲子家庭共度跨年夜。",
+    "links": [
+      {
+        "url": "https://www.szbo.com.cn",
+        "label": "官方网站"
+      }
+    ],
+    "source": "宝安滨海艺术中心",
+    "url": "https://www.szbo.com.cn",
+    "link": "https://www.szbo.com.cn"
+  },
+  {
+    "title": "2027香港管弦乐团新年音乐会——爱与再会",
+    "name": "2027香港管弦乐团新年音乐会——爱与再会",
+    "venue": "宝安滨海艺术中心",
+    "city": "shenzhen",
+    "district": "宝安区",
+    "start_date": "2027-01-03",
+    "end_date": "2027-01-03",
+    "category": "演出",
+    "fee": "需购票",
+    "family_friendly": true,
+    "description": "香港管弦乐团于宝安滨海艺术中心歌剧厅下午场奏响2027新年音乐会，部分演出设有公益票。",
+    "links": [
+      {
+        "url": "https://www.szbo.com.cn",
+        "label": "官方网站"
+      }
+    ],
+    "source": "宝安滨海艺术中心",
+    "url": "https://www.szbo.com.cn",
+    "link": "https://www.szbo.com.cn"
+  },
+  {
+    "title": "《“陕”耀中华》文物展（含《小小文明观察员》亲子研学）",
+    "name": "《“陕”耀中华》文物展（含《小小文明观察员》亲子研学）",
+    "venue": "横琴文化艺术中心",
+    "city": "zhuhai",
+    "district": "横琴新区",
+    "start_date": "2026-09-17",
+    "end_date": "2027-01-16",
+    "category": "展览",
+    "fee": "免费需预约",
+    "family_friendly": true,
+    "description": "横琴文化艺术中心三楼，汇集陕西247件（套）珍贵文物，包括秦兵马俑、何家村窖藏金碗、法门寺地宫珍宝等；配套6-10岁《小小文明观察员》研学课程。",
+    "links": [
+      {
+        "url": "https://wgltj.zhuhai.gov.cn",
+        "label": "官方网站"
+      }
+    ],
+    "source": "横琴文化艺术中心",
+    "url": "https://wgltj.zhuhai.gov.cn",
+    "link": "https://wgltj.zhuhai.gov.cn"
+  },
+  {
+    "title": "穿梭儿时动画梦境·美影潮生中国经典动画回顾展",
+    "name": "穿梭儿时动画梦境·美影潮生中国经典动画回顾展",
+    "venue": "珠海大剧院",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "start_date": "2026-08-08",
+    "end_date": "2027-01-31",
+    "category": "亲子活动",
+    "fee": "需购票",
+    "family_friendly": true,
+    "description": "位于珠海大剧院（日月贝）1层中庭，带孩子一同重温中国经典动画的奇妙梦境，跨代共鸣、适合亲子打卡。",
+    "links": [
+      {
+        "url": "https://www.zhgrandtheatre.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "珠海大剧院",
+    "url": "https://www.zhgrandtheatre.com",
+    "link": "https://www.zhgrandtheatre.com"
+  },
+  {
+    "title": "珠海万象汇“小王子星愿冬日”沉浸式互动展",
+    "name": "珠海万象汇“小王子星愿冬日”沉浸式互动展",
+    "venue": "珠海万象汇",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "start_date": "2026-11-21",
+    "end_date": "2027-01-25",
+    "category": "亲子活动",
+    "fee": "免费",
+    "family_friendly": true,
+    "description": "冬日童话主题沉浸式互动展，设5大经典场景打卡位及星光飘雪秀与音乐会，非常适合亲子游玩拍照。",
+    "links": [
+      {
+        "url": "https://wgltj.zhuhai.gov.cn",
+        "label": "官方网站"
+      }
+    ],
+    "source": "珠海万象汇",
+    "url": "https://wgltj.zhuhai.gov.cn",
+    "link": "https://wgltj.zhuhai.gov.cn"
+  },
+  {
+    "title": "《漂洋过海来看你》经典金曲跨年/新年演唱会",
+    "name": "《漂洋过海来看你》经典金曲跨年/新年演唱会",
+    "venue": "珠海华发中演大剧院",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-01",
+    "category": "演出",
+    "fee": "需购票",
+    "family_friendly": true,
+    "description": "珠海华发中演大剧院跨年及新年特别版连演两场，主打怀旧金曲串烧，适合全家迎新欣赏。",
+    "links": [
+      {
+        "url": "https://www.hfzytheatre.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "珠海华发中演大剧院",
+    "url": "https://www.hfzytheatre.com",
+    "link": "https://www.hfzytheatre.com"
+  },
+  {
+    "title": "香港焦媛实验剧团粤语话剧《金锁记》",
+    "name": "香港焦媛实验剧团粤语话剧《金锁记》",
+    "venue": "珠海华发中演大剧院",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-02",
+    "category": "演出",
+    "fee": "需购票",
+    "family_friendly": false,
+    "description": "改编自张爱玲同名经典名著，香港焦媛实验剧团倾情演绎粤语话剧《金锁记》。",
+    "links": [
+      {
+        "url": "https://www.hfzytheatre.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "珠海华发中演大剧院",
+    "url": "https://www.hfzytheatre.com",
+    "link": "https://www.hfzytheatre.com"
+  },
+  {
+    "title": "粤剧《帝女花》（盖鸣晖、李淑勤主演）",
+    "name": "粤剧《帝女花》（盖鸣晖、李淑勤主演）",
+    "venue": "珠海华发中演大剧院",
+    "city": "zhuhai",
+    "district": "香洲区",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-16",
+    "category": "演出",
+    "fee": "需购票",
+    "family_friendly": true,
+    "description": "名家盖鸣晖、李淑勤联袂演绎粤剧经典《帝女花》，带孩子近距离感受岭南戏曲魅力。",
+    "links": [
+      {
+        "url": "https://www.hfzytheatre.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "珠海华发中演大剧院",
+    "url": "https://www.hfzytheatre.com",
+    "link": "https://www.hfzytheatre.com"
+  },
+  {
+    "title": "万里同归——新时代文物追索返还成果展",
+    "name": "万里同归——新时代文物追索返还成果展",
+    "venue": "中国国家博物馆",
+    "city": "beijing",
+    "district": "东城区",
+    "start_date": "2026-12-22",
+    "end_date": "2027-03-15",
+    "category": "展览",
+    "fee": "免费需预约",
+    "family_friendly": true,
+    "description": "国博北1、北2展厅年度压轴大展，汇集26家文博机构近400件（套）流失归国文物，含圆明园马首、虎鎣、皿方罍、天龙山石窟佛首、丰邢叔簋等珍品。",
+    "links": [
+      {
+        "url": "https://www.chnmuseum.cn",
+        "label": "官方网站"
+      }
+    ],
+    "source": "chnmuseum",
+    "url": "https://www.chnmuseum.cn",
+    "link": "https://www.chnmuseum.cn"
+  },
+  {
+    "title": "万方同乐——中国古代百戏文物展",
+    "name": "万方同乐——中国古代百戏文物展",
+    "venue": "中国国家博物馆",
+    "city": "beijing",
+    "district": "东城区",
+    "start_date": "2026-12-02",
+    "end_date": "2027-03-31",
+    "category": "展览",
+    "fee": "免费需预约",
+    "family_friendly": true,
+    "description": "中国国家博物馆南2展厅，系统梳理和展示中国古代百戏（杂技、角抵、表演等）的历史源流与文化内涵。",
+    "links": [
+      {
+        "url": "https://www.chnmuseum.cn",
+        "label": "官方网站"
+      }
+    ],
+    "source": "chnmuseum",
+    "url": "https://www.chnmuseum.cn",
+    "link": "https://www.chnmuseum.cn"
+  },
+  {
+    "title": "大音希声：八大山人诞辰四百周年书画艺术大展",
+    "name": "大音希声：八大山人诞辰四百周年书画艺术大展",
+    "venue": "上海博物馆东馆",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "start_date": "2026-12-19",
+    "end_date": "2027-03-22",
+    "category": "展览",
+    "fee": "免费需预约",
+    "family_friendly": true,
+    "description": "上海博物馆东馆书画馆，汇聚海内外29家机构388件/组八大山人相关书画精品，是迄今全球规模最大的八大山人艺术展。",
+    "links": [
+      {
+        "url": "https://www.shanghaimuseum.net",
+        "label": "官方网站"
+      }
+    ],
+    "source": "shanghaimuseum",
+    "url": "https://www.shanghaimuseum.net",
+    "link": "https://www.shanghaimuseum.net"
+  },
+  {
+    "title": "环宇璀璨：大都会艺术博物馆珠宝珍藏展",
+    "name": "环宇璀璨：大都会艺术博物馆珠宝珍藏展",
+    "venue": "上海博物馆东馆",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "start_date": "2026-11-18",
+    "end_date": "2027-05-05",
+    "category": "展览",
+    "fee": "免费",
+    "family_friendly": true,
+    "description": "上海博物馆东馆第一特展厅免费开放，汇集大都会艺术博物馆192件/组跨越数千年的珠宝珍品及20余件中国古代珠宝。",
+    "links": [
+      {
+        "url": "https://www.shanghaimuseum.net",
+        "label": "官方网站"
+      }
+    ],
+    "source": "shanghaimuseum",
+    "url": "https://www.shanghaimuseum.net",
+    "link": "https://www.shanghaimuseum.net"
+  },
+  {
+    "title": "金冠之下：新罗文物精华展",
+    "name": "金冠之下：新罗文物精华展",
+    "venue": "上海博物馆东馆",
+    "city": "shanghai",
+    "district": "浦东新区",
+    "start_date": "2026-09-25",
+    "end_date": "2027-01-15",
+    "category": "展览",
+    "fee": "免费需预约",
+    "family_friendly": true,
+    "description": "上海博物馆与韩国国立庆州博物馆联合呈现90组/256件珍贵文物，聚焦新罗黄金文化与佛教艺术，展出新罗金冠等重磅文物。",
+    "links": [
+      {
+        "url": "https://www.shanghaimuseum.net",
+        "label": "官方网站"
+      }
+    ],
+    "source": "shanghaimuseum",
+    "url": "https://www.shanghaimuseum.net",
+    "link": "https://www.shanghaimuseum.net"
+  },
+  {
+    "title": "黄金浪潮：希腊化时代的黄金艺术",
+    "name": "黄金浪潮：希腊化时代的黄金艺术",
+    "venue": "广东省博物馆",
+    "city": "guangzhou",
+    "district": "天河区",
+    "start_date": "2026-12-18",
+    "end_date": "2027-06-13",
+    "category": "展览",
+    "fee": "需购票",
+    "family_friendly": true,
+    "description": "广东省博物馆三楼展厅三，以希腊化时期精美黄金珠宝为核心，分四大板块展现古希腊化时期黄金工艺与社会百态。",
+    "links": [
+      {
+        "url": "https://www.gdmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "gdmuseum",
+    "url": "https://www.gdmuseum.com",
+    "link": "https://www.gdmuseum.com"
+  },
+  {
+    "title": "互利天下：广东外贸一千年",
+    "name": "互利天下：广东外贸一千年",
+    "venue": "广东省博物馆",
+    "city": "guangzhou",
+    "district": "天河区",
+    "start_date": "2026-10-01",
+    "end_date": "2027-02-14",
+    "category": "展览",
+    "fee": "免费需预约",
+    "family_friendly": true,
+    "description": "汇聚全国多家文博机构逾200件（套）珍贵文物（含元青花、外销画等），系统梳理广东千年外贸脉络与开放精神。",
+    "links": [
+      {
+        "url": "https://www.gdmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "gdmuseum",
+    "url": "https://www.gdmuseum.com",
+    "link": "https://www.gdmuseum.com"
+  },
+  {
+    "title": "「签·约世界」青少年书签创作交流展",
+    "name": "「签·约世界」青少年书签创作交流展",
+    "venue": "广州图书馆",
+    "city": "guangzhou",
+    "district": "天河区",
+    "start_date": "2026-12-26",
+    "end_date": "2027-03-31",
+    "category": "亲子活动",
+    "fee": "免费",
+    "family_friendly": true,
+    "description": "展出逾4000份来自大湾区及海内外青少年的优秀书签作品，融合广彩、醒狮等岭南非遗元素，配套工作坊与打卡集章。",
+    "links": [
+      {
+        "url": "https://www.gzlib.org.cn",
+        "label": "官方网站"
+      }
+    ],
+    "source": "广州图书馆",
+    "url": "https://www.gzlib.org.cn",
+    "link": "https://www.gzlib.org.cn"
+  },
+  {
+    "title": "浙礼·振玉——浙江民间藏玉精粹展",
+    "name": "浙礼·振玉——浙江民间藏玉精粹展",
+    "venue": "杭州宋代玉器博物馆",
+    "city": "hangzhou",
+    "district": "上城区",
+    "start_date": "2026-12-18",
+    "end_date": "2027-02-28",
+    "category": "展览",
+    "fee": "免费",
+    "family_friendly": true,
+    "description": "2026杭州艺术季重磅开幕展，汇集浙江民间藏家160余件（组）古玉珍品，纵贯史前至明清，呈现浙江礼玉文化脉络。",
+    "links": [
+      {
+        "url": "https://wgly.hangzhou.gov.cn",
+        "label": "官方网站"
+      }
+    ],
+    "source": "杭州市文化广电旅游局",
+    "url": "https://wgly.hangzhou.gov.cn",
+    "link": "https://wgly.hangzhou.gov.cn"
+  },
+  {
+    "title": "灵魂花园——郭培高级时尚艺术特展",
+    "name": "灵魂花园——郭培高级时尚艺术特展",
+    "venue": "中国丝绸博物馆",
+    "city": "hangzhou",
+    "district": "西湖区",
+    "start_date": "2026-09-27",
+    "end_date": "2027-08-31",
+    "category": "展览",
+    "fee": "免费需预约",
+    "family_friendly": true,
+    "description": "中国丝绸博物馆时尚博物馆重磅特展，呈现高定服装艺术美学与传统刺绣工艺的融合。",
+    "links": [
+      {
+        "url": "https://www.chinasilkmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "中国丝绸博物馆",
+    "url": "https://www.chinasilkmuseum.com",
+    "link": "https://www.chinasilkmuseum.com"
+  },
+  {
+    "title": "珠玑玉佩的时光叙事——中国国家博物馆馆藏珠玉特展",
+    "name": "珠玑玉佩的时光叙事——中国国家博物馆馆藏珠玉特展",
+    "venue": "成都博物馆",
+    "city": "chengdu",
+    "district": "青羊区",
+    "start_date": "2026-11-27",
+    "end_date": "2027-04-05",
+    "category": "展览",
+    "fee": "免费需预约",
+    "family_friendly": true,
+    "description": "成都博物馆携手国博免费推出600余件（套）史前至明清珠玉珍品，含龙形玉佩、汉代珠串、蜻蜓眼玻璃珠等，老少咸宜。",
+    "links": [
+      {
+        "url": "https://www.cdmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "成都博物馆",
+    "url": "https://www.cdmuseum.com",
+    "link": "https://www.cdmuseum.com"
+  },
+  {
+    "title": "走进毕加索：他如何成为毕加索",
+    "name": "走进毕加索：他如何成为毕加索",
+    "venue": "重庆中国三峡博物馆",
+    "city": "chongqing",
+    "district": "渝中区",
+    "start_date": "2026-12-26",
+    "end_date": "2027-03-21",
+    "category": "展览",
+    "fee": "需购票",
+    "family_friendly": true,
+    "description": "重庆首展！汇集毕加索油画真迹2幅及手稿、亲签版画、陶瓷器、银器等150件/套，配套分层讲解与青少年研学课程。",
+    "links": [
+      {
+        "url": "https://www.3gmuseum.cn",
+        "label": "官方网站"
+      }
+    ],
+    "source": "重庆中国三峡博物馆",
+    "url": "https://www.3gmuseum.cn",
+    "link": "https://www.3gmuseum.cn"
+  },
+  {
+    "title": "神游——傅抱石《九歌》人物画展",
+    "name": "神游——傅抱石《九歌》人物画展",
+    "venue": "南京博物院",
+    "city": "nanjing",
+    "district": "玄武区",
+    "start_date": "2026-12-18",
+    "end_date": "2027-03-31",
+    "category": "展览",
+    "fee": "免费需预约",
+    "family_friendly": true,
+    "description": "南京博物院艺术馆2楼19号展厅，集中呈现傅抱石经典《九歌》系列专题，带孩子感受古典文学与水墨艺术之美。",
+    "links": [
+      {
+        "url": "https://www.njmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "南京博物院",
+    "url": "https://www.njmuseum.com",
+    "link": "https://www.njmuseum.com"
+  },
+  {
+    "title": "养真尚美——陈之佛诞辰130周年纪念展",
+    "name": "养真尚美——陈之佛诞辰130周年纪念展",
+    "venue": "南京博物院",
+    "city": "nanjing",
+    "district": "玄武区",
+    "start_date": "2026-12-11",
+    "end_date": "2027-03-31",
+    "category": "展览",
+    "fee": "免费需预约",
+    "family_friendly": true,
+    "description": "南京博物院艺术馆2楼21号展厅，汇聚绘画原作与设计手稿，展现温润雅致的工笔花鸟与图案教育开拓史。",
+    "links": [
+      {
+        "url": "https://www.njmuseum.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "南京博物院",
+    "url": "https://www.njmuseum.com",
+    "link": "https://www.njmuseum.com"
+  },
+  {
+    "title": "蓝白之韵——中国元青花瓷特展",
+    "name": "蓝白之韵——中国元青花瓷特展",
+    "venue": "湖北省博物馆",
+    "city": "wuhan",
+    "district": "武昌区",
+    "start_date": "2026-12-18",
+    "end_date": "2027-04-05",
+    "category": "展览",
+    "fee": "免费需预约",
+    "family_friendly": true,
+    "description": "湖北省博物馆南馆三楼临展厅，汇集全国7家文博单位305件（套）元青花及瓷器珍品，两件“元青花四爱图梅瓶”难得限时同框。",
+    "links": [
+      {
+        "url": "https://www.hbww.org",
+        "label": "官方网站"
+      }
+    ],
+    "source": "湖北省博物馆",
+    "url": "https://www.hbww.org",
+    "link": "https://www.hbww.org"
+  },
+  {
+    "title": "“偶×遇/Walk & Talk”2026武汉双年展",
+    "name": "“偶×遇/Walk & Talk”2026武汉双年展",
+    "venue": "武汉美术馆（琴台馆）",
+    "city": "wuhan",
+    "district": "汉阳区",
+    "start_date": "2026-11-01",
+    "end_date": "2027-05-30",
+    "category": "展览",
+    "fee": "免费需预约",
+    "family_friendly": true,
+    "description": "汇聚22个国家370余位艺术家的500余件当代艺术作品，在武汉美术馆琴台馆、汉口馆及多个公共空间展出。",
+    "links": [
+      {
+        "url": "https://www.whm-museum.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "武汉美术馆",
+    "url": "https://www.whm-museum.com",
+    "link": "https://www.whm-museum.com"
+  },
+  {
+    "title": "李静训和她的时代（西安站）",
+    "name": "李静训和她的时代（西安站）",
+    "venue": "西安碑林博物馆",
+    "city": "xian",
+    "district": "碑林区",
+    "start_date": "2026-12-20",
+    "end_date": "2027-05-31",
+    "category": "展览",
+    "fee": "需购票",
+    "family_friendly": true,
+    "description": "引进自中国国家博物馆的重磅巡展，北区场馆B2临展厅，聚焦隋代公主李静训墓出土顶级金器、玉器、宝石文物。",
+    "links": [
+      {
+        "url": "https://www.beilin-museum.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "西安碑林博物馆",
+    "url": "https://www.beilin-museum.com",
+    "link": "https://www.beilin-museum.com"
+  },
+  {
+    "title": "《走进梵高》XR数字艺术体验展",
+    "name": "《走进梵高》XR数字艺术体验展",
+    "venue": "西安博物院",
+    "city": "xian",
+    "district": "碑林区",
+    "start_date": "2026-10-01",
+    "end_date": "2027-03-31",
+    "category": "科普活动",
+    "fee": "需购票",
+    "family_friendly": true,
+    "description": "借助XR扩展现实技术、空间音效与数字投影，将《星月夜》《向日葵》等经典画作转化为可步入的交互场景，适合亲子艺术科技体验。",
+    "links": [
+      {
+        "url": "https://www.xabwy.com",
+        "label": "官方网站"
+      }
+    ],
+    "source": "西安博物院",
+    "url": "https://www.xabwy.com",
+    "link": "https://www.xabwy.com"
   }
 ]

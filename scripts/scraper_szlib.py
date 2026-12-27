@@ -20,16 +20,14 @@ def fetch_szlib_activities():
     calendar_url = 'https://www.szlib.org.cn/m/activity/getLectureCalendars.jsp?customizedUrl=salon&library=044005'
     lectures_url = 'https://www.szlib.org.cn/m/activity/getLectures.jsp?customizedUrl=salon&library=044005'
     
-    months_to_check = [
-        (2026, 7),
-        (2026, 8),
-        (2026, 9),
-        (2026, 10),
-        (2026, 11),
-        (2026, 12),
-        (2027, 1),
-        (2027, 2),
-    ]
+    from datetime import date
+    today = date.today()
+    # 动态滚动窗口：上个月 ~ 未来 3 个月（避免写死年月过期）
+    months_to_check = []
+    for offset in range(-1, 4):
+        m = today.month - 1 + offset
+        y = today.year + m // 12
+        months_to_check.append((y, m % 12 + 1))
     
     for year, month in months_to_check:
         try:

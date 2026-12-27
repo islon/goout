@@ -222,48 +222,6 @@ module.exports = [
     "district": "福田区"
   },
   {
-    "title": "阅壤——月壤主题沉浸式科普展",
-    "name": "阅壤——月壤主题沉浸式科普展",
-    "venue": "成都自然博物馆（二楼临展厅）",
-    "city": "chengdu",
-    "start_date": "2026-01-01",
-    "end_date": "2026-12-25",
-    "link": "https://cd.bendibao.com/xiuxian/huodongditu",
-    "url": "https://cd.bendibao.com/xiuxian/huodongditu",
-    "description": "基于嫦娥五号月壤研究成果的科学+艺术展，国际首个月壤科研成果艺术展，购自然博物馆门票即可观展。",
-    "category": "展览",
-    "fee": "收费",
-    "contact": "",
-    "family_friendly": true,
-    "source": "成都本地宝",
-    "booking_method": {
-      "type": "city_aggregated",
-      "app_name": "成都本地宝",
-      "app_type": "wechat_mini_program",
-      "search_hint": "微信搜索「成都本地宝」公众号→活动汇总",
-      "platform_url": null,
-      "city": "成都",
-      "matched_venue_type": "博物馆"
-    },
-    "verification": {
-      "status": "auto_checked",
-      "link_reachable": true,
-      "http_status": 200,
-      "source_type": "aggregator",
-      "verified_at": "2026-07-19",
-      "verified_by": "http_check"
-    },
-    "verified": true,
-    "venue_url": "https://www.cdmnh.com/",
-    "district": "双流区",
-    "links": [
-      {
-        "url": "https://cd.bendibao.com/xiuxian/huodongditu",
-        "label": "活动详情"
-      }
-    ]
-  },
-  {
     "title": "清净觉相 佛教艺术系列展",
     "name": "清净觉相 佛教艺术系列展",
     "venue": "知美术馆",
@@ -527,29 +485,6 @@ module.exports = [
     "district": "斗门区"
   },
   {
-    "title": "清平“阅” | “阅”时光：集章兑礼",
-    "name": "清平“阅” | “阅”时光：集章兑礼",
-    "venue": "宝安图书馆 (宝安区图书馆新桥街道分馆)",
-    "city": "shenzhen",
-    "start_date": "2026-02-04",
-    "end_date": "2026-12-22",
-    "link": "https://www.balib.cn",
-    "url": "https://www.balib.cn",
-    "links": [
-      {
-        "url": "https://www.balib.cn",
-        "label": "活动详情"
-      }
-    ],
-    "description": "此活动隶属新桥街道分馆。【参与方式】1.凭读者证到新桥街道中心路36号新桥文化艺术中心东楼三楼、四楼服务台领取集章册2.每张读者证一天最多可集3枚印章，单项不重复3.如遗失集章册可重新申领，但不追补印章4.兑礼地点:新桥街道中心路36号新桥文化艺术中心东楼三楼服务台。【联系电话】：0755-23081553；地点：新桥街道分馆（详见活动简介）；方式：线下；主办：宝安区图书馆",
-    "category": "其他",
-    "fee": "免费",
-    "contact": "",
-    "family_friendly": false,
-    "source": "balib",
-    "district": "宝安区"
-  },
-  {
     "title": "2026年光明区群众文艺团队培育提升系列活动",
     "name": "2026年光明区群众文艺团队培育提升系列活动",
     "venue": "光明区文化馆",
@@ -569,29 +504,6 @@ module.exports = [
     "fee": "免费",
     "contact": "",
     "family_friendly": true,
-    "source": "gmwhg",
-    "district": "光明区"
-  },
-  {
-    "title": "“粤唱越有料”2026年光明区文化馆“四季村晚”系列活动",
-    "name": "“粤唱越有料”2026年光明区文化馆“四季村晚”系列活动",
-    "venue": "光明区文化馆",
-    "city": "shenzhen",
-    "start_date": "2026-03-27",
-    "end_date": "2026-12-25",
-    "link": "https://whgy.szmassart.com/nsqwhg/web/activity/detail.html?activityId=b7b4c478dd7248dfb2afd5edee35c3d5",
-    "url": "https://whgy.szmassart.com/nsqwhg/web/activity/detail.html?activityId=b7b4c478dd7248dfb2afd5edee35c3d5",
-    "links": [
-      {
-        "url": "https://whgy.szmassart.com/nsqwhg/web/activity/detail.html?activityId=b7b4c478dd7248dfb2afd5edee35c3d5",
-        "label": "活动详情"
-      }
-    ],
-    "description": "演出，光明区公共文化艺术和体育中心（区文化馆），在光明区文化馆举办",
-    "category": "演出",
-    "fee": "免费",
-    "contact": "",
-    "family_friendly": false,
     "source": "gmwhg",
     "district": "光明区"
   },
@@ -22807,6 +22719,123 @@ module.exports = [
     "links": [
       {
         "url": "https://www.lg.gov.cn",
+        "label": "活动详情"
+      }
+    ]
+  },
+  {
+    "title": "龙岗图书馆少儿绘本馆（总馆）",
+    "name": "龙岗图书馆少儿绘本馆（总馆）",
+    "venue": "龙岗图书馆少儿绘本馆（总馆）",
+    "city": "shenzhen",
+    "district": "龙岗区",
+    "type": "绘本主题馆",
+    "start_date": "2026-07-19",
+    "end_date": "2026-12-31",
+    "link": "https://www.szlglib.com.cn",
+    "url": "https://www.szlglib.com.cn",
+    "venue_url": "https://www.szlglib.com.cn",
+    "description": "海量中外绘本、每日固定绘本故事会",
+    "category": "亲子活动",
+    "fee": "免费",
+    "contact": "",
+    "family_friendly": true,
+    "source": "lglib",
+    "booking_method": "免预约",
+    "address": "龙岗区龙翔大道文化中心",
+    "metro": "3号线龙城广场站",
+    "opening_hours": "周二-周日9:00-21:00",
+    "age_range": "0-12岁",
+    "verification": {
+      "status": "verified",
+      "link_reachable": true,
+      "http_status": 200,
+      "source_type": "official",
+      "verified_at": "2026-07-19",
+      "verified_by": "domain_check"
+    },
+    "verified": false,
+    "links": [
+      {
+        "url": "https://www.szlglib.com.cn",
+        "label": "活动详情"
+      }
+    ]
+  },
+  {
+    "title": "龙岗农业科普展厅",
+    "name": "龙岗农业科普展厅",
+    "venue": "龙岗农业科普展厅",
+    "city": "shenzhen",
+    "district": "龙岗区",
+    "type": "农耕科普馆",
+    "start_date": "2026-07-19",
+    "end_date": "2026-12-31",
+    "link": "https://www.lg.gov.cn",
+    "url": "https://www.lg.gov.cn",
+    "venue_url": "https://www.lg.gov.cn",
+    "description": "农作物标本、农耕工具、植物种植亲子体验",
+    "category": "亲子活动",
+    "fee": "免费",
+    "contact": "",
+    "family_friendly": true,
+    "source": "other_shenzhen",
+    "booking_method": "免预约",
+    "address": "龙岗区坪地农业科普园",
+    "metro": "3号线坪地站",
+    "opening_hours": "9:00-17:00",
+    "age_range": "3-15岁",
+    "verification": {
+      "status": "verified",
+      "link_reachable": true,
+      "http_status": 200,
+      "source_type": "government",
+      "verified_at": "2026-07-19",
+      "verified_by": "domain_check"
+    },
+    "verified": false,
+    "links": [
+      {
+        "url": "https://www.lg.gov.cn",
+        "label": "活动详情"
+      }
+    ]
+  },
+  {
+    "title": "龙岗低碳海洋科普馆",
+    "name": "龙岗低碳海洋科普馆",
+    "venue": "龙岗低碳海洋科普馆",
+    "city": "shenzhen",
+    "district": "龙岗区",
+    "type": "海洋科普点",
+    "start_date": "2026-07-19",
+    "end_date": "2026-12-31",
+    "link": "https://sthjj.sz.gov.cn/",
+    "url": "https://sthjj.sz.gov.cn/",
+    "venue_url": "https://sthjj.sz.gov.cn/",
+    "description": "近海生态、海洋塑料污染环保科普",
+    "category": "科普活动",
+    "fee": "免费",
+    "contact": "",
+    "family_friendly": true,
+    "source": "other_shenzhen",
+    "booking_method": "免预约",
+    "address": "龙岗区新生低碳产业园",
+    "metro": "3号线新生站",
+    "opening_hours": "周二-周日开放",
+    "age_range": "3-15岁",
+    "verification": {
+      "status": "verified",
+      "link_reachable": true,
+      "http_status": 200,
+      "source_type": "government",
+      "verified_at": "2026-07-19",
+      "verified_by": "domain_check"
+    },
+    "verified": false,
+    "links": [
+      {
+        "url": "https://sthjj.sz.gov.cn/",
         "label": "活动详情"
       }
     ]

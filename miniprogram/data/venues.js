@@ -773,25 +773,6 @@ module.exports = [
     "id": "福田区图书馆"
   },
   {
-    "name": "宝安图书馆",
-    "source": "balib",
-    "city": "shenzhen",
-    "district": "宝安区",
-    "type": "图书馆",
-    "address": "宝安区宝兴路1号",
-    "transport": "地铁5号线宝华站",
-    "fee": "免费",
-    "description": "宝安区公共图书馆，含总馆和多个街道分馆。",
-    "official_url": "",
-    "links": [],
-    "highlights": [
-      "阅读推广",
-      "社区文化"
-    ],
-    "status": "curated",
-    "id": "宝安图书馆"
-  },
-  {
     "name": "湾区之眼",
     "source": "bayarea_eye",
     "city": "shenzhen",
@@ -6604,6 +6585,25 @@ module.exports = [
     ],
     "status": "curated",
     "id": "深圳大剧院"
+  },
+  {
+    "name": "宝安图书馆",
+    "source": "balib",
+    "city": "shenzhen",
+    "district": "宝安区",
+    "type": "图书馆",
+    "address": "宝安区宝兴路1号",
+    "transport": "地铁5号线宝华站",
+    "fee": "免费",
+    "description": "宝安区公共图书馆，含总馆和多个街道分馆。",
+    "official_url": "",
+    "links": [],
+    "highlights": [
+      "阅读推广",
+      "社区文化"
+    ],
+    "status": "curated",
+    "id": "宝安图书馆"
   },
   {
     "name": "宝安区博物馆",

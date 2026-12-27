@@ -1,5 +1,51 @@
 // 童行小程序 - 工具函数
-const { districtMapping, sourceToVenue, sourceChineseToDistrict, districtKeywords, districtsByCity, districtPopulation } = require('../data/filters.js');
+const { districtKeywords, districtsByCity, districtPopulation } = require('../data/filters.js');
+
+// 运行期场馆索引缓存：从 globalData.venues 动态构建，取代原本 1.1MB 的静态 filters.js 映射表
+var _venueIndex = null;
+var _venueIndexCount = -1;
+
+function _ensureVenueIndex() {
+  var venues = [];
+  try {
+    var app = getApp();
+    venues = (app && app.globalData && app.globalData.venues) || [];
+  } catch (e) {}
+  if (_venueIndex && _venueIndexCount === venues.length) return _venueIndex;
+  var sourceToVenue = {};
+  var sourceToDistrict = {};
+  var nameToDistrict = {};
+  var nameToAddress = {};
+  var sourceToAddress = {};
+  for (var i = 0; i < venues.length; i++) {
+    var v = venues[i];
+    if (!v) continue;
+    var name = v.name || '';
+    var src = v.source || '';
+    var dist = v.district || '';
+    var addr = (v.address && v.address !== '待补充') ? v.address : '';
+    if (src && name) sourceToVenue[src] = name;
+    if (src && dist) sourceToDistrict[src] = dist;
+    if (name && dist) nameToDistrict[name] = dist;
+    if (name && addr) nameToAddress[name] = addr;
+    if (src && addr) sourceToAddress[src] = addr;
+  }
+  _venueIndex = { sourceToVenue: sourceToVenue, sourceToDistrict: sourceToDistrict, nameToDistrict: nameToDistrict, nameToAddress: nameToAddress, sourceToAddress: sourceToAddress };
+  _venueIndexCount = venues.length;
+  return _venueIndex;
+}
+
+function resetVenueMaps() {
+  _venueIndex = null;
+  _venueIndexCount = -1;
+}
+
+function getVenueAddress(venueName, source) {
+  var idx = _ensureVenueIndex();
+  if (venueName && idx.nameToAddress[venueName]) return idx.nameToAddress[venueName];
+  if (source && idx.sourceToAddress[source]) return idx.sourceToAddress[source];
+  return '';
+}
 
 // 城市映射缓存：从 globalData.cities 动态构建，支持中文名/英文key/拼音缩写互转
 var _cityKeyMap = null;
@@ -49,10 +95,11 @@ function getDistrict(input) {
   }
   // 1) 优先使用数据层已算好的 district 字段（exhibitions.json / exhibitions.js 均已含 district）
   if (dataDistrict && dataDistrict !== '其他') return dataDistrict;
-  // 2) 回退：原映射（兼容老数据 / 客户端兜底）
-  if (source && districtMapping[source]) return districtMapping[source];
-  if (source && sourceChineseToDistrict && sourceChineseToDistrict[source]) return sourceChineseToDistrict[source];
-  if (venue && sourceChineseToDistrict && sourceChineseToDistrict[venue]) return sourceChineseToDistrict[venue];
+  // 2) 回退：从运行期场馆索引匹配（兼容老数据）
+  var vIdx = _ensureVenueIndex();
+  if (source && vIdx.sourceToDistrict[source]) return vIdx.sourceToDistrict[source];
+  if (source && vIdx.nameToDistrict[source]) return vIdx.nameToDistrict[source];
+  if (venue && vIdx.nameToDistrict[venue]) return vIdx.nameToDistrict[venue];
   // 3) 关键字兜底：源名/场馆名里含区县关键字直接归该区
   if (districtKeywords) {
     var text = [source, venue].filter(Boolean).join(' ');
@@ -101,7 +148,7 @@ function getPresentDistricts(city, exhibitions) {
 
 function matchSource(exhibition, sourceKey) {
   if (exhibition.source === sourceKey) return true;
-  const venueName = sourceToVenue[sourceKey];
+  const venueName = _ensureVenueIndex().sourceToVenue[sourceKey];
   if (venueName && exhibition.venue && exhibition.venue.indexOf(venueName) >= 0) return true;
   // 数据驱动：地点筛选直接以场馆名（e.venue）作为 key 时，按场馆名精确/包含匹配
   // （新增城市/真实场馆名场景，sourceKey 即中文场馆名）
@@ -327,15 +374,16 @@ function precomputeDerived(exhibitions) {
   for (var i = 0; i < exhibitions.length; i++) {
     var e = exhibitions[i];
     if (!e || e._done) continue;
-    var sd = e.start_date, ed = e.end_date;
+    var sd = e.start_date || '';
+    var ed = e.end_date || sd;
     e._feeType = getFeeType(e);
     e._activityType = getActivityType(e);
     e._district = getDistrict(e);
     e._cityKey = normalizeCity(e.city || '');
-    e._dateDisplay = (sd === ed) ? formatDate(sd) : (sd.substring(5) + ' ~ ' + ed.substring(5));
-    e._duration = getDuration(sd, ed);
-    e._monthLabel = sd.substring(0, 4) + '年' + parseInt(sd.substring(5, 7)) + '月';
-    e._cardId = e.id || (e.source + '-' + e.name + '-' + sd);
+    e._dateDisplay = sd ? ((sd === ed) ? formatDate(sd) : (sd.substring(5) + ' ~ ' + ed.substring(5))) : '';
+    e._duration = (sd && ed) ? getDuration(sd, ed) : '';
+    e._monthLabel = sd.length >= 7 ? (sd.substring(0, 4) + '年' + parseInt(sd.substring(5, 7)) + '月') : '';
+    e._cardId = e.id || (e.source + '-' + (e.title || e.name || '') + '-' + sd);
     e._done = true;
   }
   return exhibitions;
@@ -415,6 +463,8 @@ function resetCityMaps() {
 module.exports = {
   normalizeCity,
   resetCityMaps,
+  resetVenueMaps,
+  getVenueAddress,
   getDistrict,
   getPresentDistricts,
   matchSource,
